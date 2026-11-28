@@ -89,8 +89,9 @@ a meta CSP da página. O bootstrap inline do `<head>` é **idêntico em todas as
 ### Sem JavaScript
 
 As páginas montam e ordenam o conteúdo por scripts. Com JavaScript desligado, o `<noscript>` de cada página
-esconde `main` e `#site-footer` e mostra só o aviso `.no-js-notice`; o conteúdo permanece no HTML. A exceção é
-`doacoes/index.html`, que carrega normalmente e só esconde `.ranking-card`. O estilo do `<noscript>` é inline e
+esconde navbar, `main` e `#site-footer` e mostra só o aviso `.glass-panel.no-js-notice`, centralizado e sem
+rolagem (`body` em `100svh`); o conteúdo permanece no HTML. A exceção é `doacoes/index.html`, que carrega
+normalmente, esconde `.ranking-card` e o rodapé vazio e centraliza o card de doação. O estilo do `<noscript>` é inline e
 tem hash na CSP: ao editá-lo, recalcule o hash (o validador aponta). O texto do aviso é fixo e curto.
 
 ### Fallbacks espelhados

@@ -7,6 +7,16 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.6.2 — Sem JavaScript: aviso no padrão do site e Doações centralizada
+
+- O aviso das páginas que exigem JavaScript agora é um card `.glass-panel` (mesmo fundo, borda, raio e sombra do site),
+  centralizado na tela. Navbar, link de pular, `main`, rodapé e loader ficam escondidos e o `body` ocupa `100svh`,
+  então a página não rola mais.
+- Doações sem JavaScript: o rodapé (barra vazia) e o ranking ficam escondidos e o card de doação é centralizado, com
+  coluna única de até 560 px.
+- Hash CSP do `<noscript>` atualizado nas nove páginas; `validate_no_js` e `no-js.test.mjs` cobrem o novo estilo.
+  Artigos do Blog gerados pelo helper copiam o aviso a partir do helper 1.0.11.
+
 ## V48.6.1 — Sem JavaScript: aviso curto e Doações sem ranking
 
 - Home, Agenda, Jogos, Artes, Blog, Privacidade, Uso de IA e 404 deixam de mostrar a ordem fixa do HTML quando o

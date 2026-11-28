@@ -1148,20 +1148,20 @@ NO_JS_PAGES = (
 
 
 def validate_no_js() -> None:
-    """V48.6.1: sem JavaScript só a página de Doações carrega (sem o ranking); as demais mostram um aviso curto."""
+    """V48.6.2: sem JavaScript só a página de Doações carrega (sem o ranking); as demais mostram um aviso curto."""
     for rel in NO_JS_PAGES:
         html = read_text(rel)
         styles = re.findall(r"<noscript>\s*<style>([\s\S]*?)</style>\s*</noscript>", html)
-        notices = re.findall(r'<noscript>\s*<p class="no-js-notice" role="alert">([^<]*)</p>\s*</noscript>', html)
-        if len(styles) != 1 or "main," not in styles[0] or "#site-footer" not in styles[0] or ".no-js-notice" not in styles[0]:
-            error(f"{rel}: V48.6.1 exige o <noscript><style> que esconde main/rodapé e estiliza .no-js-notice.")
+        notices = re.findall(r'<noscript>\s*<p class="glass-panel no-js-notice" role="alert">([^<]*)</p>\s*</noscript>', html)
+        if len(styles) != 1 or "main," not in styles[0] or "#site-footer" not in styles[0] or ".no-js-notice" not in styles[0] or "100svh" not in styles[0]:
+            error(f"{rel}: V48.6.2 exige o <noscript><style> que esconde main/rodapé e estiliza .no-js-notice.")
         if notices != [NO_JS_NOTICE]:
-            error(f"{rel}: V48.6.1 exige o aviso <noscript> curto: \"{NO_JS_NOTICE}\".")
+            error(f"{rel}: V48.6.2 exige o aviso <noscript> curto: \"{NO_JS_NOTICE}\".")
     don = read_text("doacoes/index.html")
     don_styles = re.findall(r"<noscript>\s*<style>([\s\S]*?)</style>\s*</noscript>", don)
-    if len(don_styles) != 1 or ".ranking-card" not in don_styles[0] or "display: none !important" not in don_styles[0]:
-        error("doacoes/index.html: V48.6.1 exige esconder .ranking-card sem JavaScript.")
-    if "no-js-notice" in don or re.search(r"main\s*[,{]", don_styles[0] if don_styles else ""):
+    if len(don_styles) != 1 or ".ranking-card" not in don_styles[0] or "#site-footer" not in don_styles[0] or "align-content: center" not in don_styles[0]:
+        error("doacoes/index.html: V48.6.2 exige esconder .ranking-card sem JavaScript.")
+    if "no-js-notice" in don or re.search(r"(?m)^\s*main\s*[,{]", don_styles[0] if don_styles else ""):
         error("doacoes/index.html: a página de Doações carrega sem JavaScript; não esconda o conteúdo nem mostre o aviso.")
 
 

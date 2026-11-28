@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UGnkBm0UIahFGAk+gz8v3WqeiWq3ZkxdkvnnDHqgQF0=' 'sha256-B2nmIOH78HlWlqC3odisIGGJC5bnqI6VHFIeK7pBUio=' 'sha256-ULCFlIuja2awpXTqwCcP3My/NNVlI9PZPVa2Kt6kl+s=' 'sha256-sjq+rXeMw+lahMmvmQaBmHeQqeF+pAW1RkcJtoCT5jA='; style-src 'self' 'sha256-w9mCqzbgkL/rdTFgDidbVL9I+llBPsz8JwZbCyUIrns=' 'sha256-i2ZYRs5rS3GdNNE40sc16Pj5CFdT0gJd5b2utZEvM3I='; img-src 'self' https: data:; font-src 'self'; connect-src 'self' https://api.kamylisumire.com https://delicate-waterfall-52e1-api-donates-kamyli.annakamyli.workers.dev https://assets.kamylisumire.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UGnkBm0UIahFGAk+gz8v3WqeiWq3ZkxdkvnnDHqgQF0=' 'sha256-B2nmIOH78HlWlqC3odisIGGJC5bnqI6VHFIeK7pBUio=' 'sha256-ULCFlIuja2awpXTqwCcP3My/NNVlI9PZPVa2Kt6kl+s=' 'sha256-sjq+rXeMw+lahMmvmQaBmHeQqeF+pAW1RkcJtoCT5jA='; style-src 'self' 'sha256-i5Fm9skESZoe1LARQbCdHTN342y+YZ6xjuKj2eyjJ3U=' 'sha256-i2ZYRs5rS3GdNNE40sc16Pj5CFdT0gJd5b2utZEvM3I='; img-src 'self' https: data:; font-src 'self'; connect-src 'self' https://api.kamylisumire.com https://delicate-waterfall-52e1-api-donates-kamyli.annakamyli.workers.dev https://assets.kamylisumire.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
 
     <title>Doações | Kamyli Sumire — LivePix e Pixie</title>
     <meta name="description" content="Apoie as lives da Kamyli Sumire pelo LivePix ou Pixie e acompanhe o ranking de apoiadores.">
@@ -368,9 +368,25 @@
                 display: none !important;
             }
 
-            /* O ranking depende de JavaScript; o resto da página de Doações funciona sem ele. */
+            /* O ranking depende de JavaScript; sem ele o card de apoio fica sozinho e centralizado. */
+            .skip-link,
+            #site-navbar,
+            #site-footer,
             .ranking-card {
                 display: none !important;
+            }
+
+            body.donation-body {
+                display: grid;
+                align-content: center;
+                min-height: 100vh;
+                min-height: 100svh;
+            }
+
+            .donation-shell {
+                grid-template-columns: minmax(0, 1fr);
+                width: min(560px, calc(100% - 32px));
+                margin: 28px auto;
             }
         </style>
     </noscript>

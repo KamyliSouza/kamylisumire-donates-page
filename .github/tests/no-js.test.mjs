@@ -17,8 +17,10 @@ for (const rel of JS_PAGES) {
     const styles = noscriptStyle(html);
     assert.equal(styles.length, 1);
     assert.match(styles[0], /main,\s*#site-footer\s*\{\s*display: none !important;/);
+    // centralizado e sem rolagem: o body ocupa exatamente a altura da tela
+    assert.match(styles[0], /body\s*\{[^}]*align-content: center;[^}]*min-height: 100svh;/);
     assert.match(styles[0], /\.no-js-notice\s*\{/);
-    const notices = [...html.matchAll(/<noscript>\s*<p class="no-js-notice" role="alert">([^<]*)<\/p>\s*<\/noscript>/g)].map((m) => m[1]);
+    const notices = [...html.matchAll(/<noscript>\s*<p class="glass-panel no-js-notice" role="alert">([^<]*)<\/p>\s*<\/noscript>/g)].map((m) => m[1]);
     assert.deepEqual(notices, [NOTICE]);
   });
 }
@@ -27,7 +29,9 @@ test("doacoes: carrega sem JavaScript, mas sem o ranking e sem o aviso", () => {
   const html = read("doacoes/index.html");
   const [style] = noscriptStyle(html);
   assert.match(style, /\.ranking-card\s*\{\s*display: none !important;/);
-  assert.doesNotMatch(style, /main/);
+  assert.match(style, /#site-footer/);
+  assert.match(style, /\.donation-shell\s*\{[^}]*grid-template-columns: minmax\(0, 1fr\)/);
+  assert.doesNotMatch(style, /^\s*main\b/m);
   assert.ok(!html.includes("no-js-notice"));
   // os links de apoio continuam estáticos no HTML
   assert.ok(html.includes('href="https://livepix.gg/kamyli"') && html.includes('href="https://pixie.gg/kamyli"'));
