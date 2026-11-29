@@ -2722,6 +2722,51 @@
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/894020/d48d2167c15e8d2af57cfbc31228b90e36f4508c.jpg"
       }
     },
+    "898890": {
+      "portrait": {
+        "checkedAt": "2026-11-29T12:16:42.992Z",
+        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/898890/library_600x900_2x.jpg"
+      },
+      "items": {
+        "checkedAt": "2026-11-29T12:16:43.178Z",
+        "found": true,
+        "candidates": [
+          {
+            "kind": "header",
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/898890/5dcf2275d45a3b2ba03c745525bd2587bf73c4e6/header.jpg?t=1793707675"
+          },
+          {
+            "kind": "main-capsule",
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/898890/42892e92b7583c8fbe1f44ce07f599f39852799f/capsule_616x353.jpg?t=1793707675"
+          },
+          {
+            "kind": "small-capsule",
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/898890/0f7ba6410d72db38cb2c2b12ec6e531d90dbecd8/capsule_231x87.jpg?t=1793707675"
+          },
+          {
+            "kind": "library-hero-2x",
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/898890/library_hero_2x.jpg?t=1793707675"
+          },
+          {
+            "kind": "library-hero",
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/898890/library_hero.jpg?t=1793707675"
+          },
+          {
+            "kind": "library-capsule-2x",
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/898890/library_600x900_2x.jpg?t=1793707675"
+          },
+          {
+            "kind": "library-capsule",
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/898890/library_600x900.jpg?t=1793707675"
+          }
+        ],
+        "portrait": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/898890/library_600x900_2x.jpg?t=1793707675",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/898890/library_600x900.jpg?t=1793707675"
+        ],
+        "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/898890/f5bb2dcbcc6b5e8201d041785bf2297853a59150.jpg"
+      }
+    },
     "914800": {
       "items": {
         "checkedAt": "2026-11-19T02:36:25.719Z",
