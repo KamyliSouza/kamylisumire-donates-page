@@ -6,24 +6,10 @@
       "id": "domingo",
       "nome": "Domingo",
       "data": "2026-11-29",
-      "temLive": false,
-      "horario": "",
-      "titulo": "",
-      "descricao": "",
-      "plataformas": [
-        "YouTube",
-        "Twitch"
-      ],
-      "lives": []
-    },
-    {
-      "id": "segunda",
-      "nome": "Segunda-feira",
-      "data": "2026-11-30",
       "temLive": true,
       "horario": "20:00",
-      "titulo": "Beyond Two Souls",
-      "descricao": "Uma aventura Psicológica!",
+      "titulo": "Endling - Extinction is Forever",
+      "descricao": "Uma Mãe, Filhotes e Um Mundo Despedaçado",
       "plataformas": [
         "YouTube",
         "Twitch"
@@ -31,25 +17,25 @@
       "lives": [
         {
           "horario": "20:00",
-          "titulo": "Beyond Two Souls",
-          "descricao": "Uma aventura Psicológica!",
+          "titulo": "Endling - Extinction is Forever",
+          "descricao": "Uma Mãe, Filhotes e Um Mundo Despedaçado",
           "plataformas": [
             "YouTube",
             "Twitch"
           ],
-          "steamAppId": 960990,
+          "steamAppId": 898890,
           "icon": {
             "provider": "steam-original",
-            "steamAppId": 960990,
-            "url": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/960990/651960ab55d9385730101dc2cef12dd8ac57d5a0.jpg"
+            "steamAppId": 898890,
+            "url": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/898890/f5bb2dcbcc6b5e8201d041785bf2297853a59150.jpg"
           }
         }
       ]
     },
     {
-      "id": "terca",
-      "nome": "Terça-feira",
-      "data": "2026-12-01",
+      "id": "segunda",
+      "nome": "Segunda-feira",
+      "data": "2026-11-30",
       "temLive": true,
       "horario": "20:00",
       "titulo": "Witch's Bakery",
@@ -77,9 +63,9 @@
       ]
     },
     {
-      "id": "quarta",
-      "nome": "Quarta-feira",
-      "data": "2026-12-02",
+      "id": "terca",
+      "nome": "Terça-feira",
+      "data": "2026-12-01",
       "temLive": true,
       "horario": "20:00",
       "titulo": "Phantom Blade Zero",
@@ -102,6 +88,36 @@
             "provider": "steam-original",
             "steamAppId": 4115450,
             "url": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4115450/ce420dc458dd3d7af276f48fbaa44a05876760dc.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "quarta",
+      "nome": "Quarta-feira",
+      "data": "2026-12-02",
+      "temLive": true,
+      "horario": "20:00",
+      "titulo": "Witch's Bakery",
+      "descricao": "Pães que Curam corações!",
+      "plataformas": [
+        "YouTube",
+        "Twitch"
+      ],
+      "lives": [
+        {
+          "horario": "20:00",
+          "titulo": "Witch's Bakery",
+          "descricao": "Pães que Curam corações!",
+          "plataformas": [
+            "YouTube",
+            "Twitch"
+          ],
+          "steamAppId": 2967950,
+          "icon": {
+            "provider": "steam-original",
+            "steamAppId": 2967950,
+            "url": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2967950/b4cc007c0830270140678d845aad75fb24ac84ac.jpg"
           }
         }
       ]
