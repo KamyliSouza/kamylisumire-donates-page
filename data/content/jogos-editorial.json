@@ -436,6 +436,27 @@
       "links": [],
       "rating": 9,
       "playlistUrl": "https://youtube.com/playlist?list=PLGdKjS_coMItaSf020Fwg3Z3x5bj5Fl3Y&si=xDLztNykSI6L3UTI"
+    },
+    {
+      "gameId": "6b0c168735cd802316fa09d1",
+      "review": "",
+      "recommendation": "recommended",
+      "containsSpoilers": false,
+      "episodes": [
+        {
+          "videoId": "PKI5YbHUbuA",
+          "title": "Terminando Endling e Começando A Lenda do Herói 【Kamyli Sumire】",
+          "date": "2026-11-29"
+        },
+        {
+          "videoId": "8jpQkRvUnB4",
+          "title": "Uma Mãe, Seus Filhotes e Um Mundo Despedaçado 🦊 - Endling - Extinction is Forever 【Kamyli Sumire】",
+          "date": "2026-11-28"
+        }
+      ],
+      "links": [],
+      "rating": 8,
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLFLRIPpTd_wI"
     }
   ]
 }
