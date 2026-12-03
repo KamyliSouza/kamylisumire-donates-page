@@ -1354,7 +1354,7 @@
       "artwork": {
         "provider": "steam-original",
         "steamAppId": 3812600,
-        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3812600/e5b5c644ea016beccffb56e76cf61ca78b552a14/library_capsule_2x.jpg?t=1794469143"
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3812600/e5b5c644ea016beccffb56e76cf61ca78b552a14/library_capsule_2x.jpg?t=1795697370"
       },
       "icon": {
         "provider": "steam-original",
@@ -2831,5 +2831,5 @@
       "steamUrl": "https://store.steampowered.com/app/2377280/"
     }
   ],
-  "updatedAt": "2026-11-29T12:16:43.180Z"
+  "updatedAt": "2026-12-03T11:39:41.652Z"
 }
