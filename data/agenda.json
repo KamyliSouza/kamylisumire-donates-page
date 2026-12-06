@@ -1,11 +1,11 @@
 {
-  "ultimaAtualizacao": "29/11/2026",
+  "ultimaAtualizacao": "06/12/2026",
   "observacao": "A programação pode mudar. Quando houver alteração de última hora, aviso no Discord.",
   "dias": [
     {
       "id": "domingo",
       "nome": "Domingo",
-      "data": "2026-11-29",
+      "data": "2026-12-06",
       "temLive": true,
       "horario": "20:00",
       "titulo": "Endling - Extinction is Forever",
@@ -35,7 +35,7 @@
     {
       "id": "segunda",
       "nome": "Segunda-feira",
-      "data": "2026-11-30",
+      "data": "2026-12-07",
       "temLive": true,
       "horario": "20:00",
       "titulo": "Witch's Bakery",
@@ -65,7 +65,7 @@
     {
       "id": "terca",
       "nome": "Terça-feira",
-      "data": "2026-12-01",
+      "data": "2026-12-08",
       "temLive": true,
       "horario": "20:00",
       "titulo": "Phantom Blade Zero",
@@ -95,7 +95,7 @@
     {
       "id": "quarta",
       "nome": "Quarta-feira",
-      "data": "2026-12-02",
+      "data": "2026-12-09",
       "temLive": true,
       "horario": "20:00",
       "titulo": "Witch's Bakery",
@@ -125,7 +125,7 @@
     {
       "id": "quinta",
       "nome": "Quinta-feira",
-      "data": "2026-12-03",
+      "data": "2026-12-10",
       "temLive": false,
       "horario": "",
       "titulo": "",
@@ -139,7 +139,7 @@
     {
       "id": "sexta",
       "nome": "Sexta-feira",
-      "data": "2026-12-04",
+      "data": "2026-12-11",
       "temLive": true,
       "horario": "20:00",
       "titulo": "Nier: Automata",
@@ -169,7 +169,7 @@
     {
       "id": "sabado",
       "nome": "Sábado",
-      "data": "2026-12-05",
+      "data": "2026-12-12",
       "temLive": true,
       "horario": "20:00",
       "titulo": "Baldur's Gate 3",
