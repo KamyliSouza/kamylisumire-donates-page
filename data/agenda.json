@@ -1,5 +1,5 @@
 {
-  "ultimaAtualizacao": "06/12/2026",
+  "ultimaAtualizacao": "07/12/2026",
   "observacao": "A programação pode mudar. Quando houver alteração de última hora, aviso no Discord.",
   "dias": [
     {
@@ -7,27 +7,27 @@
       "nome": "Domingo",
       "data": "2026-12-06",
       "temLive": true,
-      "horario": "20:00",
-      "titulo": "Endling - Extinction is Forever",
-      "descricao": "Uma Mãe, Filhotes e Um Mundo Despedaçado",
+      "horario": "19:00",
+      "titulo": "OneShot: World Machine Edition",
+      "descricao": "Vamos SALVAR o Nosso SOL!",
       "plataformas": [
         "YouTube",
         "Twitch"
       ],
       "lives": [
         {
-          "horario": "20:00",
-          "titulo": "Endling - Extinction is Forever",
-          "descricao": "Uma Mãe, Filhotes e Um Mundo Despedaçado",
+          "horario": "19:00",
+          "titulo": "OneShot: World Machine Edition",
+          "descricao": "Vamos SALVAR o Nosso SOL!",
           "plataformas": [
             "YouTube",
             "Twitch"
           ],
-          "steamAppId": 898890,
+          "steamAppId": 2915460,
           "icon": {
             "provider": "steam-original",
-            "steamAppId": 898890,
-            "url": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/898890/f5bb2dcbcc6b5e8201d041785bf2297853a59150.jpg"
+            "steamAppId": 2915460,
+            "url": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2915460/27a30a7f76b1cb23a0fb22c5a26f8e2319edfe99.jpg"
           }
         }
       ]
@@ -126,15 +126,31 @@
       "id": "quinta",
       "nome": "Quinta-feira",
       "data": "2026-12-10",
-      "temLive": false,
-      "horario": "",
-      "titulo": "",
-      "descricao": "",
+      "temLive": true,
+      "horario": "20:00",
+      "titulo": "ReStory: Chill Electronics Repairs",
+      "descricao": "Eu Preciso de UM MILHÃO DE YENES!",
       "plataformas": [
         "YouTube",
         "Twitch"
       ],
-      "lives": []
+      "lives": [
+        {
+          "horario": "20:00",
+          "titulo": "ReStory: Chill Electronics Repairs",
+          "descricao": "Eu Preciso de UM MILHÃO DE YENES!",
+          "plataformas": [
+            "YouTube",
+            "Twitch"
+          ],
+          "steamAppId": 3812600,
+          "icon": {
+            "provider": "steam-original",
+            "steamAppId": 3812600,
+            "url": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/3812600/223fc3dfb2c254906f0d311e682cbcaedab4f181.jpg"
+          }
+        }
+      ]
     },
     {
       "id": "sexta",
