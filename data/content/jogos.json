@@ -43,6 +43,44 @@
   ],
   "games": [
     {
+      "id": "6ac7864531552b70cfbd8715",
+      "name": "OneShot: World Machine Edition",
+      "listId": "69f610396e6fb0d017a97829",
+      "listName": "Finalizados",
+      "pos": 140737487994880,
+      "artwork": {
+        "provider": "steam-original",
+        "steamAppId": 2915460,
+        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2915460/library_600x900_2x.jpg"
+      },
+      "icon": {
+        "provider": "steam-original",
+        "steamAppId": 2915460,
+        "url": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2915460/27a30a7f76b1cb23a0fb22c5a26f8e2319edfe99.jpg"
+      },
+      "steamAppId": 2915460,
+      "steamUrl": "https://store.steampowered.com/app/2915460/"
+    },
+    {
+      "id": "6b0c168735cd802316fa09d1",
+      "name": "Endling - Extinction is Forever",
+      "listId": "69f610396e6fb0d017a97829",
+      "listName": "Finalizados",
+      "pos": 140737488011264,
+      "artwork": {
+        "provider": "steam-original",
+        "steamAppId": 898890,
+        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/898890/library_600x900_2x.jpg"
+      },
+      "icon": {
+        "provider": "steam-original",
+        "steamAppId": 898890,
+        "url": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/898890/f5bb2dcbcc6b5e8201d041785bf2297853a59150.jpg"
+      },
+      "steamAppId": 898890,
+      "steamUrl": "https://store.steampowered.com/app/898890/"
+    },
+    {
       "id": "6ac780be5c055a504686072a",
       "name": "Beyond: Two Souls",
       "listId": "69f610396e6fb0d017a97829",
@@ -290,25 +328,6 @@
       "steamUrl": "https://store.steampowered.com/app/1627720/"
     },
     {
-      "id": "6b0c168735cd802316fa09d1",
-      "name": "Endling - Extinction is Forever",
-      "listId": "69f61020cf0e4ae8a9494226",
-      "listName": "Em Andamento",
-      "pos": 140737488217088,
-      "artwork": {
-        "provider": "steam-original",
-        "steamAppId": 898890,
-        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/898890/library_600x900_2x.jpg"
-      },
-      "icon": {
-        "provider": "steam-original",
-        "steamAppId": 898890,
-        "url": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/898890/f5bb2dcbcc6b5e8201d041785bf2297853a59150.jpg"
-      },
-      "steamAppId": 898890,
-      "steamUrl": "https://store.steampowered.com/app/898890/"
-    },
-    {
       "id": "69f61138d3eaa850adc1966f",
       "name": "Momodora: Reverie Under The Moonlight",
       "listId": "69f610396e6fb0d017a97829",
@@ -364,25 +383,6 @@
       },
       "steamAppId": 4019220,
       "steamUrl": "https://store.steampowered.com/app/4019220/"
-    },
-    {
-      "id": "6ac7864531552b70cfbd8715",
-      "name": "OneShot: World Machine Edition",
-      "listId": "69f610ad5891e07aa88e7636",
-      "listName": "Jogar",
-      "pos": 140737488228608,
-      "artwork": {
-        "provider": "steam-original",
-        "steamAppId": 2915460,
-        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2915460/library_600x900_2x.jpg"
-      },
-      "icon": {
-        "provider": "steam-original",
-        "steamAppId": 2915460,
-        "url": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2915460/27a30a7f76b1cb23a0fb22c5a26f8e2319edfe99.jpg"
-      },
-      "steamAppId": 2915460,
-      "steamUrl": "https://store.steampowered.com/app/2915460/"
     },
     {
       "id": "69f61e232c5170bd3197b66d",
@@ -2831,5 +2831,5 @@
       "steamUrl": "https://store.steampowered.com/app/2377280/"
     }
   ],
-  "updatedAt": "2026-12-05T02:55:19.646Z"
+  "updatedAt": "2026-12-07T14:40:01.803Z"
 }
