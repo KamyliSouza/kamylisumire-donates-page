@@ -35,6 +35,10 @@
         usoIA: {
             texto: "Uso de IA",
             url: "/uso-de-ia/"
+        },
+        contato: {
+            texto: "Contato",
+            email: "contato@kamylisumire.com"
         }
     };
 
@@ -47,6 +51,25 @@ if (typeof escapeHtml !== "function" || typeof safeHttpUrl !== "function") {
 
     function safeUrl(value, fallbackValue) {
         return safeHttpUrl(value) || safeHttpUrl(fallbackValue) || "#";
+    }
+
+    /*
+     * O link de contato é um mailto: montado só a partir de um endereço de
+     * e-mail simples e validado (nunca de uma URL livre do JSON), por isso não
+     * passa por safeHttpUrl. Qualquer valor fora do formato cai no fallback.
+     */
+    const EMAIL_PATTERN =
+        /^[A-Za-z0-9][A-Za-z0-9._%+-]{0,63}@(?:[A-Za-z0-9-]{1,63}\.)+[A-Za-z]{2,}$/;
+
+    function safeEmail(value, fallbackValue) {
+        const candidate =
+            typeof value === "string" ? value.trim() : "";
+
+        if (candidate.length <= 254 && EMAIL_PATTERN.test(candidate)) {
+            return candidate;
+        }
+
+        return fallbackValue;
     }
 
     function render(data) {
@@ -79,6 +102,21 @@ if (typeof escapeHtml !== "function" || typeof safeHttpUrl !== "function") {
             ...fallback.usoIA,
             ...(data?.usoIA || {})
         };
+
+        const contato = {
+            ...fallback.contato,
+            ...(data?.contato || {})
+        };
+
+        const contactEmail = safeEmail(
+            contato.email,
+            fallback.contato.email
+        );
+
+        const contactText =
+            typeof contato.texto === "string" && contato.texto.trim()
+                ? contato.texto
+                : fallback.contato.texto;
 
         const fundoUrl = safeUrl(
             fundo.url,
@@ -149,6 +187,20 @@ if (typeof escapeHtml !== "function" || typeof safeHttpUrl !== "function") {
 
                     <a href="${escapeHtml(aiUseUrl)}">
                         ${escapeHtml(usoIA.texto)}
+                    </a>
+
+                    <span
+                        class="site-footer-separator"
+                        aria-hidden="true"
+                    >
+                        ·
+                    </span>
+
+                    <a
+                        href="mailto:${escapeHtml(contactEmail)}"
+                        title="${escapeHtml(contactEmail)}"
+                    >
+                        ${escapeHtml(contactText)}
                     </a>
                 </p>
 

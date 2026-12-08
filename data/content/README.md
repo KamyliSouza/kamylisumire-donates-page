@@ -21,7 +21,7 @@ Regras comuns a **todos** os arquivos:
 | `navbar.json` | Navbar compartilhada (texto, ícone, URL, ordem) | manual |
 | `buttons.json` | Botões globais fora da Navbar | manual |
 | `redes.json` | Redes sociais globais | manual |
-| `footer.json` | Rodapé (inclui links para Privacidade e Uso de IA) | manual |
+| `footer.json` | Rodapé (inclui links para Privacidade, Uso de IA e Contato por e-mail) | manual |
 | `interface.json` | Textos de loader, rodapé, aviso de links externos, Configurações e fallback da Home | manual |
 | `seo.json` | Metadados runtime de `home`, `doacoes`, `blog` e `artes` (páginas sem entrada mantêm o SEO estático) | manual |
 | `404.json` | Textos da página de erro | manual |

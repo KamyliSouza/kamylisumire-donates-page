@@ -336,6 +336,14 @@ Mesmo carrossel visual, duas fontes: **Twitch** (aba primária, automática) e *
 ### Privacidade, Uso de IA e 404
 
 - `/privacidade/` e `/uso-de-ia/` são públicas e permanecem acessíveis pelo footer global.
+- O footer global tem um link **Contato** (`mailto:`) no fim da linha de links. O texto e o e-mail vêm de
+  `footer.json › contato` (`{ "texto", "email" }`); o e-mail é o mesmo canal público da Política de
+  Privacidade (o validador confere), nunca um e-mail pessoal. `footer.js` monta o `mailto:` só a partir de
+  `safeEmail()` (formato simples; qualquer outro valor cai no fallback) e escapa o texto: não use
+  `safeHttpUrl()` nem o valor cru do JSON, não use `target`/`rel` e não ponha parâmetros (`?subject=`)
+  no endereço. O aviso de saída (`external-links.js`) continua só para http(s). A partir de 1100 px o
+  CSS empilha os créditos à direita (`global.css`, sem o separador) para a linha de links caber numa linha;
+  abaixo disso, e no móvel, os blocos quebram como antes.
 - `404.html` permanece `noindex`.
 
 ---
@@ -670,7 +678,8 @@ Estados consolidados: `tokens:streamlabs_state`, `twitch:app_access_token_state`
 
 ## 9. Privacidade e conformidade
 
-- Identificação pública: **Kamyli Souza** (nome social); canal `contato@kamylisumire.com`. Não
+- Identificação pública: **Kamyli Souza** (nome social); canal `contato@kamylisumire.com`, também
+  exposto no link **Contato** do rodapé. Não
   adicione nome civil, e-mail pessoal de destino, endereço, telefone ou documentos ao repositório.
 - O ranking publica somente o identificador e o valor acumulado necessários à finalidade; não o
   enriqueça com outras bases nem infira identidade civil. Uma contestação plausível pode levar o

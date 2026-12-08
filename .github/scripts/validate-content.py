@@ -91,6 +91,7 @@ REQUIRED_FILES = (
     ".github/tests/reading-mode.test.mjs",
     ".github/tests/settings-placement.test.mjs",
     ".github/tests/agenda-week.test.mjs",
+    ".github/tests/footer-contact.test.mjs",
     ".github/tests/steam-client.test.mjs",
     "js/core/settings.js",
     "js/pages/blog/blog.js",
@@ -2181,13 +2182,13 @@ def validate_architecture() -> None:
             error(f"{rel}: cache-buster de page-transitions V46.3 ausente.")
         if "loader.js?v=48.3.57" not in html:
             error(f"{rel}: cache-buster do loader V48.3.57 ausente.")
-        if "global.css?v=48.3.66" not in html:
-            error(f"{rel}: cache-buster do CSS global V48.3.66 ausente.")
+        if "global.css?v=48.6.3" not in html:
+            error(f"{rel}: cache-buster do CSS global V48.6.3 ausente.")
 
     if "loader.js?v=48.3.57" not in not_found:
         error("404.html: cache-buster do loader V48.3.57 ausente.")
-    if "global.css?v=48.3.66" not in not_found:
-        error("404.html: cache-buster do CSS global V48.3.66 ausente.")
+    if "global.css?v=48.6.3" not in not_found:
+        error("404.html: cache-buster do CSS global V48.6.3 ausente.")
 
     # O domínio próprio é a configuração deliberada desde V44.4.
     if "https://api.kamylisumire.com" not in config:
@@ -2206,7 +2207,7 @@ def validate_architecture() -> None:
             "js/core/mobile-overlay.js?v=48.3.47",
             "js/core/navbar.js?v=48.6.0",
             "js/core/external-links.js?v=47",
-            "js/core/footer.js?v=48.3.66",
+            "js/core/footer.js?v=48.6.3",
             "css/core/navbar.css?v=48.6.0",
         ):
             if asset not in html:
@@ -4100,7 +4101,8 @@ def validate_security_contracts() -> None:
             error(f"workers.js: hardening timing-safe ausente: {needle}")
 
 READING_MODE_VERSION = "48.3.64"  # preferences.js
-SETTINGS_VERSION = "48.3.66"  # settings.js e footer.js (Configurações na navbar)
+SETTINGS_VERSION = "48.3.66"  # settings.js (Configurações na navbar)
+FOOTER_JS_VERSION = "48.6.3"  # footer.js (link Contato com mailto: validado)
 CONTENT_JS_VERSION = "48.3.69"  # content.js (V48.3.69: item Agenda da navbar aponta para /agenda/)
 NAVBAR_CSS_VERSION = "48.6.0"  # css/core/navbar.css (destaque da engrenagem só com o painel aberto)
 READING_CSS_VERSION = "48.3.66"  # css/core/reading.css
@@ -4155,7 +4157,7 @@ def validate_reading_mode() -> None:
         for asset, version in (
             ("preferences", READING_MODE_VERSION),
             ("settings", SETTINGS_VERSION),
-            ("footer", SETTINGS_VERSION),
+            ("footer", FOOTER_JS_VERSION),
             ("content", CONTENT_JS_VERSION),
             ("favicon", FAVICON_JS_VERSION),
         ):
@@ -4436,6 +4438,67 @@ def validate_agenda_week() -> None:
             error(f".github/tests/agenda-week.test.mjs: cobertura V48.3.68 ausente: {token}")
 
 
+FOOTER_EMAIL_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._%+-]{0,63}@(?:[A-Za-z0-9-]{1,63}\.)+[A-Za-z]{2,}$")
+
+
+def validate_footer_contact() -> None:
+    """Contato no rodapé: link mailto: validado, com o mesmo e-mail da Política de Privacidade.
+
+    - footer.json › contato = {texto, email}; o e-mail precisa ter formato simples e existir
+      como mailto: em /privacidade/ (um só canal público, sem e-mail pessoal);
+    - footer.js monta o mailto: só com safeEmail() (nunca direto do JSON nem por safeHttpUrl),
+      escapa o texto, não abre nova aba e mantém o fallback do Contato;
+    - o aviso de link externo continua só para http(s).
+    """
+
+    footer = json.loads(read_text("data/content/footer.json"))
+    contact = footer.get("contato") if isinstance(footer, dict) else None
+    if not isinstance(contact, dict):
+        error("data/content/footer.json: objeto contato ausente (texto e email).")
+        return
+
+    text = contact.get("texto")
+    email = contact.get("email")
+    if not isinstance(text, str) or not text.strip() or len(text) > 40:
+        error("data/content/footer.json: contato.texto deve ser texto de 1 a 40 caracteres.")
+    if not isinstance(email, str) or len(email) > 254 or not FOOTER_EMAIL_RE.match(email):
+        error("data/content/footer.json: contato.email deve ser um endereço de e-mail simples (sem esquema, parâmetros ou espaços).")
+    else:
+        policy_emails = set(re.findall(r'href="mailto:([^"]+)"', read_text("privacidade/index.html")))
+        if email not in policy_emails:
+            error("data/content/footer.json: contato.email deve ser o mesmo canal público da Política de Privacidade.")
+
+    footer_js = read_text("js/core/footer.js")
+    for token in (
+        "function safeEmail(",
+        "const EMAIL_PATTERN =",
+        'href="mailto:${escapeHtml(contactEmail)}"',
+        "escapeHtml(contactText)",
+        "fallback.contato.email",
+    ):
+        if token not in footer_js:
+            error(f"js/core/footer.js: regra do Contato ausente: {token}")
+    if re.search(r"mailto:\$\{[^}]*contato\.email", footer_js) or re.search(r"safeHttpUrl\(\s*contato", footer_js):
+        error("js/core/footer.js: o mailto: deve vir de safeEmail(), não do JSON direto nem de safeHttpUrl().")
+
+    mailto_link = re.search(r'<a\s+href="mailto:[^>]*>', footer_js)
+    if mailto_link and re.search(r"target=|rel=", mailto_link.group(0)):
+        error("js/core/footer.js: o link mailto: não deve usar target/rel de link externo.")
+
+    external = read_text("js/core/external-links.js")
+    if not re.search(r"if\s*\(\s*!isHttpProtocol\(url\)\s*\)\s*\{\s*return null;", external):
+        error("js/core/external-links.js: o aviso de saída deve ignorar links que não são http(s) (mailto:).")
+
+    contact_tests = read_text(".github/tests/footer-contact.test.mjs")
+    for token in (
+        "e-mail fora do formato volta para o endereço padrão",
+        "footer.json antigo, sem a chave contato",
+        "o mailto: nunca é montado direto do JSON",
+    ):
+        if token not in contact_tests:
+            error(f".github/tests/footer-contact.test.mjs: cobertura do Contato ausente: {token}")
+
+
 def main() -> int:
     validate_required_and_forbidden()
     validate_all_json()
@@ -4457,6 +4520,7 @@ def main() -> int:
     validate_reading_mode()
     validate_settings_placement()
     validate_agenda_week()
+    validate_footer_contact()
 
     # Valide referências locais de toda página HTML versionada. Isso cobre
     # páginas institucionais aninhadas e futuros artigos estáticos sem depender

@@ -26,5 +26,9 @@
   "usoIA": {
     "texto": "Uso de IA",
     "url": "/uso-de-ia/"
+  },
+  "contato": {
+    "texto": "Contato",
+    "email": "contato@kamylisumire.com"
   }
 }

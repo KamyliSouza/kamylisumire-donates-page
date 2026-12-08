@@ -306,6 +306,28 @@ html.site-page-leaving .skip-link {
     outline: none;
 }
 
+/*
+ * Telas largas: a linha de links (que inclui Contato) fica numa linha só e os
+ * créditos empilham à direita, um por linha e sem o separador. Sem isso os dois
+ * blocos dividiam o rodapé ao meio e quebravam, deixando "Contato" sozinho.
+ * Abaixo de 1100px (e no móvel) valem as regras de cima e do media query mobile.
+ */
+@media (min-width: 1100px) {
+    .site-footer-credits {
+        flex: 0 0 auto;
+        flex-direction: column;
+        align-items: flex-end;
+
+        gap: 0;
+
+        text-align: right;
+    }
+
+    .site-footer-credits .site-footer-separator {
+        display: none;
+    }
+}
+
 
 /* =========================================================
    CONFIGURAÇÕES — V48.3.66

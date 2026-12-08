@@ -92,7 +92,9 @@ tablet (~760 px) e móvel (~390 px) quando a área for visual.
 ### 4.1 Sempre (qualquer alteração de frontend)
 
 1. o console não mostra violação de CSP nas páginas públicas;
-2. Navbar e Footer compartilhados aparecem e o item da página atual está ativo;
+2. Navbar e Footer compartilhados aparecem e o item da página atual está ativo; o link **Contato** do rodapé
+   aparece depois de "Uso de IA", sem quebrar a linha de links no móvel, e aponta para
+   `mailto:contato@kamylisumire.com` (o mesmo endereço de `/privacidade/`);
 3. o loader aparece e some sem travar; a página funciona com a API fora do ar;
 4. não há scroll horizontal indesejado nem loop contínuo de mutações no console.
 

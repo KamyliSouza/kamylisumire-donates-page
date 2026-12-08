@@ -7,6 +7,25 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.6.3 — Contato no rodapé
+
+- O rodapé ganha o link **Contato** (`mailto:contato@kamylisumire.com`) no fim da linha de links, depois de "Uso de IA".
+  Quem tem um problema com doação, quer pedir anonimato no ranking ou falar de uma arte não precisa mais abrir a
+  Política de Privacidade para achar o e-mail. O endereço aparece no `title` do link, para quem não tem app de e-mail.
+- Contrato de JSON: `data/content/footer.json` ganha `contato` (`texto`, `email`). Editores que não conhecem o campo o
+  preservam ao salvar, e `footer.js` mostra o Contato padrão mesmo se a chave faltar ou o `footer.json` não carregar.
+- `footer.js` monta o `mailto:` só com `safeEmail()` (formato simples, até 254 caracteres; qualquer outro valor volta ao
+  endereço padrão), escapa o texto do link e não usa `target`/`rel`. `external-links.js` continua avisando só links http(s).
+- `footer.js?v=48.6.3` em todas as páginas públicas; o validador passa a fixar o `footer.js` separado do `settings.js`
+  (`FOOTER_JS_VERSION`).
+- Novo `validate_footer_contact()`: `contato` válido, e-mail igual a um `mailto:` de `/privacidade/`, regras do `footer.js` e
+  do `external-links.js`. Novo `.github/tests/footer-contact.test.mjs` (9 testes: link e posição, fallback sem JSON,
+  JSON antigo sem a chave, e-mails e textos hostis, e-mail e texto editados, layout largo).
+- `global.css?v=48.6.3`: a partir de 1100 px de largura os créditos do rodapé empilham à direita (um por linha, sem o
+  separador `·`) e a linha de links fica inteira numa linha; sem isso, com o Contato, os dois blocos dividiam o rodapé ao
+  meio e "Contato" ia sozinho para a segunda linha. O rodapé fica ~20 px mais alto nessas telas. Abaixo de 1100 px e no
+  móvel nada muda (a linha de links já quebrava e centralizava).
+
 ## V48.6.2 — Sem JavaScript: aviso no padrão do site e Doações centralizada
 
 - O aviso das páginas que exigem JavaScript agora é um card `.glass-panel` (mesmo fundo, borda, raio e sombra do site),
