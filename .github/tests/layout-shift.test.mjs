@@ -30,3 +30,21 @@ test("Jogos: o carregamento reserva a altura de uma tela e os filtros nascem com
   assert.match(css, /\.jogos-filters \{[^}]*min-height: 68px;/, "bloco de filtros com a altura final (28px de padding + 40px de botão)");
   assert.equal((js.match(/els\.status\.dataset\.state = "message"/g) || []).length, 2, "sucesso e erro tiram o estado de carregamento");
 });
+
+test("Barra superior: engrenagem e ícone do Apoie! reservam o espaço antes de chegarem", () => {
+  const css = read("css/core/navbar.css");
+  const content = read("js/core/content.js");
+
+  const slotRule = css.match(/\.site-nav-settings-slot \{([^}]*)\}/);
+  assert.ok(slotRule && /min-width: 40px;/.test(slotRule[1]) && /min-height: 40px;/.test(slotRule[1]), "slot reserva o tamanho da engrenagem");
+  assert.ok(!/\.site-nav-settings-slot:empty/.test(css), "slot vazio não pode sumir (a barra cresceria quando a engrenagem entra)");
+  assert.match(css, /\.site-nav-support-icon\[hidden\] \{[^}]*display: inline-grid;[^}]*visibility: hidden;/);
+  assert.match(css, /\.site-nav-support-icon\[hidden\]\[data-icon-none\] \{[^}]*display: none;/);
+  assert.match(content, /slot\.toggleAttribute\("data-icon-none", !svg\)/);
+});
+
+test("Barra superior: só o ícone do Apoie! reserva espaço (os demais links continuam sem ícone)", () => {
+  const css = read("css/core/navbar.css").replace(/\/\*[\s\S]*?\*\//g, "");
+  const rules = [...css.matchAll(/([^{}]*)\[hidden\]\s*\{[^}]*visibility: hidden;/g)].map(m => m[1].trim());
+  assert.deepEqual(rules, [".site-nav-support-icon"]);
+});

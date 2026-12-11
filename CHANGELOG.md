@@ -7,6 +7,18 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.6.6 — Barra superior sem deslocamento
+
+- Auditoria de layout shift: em todas as páginas os botões da barra superior se deslocavam para a esquerda em dois passos
+  depois do loader sair — a engrenagem de Configurações entrava no `#site-nav-settings-slot` (vazio e `display: none` até
+  `settings.js` rodar, +40 px) e o ícone do "Apoie!" aparecia quando `content.js` aplicava a `navbar.json` (+22 px), empurrando
+  os links do menu.
+- `.site-nav-settings-slot` agora reserva `min-width/min-height: 40px` (o tamanho da engrenagem), sem a regra `:empty`.
+  `.site-nav-support-icon[hidden]` reserva o espaço do ícone de forma invisível; `applyNavbarIcon()` em `content.js` marca
+  `data-icon-none` quando a configuração diz "sem ícone", e aí o espaço some.
+- `navbar.css` e `content.js` passam a `?v=48.6.6` em todas as páginas (HTML, preloads, `validate-content.py`,
+  `reading-mode.test.mjs` e `settings-placement.test.mjs`).
+
 ## V48.6.5 — Jogos sem pulo no carregamento
 
 - Mesma auditoria de layout shift, agora em Jogos (CLS 0,50 no celular, 0,32 no desktop): o aviso legal e o rodapé

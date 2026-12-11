@@ -190,6 +190,8 @@
         const svg = icons.create(name, "site-nav-item-icon-svg");
         slot.replaceChildren();
         slot.hidden = !svg;
+        /* Sem ícone de verdade: libera o espaço que o CSS reserva enquanto o slot está hidden. */
+        slot.toggleAttribute("data-icon-none", !svg);
         if (svg) slot.appendChild(svg);
     }
 

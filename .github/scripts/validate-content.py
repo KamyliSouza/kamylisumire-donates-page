@@ -2204,12 +2204,12 @@ def validate_architecture() -> None:
 
     for rel, html in (("index.html", index), ("doacoes/index.html", donations), ("blog/index.html", blog_index), ("404.html", not_found)):
         for asset in (
-            "js/core/content.js?v=48.3.69",
+            "js/core/content.js?v=48.6.6",
             "js/core/mobile-overlay.js?v=48.3.47",
             "js/core/navbar.js?v=48.6.0",
             "js/core/external-links.js?v=47",
             "js/core/footer.js?v=48.6.3",
-            "css/core/navbar.css?v=48.6.0",
+            "css/core/navbar.css?v=48.6.6",
         ):
             if asset not in html:
                 error(f"{rel}: cache-buster V47 ausente para {asset.split('?')[0]}.")
@@ -2241,7 +2241,7 @@ def validate_architecture() -> None:
             error(f"{rel}: controlador mobile V48.3.47 ausente.")
         if "js/core/navbar.js?v=48.6.0" not in html:
             error(f"{rel}: cache-buster V48.3.47 ausente para js/core/navbar.js.")
-        if "js/core/content.js?v=48.3.69" not in html:
+        if "js/core/content.js?v=48.6.6" not in html:
             error(f"{rel}: cache-buster V48.3.64 ausente para js/core/content.js.")
 
     for asset in (
@@ -4104,8 +4104,8 @@ def validate_security_contracts() -> None:
 READING_MODE_VERSION = "48.3.64"  # preferences.js
 SETTINGS_VERSION = "48.3.66"  # settings.js (Configurações na navbar)
 FOOTER_JS_VERSION = "48.6.3"  # footer.js (link Contato com mailto: validado)
-CONTENT_JS_VERSION = "48.3.69"  # content.js (V48.3.69: item Agenda da navbar aponta para /agenda/)
-NAVBAR_CSS_VERSION = "48.6.0"  # css/core/navbar.css (destaque da engrenagem só com o painel aberto)
+CONTENT_JS_VERSION = "48.6.6"  # content.js (V48.6.6: ícone do Apoie! reserva espaço até a navbar.json chegar)
+NAVBAR_CSS_VERSION = "48.6.6"  # css/core/navbar.css (V48.6.6: engrenagem e ícone do Apoie! reservam espaço)
 READING_CSS_VERSION = "48.3.66"  # css/core/reading.css
 FAVICON_JS_VERSION = "48.3.77"  # favicon.js: ícone gerado com a cor do tema
 

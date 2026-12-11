@@ -449,6 +449,9 @@ hardcoded no Hero/Navbar.
   `text` vazio + `ariaLabel` em `buttons.json`), no slot `#site-nav-settings-slot` dentro de
   `.site-nav-actions`, **antes** do slot opcional de Apoiar. Nunca o coloque em
   `.site-nav-support-wrap` (pode ficar `hidden`).
+- O slot reserva `40px × 40px` (sem regra `:empty`) e o ícone do Apoie! reserva espaço invisível enquanto está `hidden`
+  (`data-icon-none` o libera quando a `navbar.json` diz "sem ícone"): é o que impede a barra de crescer e empurrar o menu
+  depois do loader. Não volte a esconder o slot vazio nem o ícone com `display: none`.
 - `js/core/settings.js` monta botão e painel (`#siteSettingsPopover`). O painel é anexado a
   `<body>` (não à navbar nem ao rodapé), é `position: fixed`, **opaco** (`--card-bg` composto
   sobre `--bg-color`) e sem `backdrop-filter`, porque flutua sobre texto. No celular é
