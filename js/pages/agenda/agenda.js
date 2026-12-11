@@ -280,6 +280,7 @@
             console.error("Falha ao carregar a agenda:", error);
             els.panel.hidden = true;
             els.status.hidden = false;
+            els.status.dataset.state = "error";
             els.status.textContent = "Não foi possível carregar a agenda agora. Tente novamente em instantes.";
         }
     }

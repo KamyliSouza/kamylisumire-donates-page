@@ -92,6 +92,7 @@ REQUIRED_FILES = (
     ".github/tests/settings-placement.test.mjs",
     ".github/tests/agenda-week.test.mjs",
     ".github/tests/footer-contact.test.mjs",
+    ".github/tests/layout-shift.test.mjs",
     ".github/tests/steam-client.test.mjs",
     "js/core/settings.js",
     "js/pages/blog/blog.js",
@@ -1182,7 +1183,7 @@ def validate_view_mode() -> None:
         error("js/core/view-mode.js: a preferência fica só no navegador; sem rede.")
 
     for rel, page, script, stylesheet, buttons, version in (
-        ("agenda/index.html", "agenda", "js/pages/agenda/agenda.js", "css/pages/agenda.css", ("agendaViewStandard", "agendaViewCompact"), "48.6.0"),
+        ("agenda/index.html", "agenda", "js/pages/agenda/agenda.js", "css/pages/agenda.css", ("agendaViewStandard", "agendaViewCompact"), "48.6.4"),
         ("jogos/index.html", "jogos", "js/pages/jogos/jogos.js", "css/pages/jogos.css", ("jogosViewPoster", "jogosViewCompact"), "48.6.0"),
     ):
         html = read_text(rel)

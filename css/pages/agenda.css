@@ -5,6 +5,12 @@
 .agenda-intro p { max-width: 720px; margin: 0; color: var(--subtitle-color); font-size: .96rem; font-weight: 600; line-height: 1.62; }
 .agenda-state { margin: 0; padding: 18px 20px; color: var(--subtitle-color); font-weight: 700; text-align: center; }
 .agenda-state[hidden], .agenda-panel[hidden] { display: none; }
+/*
+ * Enquanto a agenda carrega, o aviso ocupa a altura de uma tela: quando o painel da semana chega,
+ * o aviso legal e o rodapé já estavam abaixo da dobra e não são empurrados diante de quem lê
+ * (antes pulavam para fora da tela). Em erro, o aviso volta ao tamanho normal.
+ */
+.agenda-state[data-state="loading"]:not([hidden]) { display: grid; place-items: center; min-height: 100vh; min-height: 100svh; }
 
 /*
  * Tema: as cores do painel ficam em variáveis --ag-* (escuro é o padrão histórico).

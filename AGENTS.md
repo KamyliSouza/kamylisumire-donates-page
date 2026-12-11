@@ -281,6 +281,8 @@ pelos Helpers: exatamente sete dias, de domingo a sábado. Pode ser gerado por
   de imagem da Steam. Textos entram por `textContent`. O item Agenda da Navbar aponta para
   `/agenda/` (em `navbar.json` e no fallback de `content.js`); a Home mantém a sua seção
   `#agenda`.
+  O aviso `#agendaStatus` nasce com `data-state="loading"` e ocupa a altura de uma tela até a agenda chegar
+  (evita que o aviso legal e o rodapé pulem); `agenda.js` troca para `data-state="error"` em falha. Não remova essa reserva.
 - **Modo compacto da `/agenda/`:** alternador `#agendaViewStandard`/`#agendaViewCompact` (`.agenda-view-switch`,
   `aria-pressed`) no cabeçalho do painel. `agenda.js` guarda a semana em `state.week` e redesenha os dias com
   `renderDay(day, compact)`: no compacto o cartão **mantém** `.agenda-day-art`, mas só como uma **faixa à direita**

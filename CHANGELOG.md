@@ -7,6 +7,15 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.6.4 — Agenda sem pulo no carregamento
+
+- Auditoria de layout shift (Slow 4G, sem cache, 390 px e 1440 px): na Agenda, o aviso legal e o rodapé saltavam
+  para fora da tela quando o painel da semana chegava (CLS 0,62 no celular, 0,31 no desktop). A linha
+  "Carregando agenda..." agora ocupa a altura de uma tela (`.agenda-state[data-state="loading"]`), então o que fica abaixo
+  já está fora da dobra e não se mexe. Em erro, `agenda.js` troca para `data-state="error"` e o aviso volta ao tamanho normal.
+- `agenda.css` e `agenda.js` passam a `?v=48.6.4` (HTML, `validate_view_mode()` e `view-mode.test.mjs`).
+- Novo `.github/tests/layout-shift.test.mjs`, que vai reunir os testes de regressão desta auditoria.
+
 ## V48.6.3 — Contato no rodapé
 
 - O rodapé ganha o link **Contato** (`mailto:contato@kamylisumire.com`) no fim da linha de links, depois de "Uso de IA".
