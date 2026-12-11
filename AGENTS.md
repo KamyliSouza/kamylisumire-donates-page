@@ -195,6 +195,7 @@ sitemap (ver [SEO](#11-seo-e-publicação)).
 - Reviews, notas, playlists, episódios e links pessoais ficam somente em `data/content/jogos-editorial.json`, associados por `gameId` (ID original de 24 caracteres do cartão). Esse arquivo é manual, independente do sincronizador e nunca deve ser sobrescrito por `sync-jogos.mjs`.
 - `/jogos/` combina `jogos.json` e `jogos-editorial.json` no navegador. Se o JSON editorial estiver ausente ou inválido, a lista de jogos continua disponível sem as fichas.
 - A página apresenta playlists e VODs por links externos; não incorpora players, iframe ou chat e não usa YouTube Data API.
+- `#jogosState` nasce com `data-state="loading"` e ocupa a altura de uma tela até a lista chegar; `jogos.js` passa para `data-state="message"` (vazio/erro). `.jogos-filters` mantém `min-height: 68px`. Ambos evitam layout shift; não remova.
 - Interface de `/jogos/` (`jogos.js` + `jogos.css`):
   - **Cartão:** `article.jogo-card` contém `div.jogo-card-media`, `div.jogo-card-shade`, `div.jogo-card-content`
     (com o `<h2>` do jogo, o status e o selo "Ficha editorial") e, por último, `button.jogo-card-open`, uma

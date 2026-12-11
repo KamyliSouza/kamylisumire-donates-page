@@ -7,6 +7,16 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.6.5 — Jogos sem pulo no carregamento
+
+- Mesma auditoria de layout shift, agora em Jogos (CLS 0,50 no celular, 0,32 no desktop): o aviso legal e o rodapé
+  saltavam quando a lista chegava, e a busca e o alternador Pôsteres/Compacto desciam de 8 a 40 px porque o bloco de
+  filtros nascia vazio (28 px) e crescia para 68 px.
+- `#jogosState` nasce com `data-state="loading"` e ocupa a altura de uma tela; `jogos.js` passa para `data-state="message"`
+  quando os dados chegam (lista vazia, filtro sem resultado) ou falham, e o aviso volta ao tamanho normal.
+  `.jogos-filters` ganha `min-height: 68px` (a altura final com os botões).
+- `jogos.css` e `jogos.js` passam a `?v=48.6.5` (HTML, `validate-content.py` e `view-mode.test.mjs`).
+
 ## V48.6.4 — Agenda sem pulo no carregamento
 
 - Auditoria de layout shift (Slow 4G, sem cache, 390 px e 1440 px): na Agenda, o aviso legal e o rodapé saltavam

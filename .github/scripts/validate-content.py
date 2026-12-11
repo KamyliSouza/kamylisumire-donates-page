@@ -1184,7 +1184,7 @@ def validate_view_mode() -> None:
 
     for rel, page, script, stylesheet, buttons, version in (
         ("agenda/index.html", "agenda", "js/pages/agenda/agenda.js", "css/pages/agenda.css", ("agendaViewStandard", "agendaViewCompact"), "48.6.4"),
-        ("jogos/index.html", "jogos", "js/pages/jogos/jogos.js", "css/pages/jogos.css", ("jogosViewPoster", "jogosViewCompact"), "48.6.0"),
+        ("jogos/index.html", "jogos", "js/pages/jogos/jogos.js", "css/pages/jogos.css", ("jogosViewPoster", "jogosViewCompact"), "48.6.5"),
     ):
         html = read_text(rel)
         for asset, asset_version in (("js/core/view-mode.js", "48.5.2"), (script, version), (stylesheet, version)):
@@ -2275,10 +2275,10 @@ def validate_architecture() -> None:
     if "css/pages/artes.css?v=48.6.0" not in artes_index:
         error("artes/index.html: cache-buster V48.3.58 ausente para css/pages/artes.css.")
 
-    if "css/pages/jogos.css?v=48.6.0" not in jogos_index:
-        error("jogos/index.html: cache-buster V48.6.0 ausente para css/pages/jogos.css.")
-    if "js/pages/jogos/jogos.js?v=48.6.0" not in jogos_index:
-        error("jogos/index.html: cache-buster V48.6.0 ausente para js/pages/jogos/jogos.js.")
+    if "css/pages/jogos.css?v=48.6.5" not in jogos_index:
+        error("jogos/index.html: cache-buster V48.6.5 ausente para css/pages/jogos.css.")
+    if "js/pages/jogos/jogos.js?v=48.6.5" not in jogos_index:
+        error("jogos/index.html: cache-buster V48.6.5 ausente para js/pages/jogos/jogos.js.")
 
     # V48.3.18: filtros de Jogos, Blog e Galeria permanecem em uma única linha
     # rolável, sem aumentar a altura da barra conforme novas categorias/tags surgem.

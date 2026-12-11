@@ -564,6 +564,7 @@
             const data = await response.json();
             if (data?.version !== 1 || !Array.isArray(data.lists) || !Array.isArray(data.games)) throw new Error("Contrato de jogos inválido");
             state.data = data;
+            els.status.dataset.state = "message";
             state.pageSize = pageSize;
             els.tools.hidden = false;
             /* V48.5.2 — lembra o modo escolhido (Pôsteres/Compacto) neste navegador. */
@@ -574,6 +575,7 @@
         } catch (error) {
             console.error("Falha ao carregar jogos:", error);
             els.status.hidden = false;
+            els.status.dataset.state = "message";
             els.status.textContent = "Não foi possível carregar a lista de jogos agora.";
             if (els.resultsStatus) els.resultsStatus.textContent = "Não foi possível carregar a lista de jogos.";
         }

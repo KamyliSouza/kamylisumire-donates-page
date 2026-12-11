@@ -13,7 +13,7 @@
     max-width: 100%;
 }
 
-.jogos-filters { width: 100%; display: flex; align-items: center; min-width: 0; max-width: 100%; flex-wrap: nowrap; gap: 8px; padding-block: 14px; padding-inline: 6px; overflow-x: auto; overflow-y: hidden; overscroll-behavior-inline: contain; scroll-padding-inline: 48px; scrollbar-width: none; }
+.jogos-filters { width: 100%; display: flex; align-items: center; min-width: 0; max-width: 100%; flex-wrap: nowrap; gap: 8px; padding-block: 14px; padding-inline: 6px; min-height: 68px; overflow-x: auto; overflow-y: hidden; overscroll-behavior-inline: contain; scroll-padding-inline: 48px; scrollbar-width: none; }
 .jogos-filter-scroll.can-scroll-prev .jogos-filters { -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 52px, #000 100%); mask-image: linear-gradient(90deg, transparent 0, #000 52px, #000 100%); }
 .jogos-filter-scroll.can-scroll-next .jogos-filters { -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 52px), transparent 100%); mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 52px), transparent 100%); }
 .jogos-filter-scroll.can-scroll-prev.can-scroll-next .jogos-filters { -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 52px, #000 calc(100% - 52px), transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 52px, #000 calc(100% - 52px), transparent 100%); }
@@ -63,6 +63,12 @@
 .jogos-pagination-gap { min-width: 12px; color: var(--subtitle-color); font-size: .9rem; font-weight: 900; text-align: center; user-select: none; }
 .jogos-state, .jogos-notice { padding: 18px 20px; }
 .jogos-state { margin: 0; color: var(--subtitle-color); font-weight: 700; text-align: center; }
+/*
+ * Enquanto a lista carrega, o aviso ocupa a altura de uma tela: quando os jogos chegam, o aviso legal e o rodapé
+ * já estavam abaixo da dobra e não são empurrados (antes pulavam para fora da tela). Em erro ou lista vazia
+ * (`data-state="message"`) o aviso volta ao tamanho normal.
+ */
+.jogos-state[data-state="loading"]:not([hidden]) { display: grid; place-items: center; min-height: 100vh; min-height: 100svh; }
 .jogos-state[hidden] { display: none; }
 .jogos-notice { margin-top: 4px; }
 .jogos-notice h2 { margin: 0 0 7px; color: var(--text-color); font-size: 1rem; font-weight: 900; }
