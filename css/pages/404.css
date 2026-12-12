@@ -5,6 +5,7 @@
 .not-found {
     width: min(1120px, calc(100% - 32px));
     min-height: calc(100vh - 150px);
+    min-height: calc(100svh - 150px);
 
     display: grid;
     place-items: center;
@@ -62,6 +63,7 @@
     .not-found {
         width: min(100% - 24px, 1120px);
         min-height: calc(100vh - 130px);
+        min-height: calc(100svh - 130px);
 
         padding: 28px 0;
     }

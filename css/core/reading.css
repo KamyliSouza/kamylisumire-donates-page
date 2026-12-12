@@ -194,14 +194,16 @@ html[data-reading="on"] {
     text-underline-offset: 0.2em;
 }
 
-:root[data-reading="on"] :is(
-    .blog-article-body,
-    .privacy-section,
-    .privacy-lead,
-    .section-note,
-    .site-footer p
-) a:not(.button):hover {
-    text-decoration-thickness: 0.14em;
+@media (hover: hover) and (pointer: fine) {
+    :root[data-reading="on"] :is(
+        .blog-article-body,
+        .privacy-section,
+        .privacy-lead,
+        .section-note,
+        .site-footer p
+    ) a:not(.button):hover {
+        text-decoration-thickness: 0.14em;
+    }
 }
 
 /* Botões (.button) dentro de textos mantêm as cores e o desenho dos próprios
@@ -225,10 +227,16 @@ html[data-reading="on"] {
 /* Selo "Ver na Steam" sobre a capa do jogo: fundo sólido, para o contraste do
    texto branco não depender da imagem que estiver por trás */
 :root[data-reading="on"] .jogo-card-steam,
-:root[data-reading="on"] .jogo-card-steam:hover,
 :root[data-reading="on"] .jogo-card-steam:focus-visible {
     background-color: #1d1a1d;
     border-color: rgba(255, 255, 255, 0.7);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    :root[data-reading="on"] .jogo-card-steam:hover {
+        background-color: #1d1a1d;
+        border-color: rgba(255, 255, 255, 0.7);
+    }
 }
 
 /* ---------------------------------------------------------
@@ -288,8 +296,10 @@ html[data-reading="on"] {
     cursor: pointer;
 }
 
-.reading-toggle:hover {
-    border-color: var(--primary-text);
+@media (hover: hover) and (pointer: fine) {
+    .reading-toggle:hover {
+        border-color: var(--primary-text);
+    }
 }
 
 .reading-toggle:focus-visible {

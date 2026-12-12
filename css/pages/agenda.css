@@ -342,7 +342,9 @@
 }
 @media (prefers-reduced-motion: no-preference) {
     .agenda-day { transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; }
-    .agenda-day:hover { transform: translateY(-2px); border-color: var(--ag-hover-border); box-shadow: 0 12px 28px var(--ag-hover-shadow); }
+    @media (hover: hover) and (pointer: fine) {
+        .agenda-day:hover { transform: translateY(-2px); border-color: var(--ag-hover-border); box-shadow: 0 12px 28px var(--ag-hover-shadow); }
+    }
 }
 
 /* ---------- V48.5.2 — Seletor Padrão/Compacto e modo compacto (preferência salva) ---------- */

@@ -134,9 +134,14 @@
     pointer-events: none;
 }
 
-.artes-filter-arrow:hover:not(:disabled),
 .artes-filter-arrow:focus-visible {
     transform: translateY(-50%) scale(1.04);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .artes-filter-arrow:hover:not(:disabled) {
+        transform: translateY(-50%) scale(1.04);
+    }
 }
 .artes-filter-arrow:active:not(:disabled) {
     transform: translateY(-50%) scale(.94);
@@ -223,11 +228,17 @@
     transition: color .18s ease, background-color .18s ease;
 }
 
-.artes-search-field-toggle:hover,
 .artes-search-field-toggle:focus-visible,
 .artes-search-field-toggle[aria-expanded="true"] {
     color: var(--primary-text);
     background: var(--primary-soft);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .artes-search-field-toggle:hover {
+        color: var(--primary-text);
+        background: var(--primary-soft);
+    }
 }
 
 .artes-search-field-chevron {
@@ -315,10 +326,16 @@
     transform: translateY(-2px) rotate(-45deg);
 }
 
-.artes-search-field-option:hover,
 .artes-search-field-option:focus-visible {
     color: var(--primary-text);
     background: var(--primary-soft);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .artes-search-field-option:hover {
+        color: var(--primary-text);
+        background: var(--primary-soft);
+    }
 }
 
 .artes-search-field-option[aria-selected="true"] {
@@ -392,12 +409,20 @@
     transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
 }
 
-.arte-card:hover,
 .arte-card:focus-visible {
     transform: translateY(-3px);
     border-color: var(--primary-color);
     box-shadow: 0 14px 34px rgba(0, 0, 0, .20);
     outline: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .arte-card:hover {
+        transform: translateY(-3px);
+        border-color: var(--primary-color);
+        box-shadow: 0 14px 34px rgba(0, 0, 0, .20);
+        outline: none;
+    }
 }
 
 .arte-media {
@@ -414,7 +439,9 @@
     transition: opacity .24s ease, transform .34s ease;
 }
 
-.arte-card:hover .arte-media img { transform: scale(1.018); }
+@media (hover: hover) and (pointer: fine) {
+    .arte-card:hover .arte-media img { transform: scale(1.018); }
+}
 .arte-media.is-loaded img { opacity: 1; }
 
 .arte-image-loader {

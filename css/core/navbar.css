@@ -61,11 +61,18 @@
         background-color .18s ease;
 }
 
-.site-brand:hover,
 .site-brand:focus-visible {
     background-color: var(--notice-bg);
     transform: scale(1.04);
     outline: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .site-brand:hover {
+        background-color: var(--notice-bg);
+        transform: scale(1.04);
+        outline: none;
+    }
 }
 
 .site-brand-logo {
@@ -99,9 +106,14 @@
         transform .18s ease;
 }
 
-.site-brand:hover .site-brand-logo,
 .site-brand:focus-visible .site-brand-logo {
     transform: scale(1.04);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .site-brand:hover .site-brand-logo {
+        transform: scale(1.04);
+    }
 }
 
 /*
@@ -184,7 +196,6 @@
         transform .18s ease;
 }
 
-.site-nav-link:hover,
 .site-nav-link:focus-visible,
 .site-nav-link.is-active {
     color: var(--primary-text);
@@ -192,8 +203,18 @@
     outline: none;
 }
 
-.site-nav-link:hover {
-    transform: translateY(-1px);
+@media (hover: hover) and (pointer: fine) {
+    .site-nav-link:hover {
+        color: var(--primary-text);
+        background-color: var(--primary-soft);
+        outline: none;
+    }
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .site-nav-link:hover {
+        transform: translateY(-1px);
+    }
 }
 
 .site-nav-item-icon {

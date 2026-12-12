@@ -360,6 +360,17 @@ Botões que não são CTAs de texto usam só `.chip`, `.segmented`, `.icon-butto
 cor, raio, altura ou estado ativo de um controle. O botão de apoio é sempre `.button-donate` (tamanho `-sm`, padrão ou
 `-lg`). `controls.css` carrega antes do CSS da página e depois de `navbar.css`.
 
+Toque no celular (garantido por `mobile-native.test.mjs`):
+
+- Todo `:hover` do CSS fica dentro de `@media (hover: hover) and (pointer: fine)`; `:focus-visible` e estados ativos
+  ficam fora, para o teclado funcionar em qualquer aparelho. O hover grudava depois do toque.
+- `button`, `[role="button"]` e `summary` têm `touch-action: manipulation` e `user-select: none` (regra no topo de
+  `controls.css`); links e texto de conteúdo continuam selecionáveis.
+- Campos de texto têm 16 px ou mais (o iOS dá zoom na página abaixo disso); `html` fixa `text-size-adjust: 100%`;
+  alturas de tela cheia usam `svh` (a 404 mantém `100vh` só como reserva).
+- `<meta name="theme-color">` existe em duas versões por `prefers-color-scheme` (claro `#B35EAF`, escuro `#19141B`) e
+  `preferences.js` (`syncThemeColor()` em `apply()`) coloca nas duas a cor do tema escolhido, automático ou manual.
+
 ### Navbar
 
 `data/content/navbar.json` (`version: 2`) é a fonte única dos nove itens clicáveis. As chaves

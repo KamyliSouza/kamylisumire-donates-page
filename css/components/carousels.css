@@ -41,9 +41,7 @@
     right: 8px;
 }
 
-.lives-carousel-button:hover:not(:disabled),
 .lives-carousel-button:focus-visible:not(:disabled),
-.agenda-carousel-button:hover:not(:disabled),
 .agenda-carousel-button:focus-visible:not(:disabled) {
     color: var(--button-text);
     background-color: var(--button-bg);
@@ -52,6 +50,19 @@
     box-shadow: 0 9px 26px rgba(179, 94, 175, .28);
 
     transform: translateY(-50%) scale(1.06);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .lives-carousel-button:hover:not(:disabled),
+    .agenda-carousel-button:hover:not(:disabled) {
+        color: var(--button-text);
+        background-color: var(--button-bg);
+        border-color: var(--button-bg);
+
+        box-shadow: 0 9px 26px rgba(179, 94, 175, .28);
+
+        transform: translateY(-50%) scale(1.06);
+    }
 }
 
 .lives-carousel-button:active:not(:disabled),

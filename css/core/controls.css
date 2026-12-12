@@ -1,3 +1,16 @@
+/*
+ * Toque (V48.6.7): controles respondem na hora (sem esperar o duplo toque) e o toque longo não seleciona o
+ * rótulo nem abre o menu de cópia no iOS. Só em controles: texto de conteúdo continua selecionável.
+ */
+button,
+[role="button"],
+summary {
+    touch-action: manipulation;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
 /* =========================================================
    CONTROLES PADRÃO — V48.6.0
    Quatro componentes compartilhados por todas as páginas. O CSS de página só
@@ -210,14 +223,22 @@
     transition: var(--control-transition);
 }
 
-.button-donate:hover,
 .button-donate:focus-visible,
 .button-donate.is-active {
     color: var(--button-text);
     background-color: var(--button-bg-hover);
 }
 
-.button-donate:hover { transform: translateY(-1px); }
+@media (hover: hover) and (pointer: fine) {
+    .button-donate:hover {
+        color: var(--button-text);
+        background-color: var(--button-bg-hover);
+    }
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .button-donate:hover { transform: translateY(-1px); }
+}
 
 /* Tamanhos: só a altura e o texto mudam; forma, cor e ícone são sempre os mesmos. */
 .button-donate-sm {
@@ -239,10 +260,16 @@
     box-shadow: none;
 }
 
-.button-donate-outline:hover,
 .button-donate-outline:focus-visible {
     color: var(--primary-text);
     background-color: var(--notice-bg);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .button-donate-outline:hover {
+        color: var(--primary-text);
+        background-color: var(--notice-bg);
+    }
 }
 
 @media (forced-colors: active) {
@@ -252,5 +279,7 @@
 
 @media (prefers-reduced-motion: reduce) {
     .chip, .segmented-button, .icon-button, .button-donate { transition-duration: .01ms !important; }
-    .button-donate:hover { transform: none; }
+    @media (hover: hover) and (pointer: fine) {
+        .button-donate:hover { transform: none; }
+    }
 }

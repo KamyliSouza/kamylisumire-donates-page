@@ -19,11 +19,11 @@ const PAGES = [
   "uso-de-ia/index.html",
 ];
 
-const READING_VERSION = "48.3.64"; // preferences.js
+const READING_VERSION = "48.6.7"; // preferences.js (V48.6.7: theme-color acompanha o tema)
 const SETTINGS_VERSION = "48.3.66"; // settings.js (V48.3.66: Configurações na navbar)
 const FOOTER_JS_VERSION = "48.6.3"; // footer.js (link Contato)
 const CONTENT_JS_VERSION = "48.6.6"; // content.js (V48.6.6: ícone do Apoie! reserva espaço até a navbar.json chegar)
-const READING_CSS_VERSION = "48.3.66"; // css/core/reading.css
+const READING_CSS_VERSION = "48.6.7"; // css/core/reading.css
 const readingCss = read("css/core/reading.css");
 
 /* ---------- utilidades ---------- */

@@ -30,7 +30,6 @@
         transform .18s ease;
 }
 
-.lives-channel-link:hover,
 .lives-channel-link:focus-visible {
     opacity: .82;
 
@@ -38,6 +37,17 @@
 
     outline: none;
     text-decoration: underline;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .lives-channel-link:hover {
+        opacity: .82;
+
+        transform: translateY(-1px);
+
+        outline: none;
+        text-decoration: underline;
+    }
 }
 
 .lives-description {
@@ -132,7 +142,6 @@
         transform .18s ease;
 }
 
-.live-card:hover,
 .live-card:focus-visible {
     border-color: var(--primary-color);
 
@@ -143,6 +152,20 @@
     transform: translateY(-2px);
 
     outline: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .live-card:hover {
+        border-color: var(--primary-color);
+
+        box-shadow:
+            0 8px 22px rgba(0, 0, 0, .11),
+            0 0 0 1px var(--primary-soft);
+
+        transform: translateY(-2px);
+
+        outline: none;
+    }
 }
 
 .live-card-media {
@@ -253,9 +276,14 @@
         transition: none;
     }
 
-    .live-card:hover,
     .live-card:focus-visible {
         transform: none;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+        .live-card:hover {
+            transform: none;
+        }
     }
 }
 
@@ -264,9 +292,14 @@
     transition: none;
 }
 
-:root[data-performance="reduced"] .live-card:hover,
 :root[data-performance="reduced"] .live-card:focus-visible {
     transform: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    :root[data-performance="reduced"] .live-card:hover {
+        transform: none;
+    }
 }
 
 /* =========================================================

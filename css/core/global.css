@@ -11,6 +11,10 @@ html {
     scroll-behavior: smooth;
     scroll-padding-top: 90px;
     overscroll-behavior: none;
+
+    /* Sem inflar a fonte em paisagem no iPhone (o tamanho do texto é escolha do modo leitura). */
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 body {
@@ -196,8 +200,10 @@ html.site-page-leaving .skip-link {
         color .2s ease;
 }
 
-.button:hover {
-    transform: translateY(-2px);
+@media (hover: hover) and (pointer: fine) {
+    .button:hover {
+        transform: translateY(-2px);
+    }
 }
 
 .button-primary {
@@ -205,9 +211,11 @@ html.site-page-leaving .skip-link {
     background-color: var(--button-bg);
 }
 
-.button-primary:hover {
-    background-color: var(--button-bg-hover);
-    box-shadow: 0 6px 18px rgba(179, 94, 175, 0.30);
+@media (hover: hover) and (pointer: fine) {
+    .button-primary:hover {
+        background-color: var(--button-bg-hover);
+        box-shadow: 0 6px 18px rgba(179, 94, 175, 0.30);
+    }
 }
 
 .button-outline {
@@ -217,8 +225,10 @@ html.site-page-leaving .skip-link {
     border-color: var(--primary-color);
 }
 
-.button-outline:hover {
-    background-color: var(--notice-bg);
+@media (hover: hover) and (pointer: fine) {
+    .button-outline:hover {
+        background-color: var(--notice-bg);
+    }
 }
 
 /* =========================================================
@@ -299,11 +309,18 @@ html.site-page-leaving .skip-link {
     text-decoration: none;
 }
 
-.site-footer a:hover,
 .site-footer a:focus-visible {
     text-decoration: underline;
 
     outline: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .site-footer a:hover {
+        text-decoration: underline;
+
+        outline: none;
+    }
 }
 
 /*
@@ -418,13 +435,22 @@ html.site-page-leaving .skip-link {
     cursor: pointer;
 }
 
-.site-settings-close:hover,
 .site-settings-close:focus-visible {
     color: var(--primary-color);
     background-color: var(--notice-bg);
     border-color: var(--card-border);
 
     outline: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .site-settings-close:hover {
+        color: var(--primary-color);
+        background-color: var(--notice-bg);
+        border-color: var(--card-border);
+
+        outline: none;
+    }
 }
 
 .site-settings-group {
@@ -516,9 +542,11 @@ html.site-page-leaving .skip-link {
     outline-offset: 2px;
 }
 
-.site-settings-option input:not(:disabled) + span:hover {
-    border-color: var(--primary-color);
-    transform: translateY(-1px);
+@media (hover: hover) and (pointer: fine) {
+    .site-settings-option input:not(:disabled) + span:hover {
+        border-color: var(--primary-color);
+        transform: translateY(-1px);
+    }
 }
 
 .site-settings-option input:disabled + span {

@@ -32,28 +32,42 @@
 .jogos-filter-arrow-next { right: 3px; }
 .jogos-filter-arrow[hidden] { display: none; }
 .jogos-filter-arrow:disabled { opacity: 0; visibility: hidden; pointer-events: none; }
-.jogos-filter-arrow:hover:not(:disabled), .jogos-filter-arrow:focus-visible { transform: translateY(-50%) scale(1.04); }
+.jogos-filter-arrow:focus-visible { transform: translateY(-50%) scale(1.04); }
+
+@media (hover: hover) and (pointer: fine) {
+    .jogos-filter-arrow:hover:not(:disabled) { transform: translateY(-50%) scale(1.04); }
+}
 .jogos-filter-arrow:active:not(:disabled) { transform: translateY(-50%) scale(.94); }
 .jogos-filters.is-click-dragging, .jogos-filters.is-click-dragging * { user-select: none; -webkit-user-select: none; }
 .jogos-filters.is-click-dragging { scroll-behavior: auto; }
 @media (hover: hover) and (pointer: fine) { .jogos-filters.horizontal-click-drag { cursor: grab; } .jogos-filters.is-click-dragging { cursor: grabbing; } }
-.jogos-search { flex: 1 1 250px; min-height: 44px; min-width: 0; padding: 0 14px; color: var(--text-color); background: var(--nav-bg); border: 1px solid var(--card-border); border-radius: 14px; font: inherit; font-size: .9rem; font-weight: 700; }
+.jogos-search { flex: 1 1 250px; min-height: 44px; min-width: 0; padding: 0 14px; color: var(--text-color); background: var(--nav-bg); border: 1px solid var(--card-border); border-radius: 14px; font: inherit; font-size: 1rem; font-weight: 700; }
 .jogos-search:focus { border-color: var(--primary-color); box-shadow: 0 0 0 3px var(--primary-soft); outline: none; }
 .jogos-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px; }
 .jogo-card { position: relative; min-width: 0; overflow: hidden; isolation: isolate; border: 2px solid var(--card-border); border-radius: 20px; box-shadow: var(--shadow-card); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
-.jogo-card:hover, .jogo-card:focus-within { transform: translateY(-3px); border-color: var(--primary-color); box-shadow: 0 14px 34px rgba(0, 0, 0, .20); }
+.jogo-card:focus-within { transform: translateY(-3px); border-color: var(--primary-color); box-shadow: 0 14px 34px rgba(0, 0, 0, .20); }
+
+@media (hover: hover) and (pointer: fine) {
+    .jogo-card:hover { transform: translateY(-3px); border-color: var(--primary-color); box-shadow: 0 14px 34px rgba(0, 0, 0, .20); }
+}
 .jogo-card-media { position: relative; aspect-ratio: 2 / 3; overflow: hidden; background: var(--primary-soft); }
 .jogo-card-placeholder { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 12px; padding: 20px; background: radial-gradient(circle at 50% 42%, var(--primary-soft), transparent 58%), var(--nav-bg); text-align: center; }
 .jogo-card-placeholder-mark { width: 58px; height: 58px; display: block; background: var(--primary-color); -webkit-mask: url('https://assets.kamylisumire.com/logo.webp') center / contain no-repeat; mask: url('https://assets.kamylisumire.com/logo.webp') center / contain no-repeat; filter: drop-shadow(0 6px 16px var(--primary-soft)); opacity: .88; }
 .jogo-card-placeholder-text { color: var(--subtitle-color); font-size: .76rem; font-weight: 800; letter-spacing: .01em; }
 .jogo-card-media img { position: relative; z-index: 1; width: 100%; height: 100%; display: block; object-fit: cover; transition: transform .34s ease; }
-.jogo-card:hover .jogo-card-media img { transform: scale(1.018); }
+@media (hover: hover) and (pointer: fine) {
+    .jogo-card:hover .jogo-card-media img { transform: scale(1.018); }
+}
 .jogo-card-shade { position: absolute; inset: 34% 0 0; z-index: 2; background: linear-gradient(to bottom, transparent 0%, rgba(12, 7, 14, .13) 24%, rgba(12, 7, 14, .64) 68%, rgba(12, 7, 14, .92) 100%); pointer-events: none; }
 .jogo-card-content { position: absolute; inset: auto 0 0; z-index: 3; display: grid; gap: 5px; padding: 44px 14px 13px; color: #fff; text-shadow: 0 2px 10px rgba(0, 0, 0, .82); pointer-events: none; }
 .jogo-card-title { display: block; width: 100%; margin: 0; overflow: hidden; color: #fff; font-size: clamp(.96rem, 1.7vw, 1.12rem); font-weight: 900; line-height: 1.18; letter-spacing: -.012em; text-overflow: ellipsis; white-space: nowrap; }
 .jogo-card-status { overflow: hidden; color: rgba(255, 255, 255, .9); font-size: .78rem; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
 .jogo-card-steam { width: fit-content; min-height: 30px; display: inline-flex; align-items: center; margin-top: 6px; padding: 5px 9px; color: #fff; background: rgba(10, 7, 14, .42); border: 1px solid rgba(255, 255, 255, .28); border-radius: 999px; font-size: .76rem; font-weight: 900; line-height: 1; text-decoration: none; pointer-events: auto; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
-.jogo-card-steam:hover, .jogo-card-steam:focus-visible { color: #fff; background: rgba(10, 7, 14, .62); border-color: rgba(255, 255, 255, .62); outline: none; }
+.jogo-card-steam:focus-visible { color: #fff; background: rgba(10, 7, 14, .62); border-color: rgba(255, 255, 255, .62); outline: none; }
+
+@media (hover: hover) and (pointer: fine) {
+    .jogo-card-steam:hover { color: #fff; background: rgba(10, 7, 14, .62); border-color: rgba(255, 255, 255, .62); outline: none; }
+}
 .jogos-pagination { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 18px auto 4px; padding: 10px 12px; width: fit-content; max-width: 100%; }
 .jogos-pagination[hidden] { display: none; }
 .jogos-pagination-label { margin-right: 2px; color: var(--subtitle-color); font-size: .82rem; font-weight: 800; }
@@ -276,12 +290,20 @@
     cursor: pointer;
 }
 
-.jogo-dialog-close:hover,
 .jogo-dialog-close:focus-visible {
     color: var(--primary-text);
     background: var(--primary-soft);
     border-color: var(--primary-color);
     outline: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .jogo-dialog-close:hover {
+        color: var(--primary-text);
+        background: var(--primary-soft);
+        border-color: var(--primary-color);
+        outline: none;
+    }
 }
 
 /* Coluna lateral (capa + ações) fixa enquanto o conteúdo rola; coluna principal com as seções. */
@@ -353,10 +375,16 @@
     transition: color .18s ease, background-color .18s ease, border-color .18s ease;
 }
 
-.jogo-dialog-action:hover,
 .jogo-dialog-action:focus-visible {
     background: var(--primary-soft);
     border-color: var(--primary-color);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .jogo-dialog-action:hover {
+        background: var(--primary-soft);
+        border-color: var(--primary-color);
+    }
 }
 
 .jogo-dialog-action.is-primary {
@@ -365,11 +393,18 @@
     border-color: var(--button-bg);
 }
 
-.jogo-dialog-action.is-primary:hover,
 .jogo-dialog-action.is-primary:focus-visible {
     color: var(--button-text);
     background: var(--button-bg-hover);
     border-color: var(--button-bg-hover);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .jogo-dialog-action.is-primary:hover {
+        color: var(--button-text);
+        background: var(--button-bg-hover);
+        border-color: var(--button-bg-hover);
+    }
 }
 
 .jogo-dialog-action:focus-visible,
@@ -559,8 +594,10 @@
     transition: background-color .18s ease;
 }
 
-.jogo-dialog-episodes li:hover {
-    background: var(--primary-soft);
+@media (hover: hover) and (pointer: fine) {
+    .jogo-dialog-episodes li:hover {
+        background: var(--primary-soft);
+    }
 }
 
 .jogo-dialog-episodes li:focus-within {
@@ -628,9 +665,11 @@
     cursor: pointer;
 }
 
-.jogo-dialog-more:hover {
-    background: var(--primary-soft);
-    border-color: var(--primary-color);
+@media (hover: hover) and (pointer: fine) {
+    .jogo-dialog-more:hover {
+        background: var(--primary-soft);
+        border-color: var(--primary-color);
+    }
 }
 
 .jogo-dialog-link-list {
@@ -657,9 +696,11 @@
     overflow-wrap: anywhere;
 }
 
-.jogo-dialog-link-list a:hover {
-    background: var(--primary-soft);
-    border-color: var(--primary-color);
+@media (hover: hover) and (pointer: fine) {
+    .jogo-dialog-link-list a:hover {
+        background: var(--primary-soft);
+        border-color: var(--primary-color);
+    }
 }
 
 .jogo-dialog-empty {

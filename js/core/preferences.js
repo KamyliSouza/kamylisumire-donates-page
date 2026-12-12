@@ -367,8 +367,27 @@
             : "manual";
     }
 
+    /*
+     * Cor da barra do navegador (celular). As duas tags do HTML seguem o tema do sistema; quando a
+     * pessoa escolhe claro/escuro à mão, as duas passam a valer a cor do tema escolhido.
+     */
+    const THEME_COLORS = {
+        light: "#B35EAF",
+        dark: "#19141B"
+    };
+
+    function syncThemeColor() {
+        const color = THEME_COLORS[theme] || THEME_COLORS.light;
+
+        document
+            .querySelectorAll('meta[name="theme-color"]')
+            .forEach(meta => meta.setAttribute("content", color));
+    }
+
     function apply() {
         const root = document.documentElement;
+
+        syncThemeColor();
 
         root.dataset.theme = theme;
         root.dataset.themeMode = getThemeMode();

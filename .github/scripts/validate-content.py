@@ -93,6 +93,7 @@ REQUIRED_FILES = (
     ".github/tests/agenda-week.test.mjs",
     ".github/tests/footer-contact.test.mjs",
     ".github/tests/layout-shift.test.mjs",
+    ".github/tests/mobile-native.test.mjs",
     ".github/tests/steam-client.test.mjs",
     "js/core/settings.js",
     "js/pages/blog/blog.js",
@@ -1183,8 +1184,8 @@ def validate_view_mode() -> None:
         error("js/core/view-mode.js: a preferência fica só no navegador; sem rede.")
 
     for rel, page, script, stylesheet, buttons, version in (
-        ("agenda/index.html", "agenda", "js/pages/agenda/agenda.js", "css/pages/agenda.css", ("agendaViewStandard", "agendaViewCompact"), "48.6.4"),
-        ("jogos/index.html", "jogos", "js/pages/jogos/jogos.js", "css/pages/jogos.css", ("jogosViewPoster", "jogosViewCompact"), "48.6.5"),
+        ("agenda/index.html", "agenda", "js/pages/agenda/agenda.js", "css/pages/agenda.css", ("agendaViewStandard", "agendaViewCompact"), "48.6.7"),
+        ("jogos/index.html", "jogos", "js/pages/jogos/jogos.js", "css/pages/jogos.css", ("jogosViewPoster", "jogosViewCompact"), "48.6.7"),
     ):
         html = read_text(rel)
         for asset, asset_version in (("js/core/view-mode.js", "48.5.2"), (script, version), (stylesheet, version)):
@@ -1869,7 +1870,7 @@ def validate_architecture() -> None:
     if "css/components/blog.css" not in index:
         error("index.html: blog.css compartilhado não está carregado.")
 
-    if "css/pages/home.css?v=48.6.0" not in index:
+    if "css/pages/home.css?v=48.6.7" not in index:
         error("index.html: cache-buster V48.3.58 ausente para css/pages/home.css.")
     if "js/pages/home/content.js?v=48.3.60" not in index:
         error("index.html: cache-buster V48.3.60 ausente para js/pages/home/content.js.")
@@ -2183,13 +2184,13 @@ def validate_architecture() -> None:
             error(f"{rel}: cache-buster de page-transitions V46.3 ausente.")
         if "loader.js?v=48.3.57" not in html:
             error(f"{rel}: cache-buster do loader V48.3.57 ausente.")
-        if "global.css?v=48.6.3" not in html:
-            error(f"{rel}: cache-buster do CSS global V48.6.3 ausente.")
+        if "global.css?v=48.6.7" not in html:
+            error(f"{rel}: cache-buster do CSS global V48.6.7 ausente.")
 
     if "loader.js?v=48.3.57" not in not_found:
         error("404.html: cache-buster do loader V48.3.57 ausente.")
-    if "global.css?v=48.6.3" not in not_found:
-        error("404.html: cache-buster do CSS global V48.6.3 ausente.")
+    if "global.css?v=48.6.7" not in not_found:
+        error("404.html: cache-buster do CSS global V48.6.7 ausente.")
 
     # O domínio próprio é a configuração deliberada desde V44.4.
     if "https://api.kamylisumire.com" not in config:
@@ -2209,7 +2210,7 @@ def validate_architecture() -> None:
             "js/core/navbar.js?v=48.6.0",
             "js/core/external-links.js?v=47",
             "js/core/footer.js?v=48.6.3",
-            "css/core/navbar.css?v=48.6.6",
+            "css/core/navbar.css?v=48.6.7",
         ):
             if asset not in html:
                 error(f"{rel}: cache-buster V47 ausente para {asset.split('?')[0]}.")
@@ -2268,17 +2269,17 @@ def validate_architecture() -> None:
 
     if "js/pages/blog/blog.js?v=48.6.0" not in blog_index:
         error("blog/index.html: cache-buster V48.3.19 ausente para js/pages/blog/blog.js.")
-    if "css/pages/blog.css?v=48.6.0" not in blog_index:
+    if "css/pages/blog.css?v=48.6.7" not in blog_index:
         error("blog/index.html: cache-buster V48.3.58 ausente para css/pages/blog.css.")
     if "js/pages/artes/artes.js?v=48.6.0" not in artes_index:
         error("artes/index.html: cache-buster V48.3.52 ausente para js/pages/artes/artes.js.")
-    if "css/pages/artes.css?v=48.6.0" not in artes_index:
+    if "css/pages/artes.css?v=48.6.7" not in artes_index:
         error("artes/index.html: cache-buster V48.3.58 ausente para css/pages/artes.css.")
 
-    if "css/pages/jogos.css?v=48.6.5" not in jogos_index:
-        error("jogos/index.html: cache-buster V48.6.5 ausente para css/pages/jogos.css.")
-    if "js/pages/jogos/jogos.js?v=48.6.5" not in jogos_index:
-        error("jogos/index.html: cache-buster V48.6.5 ausente para js/pages/jogos/jogos.js.")
+    if "css/pages/jogos.css?v=48.6.7" not in jogos_index:
+        error("jogos/index.html: cache-buster V48.6.7 ausente para css/pages/jogos.css.")
+    if "js/pages/jogos/jogos.js?v=48.6.7" not in jogos_index:
+        error("jogos/index.html: cache-buster V48.6.7 ausente para js/pages/jogos/jogos.js.")
 
     # V48.3.18: filtros de Jogos, Blog e Galeria permanecem em uma única linha
     # rolável, sem aumentar a altura da barra conforme novas categorias/tags surgem.
@@ -2417,8 +2418,8 @@ def validate_architecture() -> None:
     for rel in ("index.html", "404.html", "agenda/index.html", "artes/index.html", "blog/index.html",
                 "doacoes/index.html", "jogos/index.html", "privacidade/index.html", "uso-de-ia/index.html"):
         html = read_text(rel)
-        if "css/core/controls.css?v=48.6.0" not in html:
-            error(f"{rel}: css/core/controls.css?v=48.6.0 ausente.")
+        if "css/core/controls.css?v=48.6.7" not in html:
+            error(f"{rel}: css/core/controls.css?v=48.6.7 ausente.")
         elif html.index("css/core/controls.css") > html.index("css/pages/") if "css/pages/" in html else False:
             error(f"{rel}: controls.css deve carregar antes do CSS da página.")
 
@@ -2983,10 +2984,10 @@ def validate_architecture() -> None:
     v4837_assets = {
         "index.html": (
             "css/core/variables.css?v=48.3.58",
-            "css/pages/home.css?v=48.6.0",
-            "css/components/carousels.css?v=48.6.0",
-            "css/components/lives.css?v=48.6.0",
-            "css/components/blog.css?v=48.3.7",
+            "css/pages/home.css?v=48.6.7",
+            "css/components/carousels.css?v=48.6.7",
+            "css/components/lives.css?v=48.6.7",
+            "css/components/blog.css?v=48.6.7",
             "js/pages/home/twitch-live.js?v=48.5.4",
         ),
         "doacoes/index.html": (
@@ -2997,7 +2998,7 @@ def validate_architecture() -> None:
         ),
         "blog/index.html": (
             "css/core/variables.css?v=48.3.58",
-            "css/components/blog.css?v=48.3.7",
+            "css/components/blog.css?v=48.6.7",
         ),
         "artes/index.html": ("css/core/variables.css?v=48.3.58",),
         "jogos/index.html": ("css/core/variables.css?v=48.3.58",),
@@ -3413,7 +3414,7 @@ def validate_architecture() -> None:
         "uso-de-ia/index.html",
     ):
         html = read_text(rel)
-        if "css/core/socials.css?v=48.3.49" not in html:
+        if "css/core/socials.css?v=48.6.7" not in html:
             error(f"{rel}: CSS global de redes V48.3.49 ausente.")
         if "js/core/socials.js?v=48.3.49" not in html:
             error(f"{rel}: runtime global de redes V48.3.49 ausente.")
@@ -3488,7 +3489,7 @@ def validate_architecture() -> None:
     if "window.KamyliCarousel" not in lives_js:
         error("js/pages/home/lives.js: controlador compartilhado ausente.")
 
-    if "css/components/lives.css?v=48.6.0" not in index:
+    if "css/components/lives.css?v=48.6.7" not in index:
         error("index.html: cache-buster V48.3.7 ausente para css/components/lives.css.")
 
     for element_id in ('id="livesTabTwitch"', 'id="livesTabYoutube"'):
@@ -4101,12 +4102,12 @@ def validate_security_contracts() -> None:
         if needle not in worker:
             error(f"workers.js: hardening timing-safe ausente: {needle}")
 
-READING_MODE_VERSION = "48.3.64"  # preferences.js
+READING_MODE_VERSION = "48.6.7"  # preferences.js (V48.6.7: theme-color acompanha o tema)
 SETTINGS_VERSION = "48.3.66"  # settings.js (Configurações na navbar)
 FOOTER_JS_VERSION = "48.6.3"  # footer.js (link Contato com mailto: validado)
 CONTENT_JS_VERSION = "48.6.6"  # content.js (V48.6.6: ícone do Apoie! reserva espaço até a navbar.json chegar)
-NAVBAR_CSS_VERSION = "48.6.6"  # css/core/navbar.css (V48.6.6: engrenagem e ícone do Apoie! reservam espaço)
-READING_CSS_VERSION = "48.3.66"  # css/core/reading.css
+NAVBAR_CSS_VERSION = "48.6.7"  # css/core/navbar.css (V48.6.7: hover só com ponteiro fino)
+READING_CSS_VERSION = "48.6.7"  # css/core/reading.css
 FAVICON_JS_VERSION = "48.3.77"  # favicon.js: ícone gerado com a cor do tema
 
 

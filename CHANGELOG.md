@@ -7,6 +7,23 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.6.7 — Toque no celular (mobile-native)
+
+- Auditoria de "jeito de app" no celular (hover, zoom de campo, barra do navegador, toque). Mudanças:
+  - **Hover que grudava:** os 49 seletores `:hover` que estavam soltos (Jogos, Artes, Agenda, Lives, Blog, Home, menu,
+    rodapé, redes, botões) foram movidos para `@media (hover: hover) and (pointer: fine)`. `:focus-visible` e estados
+    ativos ficaram fora do media query. 13 arquivos de CSS.
+  - **Zoom no iPhone:** `#jogosSearch` passa de 14,4 px para `1rem`.
+  - **`theme-color` por tema:** duas tags por `prefers-color-scheme` em todas as páginas (claro `#B35EAF`, escuro
+    `#19141B`); `preferences.js` atualiza as duas conforme o tema resolvido, inclusive na escolha manual.
+  - **Botões:** `touch-action: manipulation`, `-webkit-touch-callout: none` e `user-select: none` em `button`,
+    `[role="button"]` e `summary` (`controls.css`).
+  - **Menores:** `html { text-size-adjust: 100% }` e `100svh` na 404.
+- Novo `.github/tests/mobile-native.test.mjs` (6 testes): varre todo o CSS e falha se um `:hover` voltar a ficar sem
+  proteção; cobre os demais pontos. Contra o código anterior, os 6 falham.
+- Cache-busters `?v=48.6.7` nos 13 CSS alterados e em `preferences.js` (HTML, `validate-content.py` e testes).
+- Não feito de propósito: alvos de toque abaixo de 44 px (muda a aparência) e verificação em aparelho real.
+
 ## V48.6.6 — Barra superior sem deslocamento
 
 - Auditoria de layout shift: em todas as páginas os botões da barra superior se deslocavam para a esquerda em dois passos

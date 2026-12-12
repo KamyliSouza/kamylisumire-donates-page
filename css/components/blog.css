@@ -27,10 +27,16 @@
     border-top: 1px solid var(--card-border);
 }
 
-.blog-post-row:hover,
 .blog-post-row:focus-visible {
     background-color: var(--notice-bg);
     outline: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .blog-post-row:hover {
+        background-color: var(--notice-bg);
+        outline: none;
+    }
 }
 
 .blog-post-meta {
@@ -104,10 +110,16 @@
         border-color .18s ease;
 }
 
-.blog-post-row:hover .blog-post-arrow,
 .blog-post-row:focus-visible .blog-post-arrow {
     transform: translateX(2px);
     border-color: var(--card-border);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .blog-post-row:hover .blog-post-arrow {
+        transform: translateX(2px);
+        border-color: var(--card-border);
+    }
 }
 
 .blog-empty {
