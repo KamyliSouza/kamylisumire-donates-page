@@ -1,11 +1,11 @@
 {
-  "ultimaAtualizacao": "07/12/2026",
+  "ultimaAtualizacao": "13/12/2026",
   "observacao": "A programação pode mudar. Quando houver alteração de última hora, aviso no Discord.",
   "dias": [
     {
       "id": "domingo",
       "nome": "Domingo",
-      "data": "2026-12-06",
+      "data": "2026-12-13",
       "temLive": true,
       "horario": "19:00",
       "titulo": "OneShot: World Machine Edition",
@@ -35,7 +35,7 @@
     {
       "id": "segunda",
       "nome": "Segunda-feira",
-      "data": "2026-12-07",
+      "data": "2026-12-14",
       "temLive": true,
       "horario": "20:00",
       "titulo": "Witch's Bakery",
@@ -65,7 +65,7 @@
     {
       "id": "terca",
       "nome": "Terça-feira",
-      "data": "2026-12-08",
+      "data": "2026-12-15",
       "temLive": true,
       "horario": "20:00",
       "titulo": "Phantom Blade Zero",
@@ -95,7 +95,7 @@
     {
       "id": "quarta",
       "nome": "Quarta-feira",
-      "data": "2026-12-09",
+      "data": "2026-12-16",
       "temLive": true,
       "horario": "20:00",
       "titulo": "Witch's Bakery",
@@ -125,7 +125,7 @@
     {
       "id": "quinta",
       "nome": "Quinta-feira",
-      "data": "2026-12-10",
+      "data": "2026-12-17",
       "temLive": true,
       "horario": "20:00",
       "titulo": "ReStory: Chill Electronics Repairs",
@@ -155,7 +155,7 @@
     {
       "id": "sexta",
       "nome": "Sexta-feira",
-      "data": "2026-12-11",
+      "data": "2026-12-18",
       "temLive": true,
       "horario": "20:00",
       "titulo": "Nier: Automata",
@@ -185,7 +185,7 @@
     {
       "id": "sabado",
       "nome": "Sábado",
-      "data": "2026-12-12",
+      "data": "2026-12-19",
       "temLive": true,
       "horario": "20:00",
       "titulo": "Baldur's Gate 3",
