@@ -303,6 +303,8 @@ html.site-page-leaving .skip-link {
 }
 
 .site-footer a {
+    min-width: 0;
+    overflow-wrap: anywhere;
     color: var(--primary-text);
 
     font-weight: 800;

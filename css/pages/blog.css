@@ -13,6 +13,7 @@
 }
 
 .blog-intro h1 {
+    overflow-wrap: anywhere;
     margin: 10px 0 7px;
 
     color: var(--primary-color);
@@ -73,6 +74,8 @@
     align-items: stretch;
     gap: 8px;
     flex: 1 1 440px;
+    flex-wrap: wrap;
+    min-width: 0;
     justify-content: flex-end;
 }
 
@@ -84,6 +87,7 @@
     gap: 8px;
     min-height: 44px;
     min-width: 248px;
+    max-width: 100%;
     padding: 0 8px 0 12px;
     color: var(--subtitle-color);
     background: var(--nav-bg);

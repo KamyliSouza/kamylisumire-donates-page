@@ -69,6 +69,10 @@
 .ranking-tabs .tab-btn {
     flex: 1 1 0;
     min-width: 0;
+    /* V48.6.8: rótulo longo quebra em vez de vazar em telas de 320px. */
+    padding-inline: 10px;
+    text-align: center;
+    white-space: normal;
 }
 
 /* =========================================================

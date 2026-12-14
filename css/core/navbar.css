@@ -340,6 +340,8 @@ html.site-page-leaving .site-settings-popover {
         display: block;
         min-width: 0;
         overflow: hidden;
+        /* V48.6.8: sem corte vertical dos descendentes com fonte ampliada. */
+        padding-block: .08em;
         text-align: left;
         text-overflow: ellipsis;
         white-space: nowrap;

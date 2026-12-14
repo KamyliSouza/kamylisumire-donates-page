@@ -7,6 +7,24 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.6.8 — Dados extremos sem corte (break-ui)
+
+- Auditoria com dados no pior caso (títulos de 100+ caracteres, texto sem espaço, fonte do sistema a 200%, 320/390/1440 px).
+  Só CSS; nenhum contrato de JSON mudou. Corrigido:
+  - **Agenda:** o card tinha `aspect-ratio` e `overflow: hidden`, então título e descrição longos eram cortados no meio.
+    O card agora cresce com o texto; a proporção virou piso (`min-height: max(<piso>, … cqw)`) e os tamanhos com dados
+    normais não mudaram (medido de 320 a 1440 px). Um card a 320 px, que já estava cortado, passou de 180 para 198 px.
+  - **Blog:** uma tag ou título sem espaço alargava a linha do post para ~960 px e cortava também o texto vizinho; agora quebra.
+    Cabeçalho e barra de busca deixam de transbordar com fonte ampliada.
+  - **Rodapé:** crédito com nome de usuário muito longo gerava rolagem horizontal em todas as páginas.
+  - **Jogos / Doações / barra superior:** título do cartão sem corte vertical, aba "Todos os tempos" do ranking quebra linha
+    a 320 px e o título mobile da barra não corta descendentes com fonte ampliada.
+- Novo `.github/tests/break-ui.test.mjs` (4 testes estáticos).
+- Cache-busters `?v=48.6.8` nos CSS alterados (agenda, blog, blog de componentes, global, jogos, ranking, navbar) e em
+  `agenda.js`/`jogos.js` (o par js+css de view-mode usa a mesma versão).
+- Não é bug: o "x"/"sem icon" visto no teste do ícone da Agenda era a descrição da fixture; o código já remove a imagem
+  quebrada.
+
 ## V48.6.7 — Toque no celular (mobile-native)
 
 - Auditoria de "jeito de app" no celular (hover, zoom de campo, barra do navegador, toque). Mudanças:

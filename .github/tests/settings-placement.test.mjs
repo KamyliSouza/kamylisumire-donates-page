@@ -19,7 +19,7 @@ const PAGES = [
 ];
 
 const SETTINGS_VERSION = "48.3.66";
-const NAVBAR_CSS_VERSION = "48.6.7"; // hover só com ponteiro fino
+const NAVBAR_CSS_VERSION = "48.6.8"; // título mobile sem corte vertical
 
 /** Corpos de todas as regras CSS cuja lista de seletores contém `selector` (inclusive dentro de @media). */
 function ruleBodies(css, selector) {

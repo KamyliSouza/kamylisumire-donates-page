@@ -49,6 +49,20 @@
     line-height: 1.4;
 }
 
+.blog-post-row > div {
+    min-width: 0;
+}
+
+.blog-post-title,
+.blog-post-summary,
+.blog-post-tag {
+    overflow-wrap: anywhere;
+}
+
+.blog-post-tag {
+    max-width: 100%;
+}
+
 .blog-post-title {
     margin: 0;
 

@@ -189,6 +189,9 @@
 .agenda-panel-head h2 { margin: 0; font-size: clamp(1.25rem, 3vw, 1.75rem); font-weight: 900; letter-spacing: .025em; text-transform: uppercase; text-shadow: 0 2px 14px rgba(var(--ag-sh), .55); }
 .agenda-period { margin: 0; padding: 7px 11px; color: var(--ag-pill-text); background: var(--ag-pill-bg); border: 1px solid var(--ag-pill-border); border-radius: 999px; box-shadow: 0 3px 14px var(--ag-pill-shadow); font-size: .85rem; font-weight: 850; white-space: nowrap; }
 .agenda-days { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 21px; }
+.agenda-days:not(.is-compact) { container-type: inline-size; }
+/* V48.6.8: a proporção 478/238 vira piso (cresce com o texto; antes `aspect-ratio` + overflow cortava). */
+.agenda-days:not(.is-compact) .agenda-day:not(.has-multiple-lives) { min-height: max(228px, calc((100cqw - 16px) / 2 * .4979)); }
 .agenda-panel-foot { display: flex; justify-content: space-between; gap: 14px; margin-top: 19px; padding-top: 14px; color: var(--ag-foot-text); border-top: 1px solid var(--ag-foot-line); font-size: .75rem; line-height: 1.45; text-shadow: 0 1px 8px rgba(var(--ag-sh), .5); }
 .agenda-panel-foot p { margin: 0; }
 .agenda-panel-foot strong { color: var(--ag-pill-text); font-size: .68rem; letter-spacing: .05em; text-transform: uppercase; }
@@ -201,7 +204,9 @@
     width: 100%;
     min-width: 0;
     min-height: 228px;
-    aspect-ratio: 478 / 238;
+    /* V48.6.8: sem aspect-ratio o card cresce com título/descrição longos em vez de cortar o texto.
+       Nas colunas do desktop/tablet o piso de min-height já valia; a proporção só importava em 1 coluna
+       (ver @media max-width: 767px, que a reproduz com cqw). */
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -212,7 +217,6 @@
     border: 1px solid var(--ag-card-border);
     border-radius: 23px;
 }
-.agenda-day.has-multiple-lives { aspect-ratio: auto; }
 .agenda-day:last-child { grid-column: 1 / -1; width: calc((100% - 16px) / 2); justify-self: center; }
 /* A arte do jogo ocupa todo o card (cover, sem distorcer). */
 .agenda-day-art { position: absolute; inset: 0; z-index: -2; }
@@ -400,6 +404,7 @@
     .agenda-panel { padding: clamp(18px, 2.5vw, 26px); }
     .agenda-days { gap: 13px; }
     .agenda-day { min-height: 205px; padding: 16px 17px; }
+    .agenda-days:not(.is-compact) .agenda-day:not(.has-multiple-lives) { min-height: max(205px, calc((100cqw - 13px) / 2 * .4979)); }
     .agenda-day:last-child { width: calc((100% - 13px) / 2); }
     .agenda-day-name { font-size: .86rem; }
     .agenda-event-title { font-size: clamp(.98rem, 1.7vw, 1.12rem); }
@@ -410,6 +415,7 @@
     .agenda-intro h1 { font-size: 2.15rem; }
     .agenda-days { grid-template-columns: 1fr; gap: 13px; }
     .agenda-day, .agenda-day:last-child { grid-column: auto; width: 100%; min-height: 190px; }
+    .agenda-days:not(.is-compact) .agenda-day:not(.has-multiple-lives) { min-height: max(190px, 49.8cqw); }
     .agenda-panel-head { flex-direction: column; align-items: flex-start; }
     .agenda-period { white-space: normal; }
     .agenda-panel-foot { flex-direction: column; }
@@ -417,6 +423,7 @@
 @media (max-width: 540px) {
     .agenda-panel { padding: 17px; border-radius: 22px; }
     .agenda-day, .agenda-day:last-child { min-height: 180px; padding: 15px 16px; }
+    .agenda-days:not(.is-compact) .agenda-day:not(.has-multiple-lives) { min-height: max(180px, 49.8cqw); }
     .agenda-day-name { font-size: .9rem; }
     .agenda-event-title { font-size: 1.04rem; }
     .agenda-day-mark { width: 52px; height: 52px; }
