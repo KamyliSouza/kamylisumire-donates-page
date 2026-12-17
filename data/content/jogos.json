@@ -43,6 +43,25 @@
   ],
   "games": [
     {
+      "id": "6ad8b090209b6c9ad8332e99",
+      "name": "The Witch's Bakery",
+      "listId": "69f610396e6fb0d017a97829",
+      "listName": "Finalizados",
+      "pos": 140737487978496,
+      "artwork": {
+        "provider": "steam-original",
+        "steamAppId": 2967950,
+        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2967950/library_600x900_2x.jpg"
+      },
+      "icon": {
+        "provider": "steam-original",
+        "steamAppId": 2967950,
+        "url": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2967950/b4cc007c0830270140678d845aad75fb24ac84ac.jpg"
+      },
+      "steamAppId": 2967950,
+      "steamUrl": "https://store.steampowered.com/app/2967950/"
+    },
+    {
       "id": "6ac7864531552b70cfbd8715",
       "name": "OneShot: World Machine Edition",
       "listId": "69f610396e6fb0d017a97829",
@@ -328,6 +347,25 @@
       "steamUrl": "https://store.steampowered.com/app/1627720/"
     },
     {
+      "id": "69f61f4c049f8b1e5871f0cf",
+      "name": "Monster Hunter: Wilds",
+      "listId": "69f61020cf0e4ae8a9494226",
+      "listName": "Em Andamento",
+      "pos": 140737488217088,
+      "artwork": {
+        "provider": "steam-original",
+        "steamAppId": 2246340,
+        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2246340/library_600x900.jpg"
+      },
+      "icon": {
+        "provider": "steam-original",
+        "steamAppId": 2246340,
+        "url": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2246340/23474d61e4506351f9b26f230fd417d017cf2806.jpg"
+      },
+      "steamAppId": 2246340,
+      "steamUrl": "https://store.steampowered.com/app/2246340/"
+    },
+    {
       "id": "69f61138d3eaa850adc1966f",
       "name": "Momodora: Reverie Under The Moonlight",
       "listId": "69f610396e6fb0d017a97829",
@@ -478,25 +516,6 @@
       },
       "steamAppId": 1721470,
       "steamUrl": "https://store.steampowered.com/app/1721470/"
-    },
-    {
-      "id": "6ad8b090209b6c9ad8332e99",
-      "name": "The Witch's Bakery",
-      "listId": "69f61020cf0e4ae8a9494226",
-      "listName": "Em Andamento",
-      "pos": 140737488239616,
-      "artwork": {
-        "provider": "steam-original",
-        "steamAppId": 2967950,
-        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2967950/library_600x900_2x.jpg"
-      },
-      "icon": {
-        "provider": "steam-original",
-        "steamAppId": 2967950,
-        "url": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2967950/b4cc007c0830270140678d845aad75fb24ac84ac.jpg"
-      },
-      "steamAppId": 2967950,
-      "steamUrl": "https://store.steampowered.com/app/2967950/"
     },
     {
       "id": "69f61218b15ee55ae8c0d463",
@@ -2079,7 +2098,7 @@
       "artwork": {
         "provider": "steam-original",
         "steamAppId": 3043580,
-        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule_2x.jpg?t=1793144574"
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule_2x.jpg?t=1797448392"
       },
       "icon": {
         "provider": "steam-original",
@@ -2774,25 +2793,6 @@
       "steamUrl": "https://store.steampowered.com/app/990080/"
     },
     {
-      "id": "69f61f4c049f8b1e5871f0cf",
-      "name": "Monster Hunter: Wilds",
-      "listId": "69f6115a8bd043c829ca0fb1",
-      "listName": "Comprar",
-      "pos": 140737488928768,
-      "artwork": {
-        "provider": "steam-original",
-        "steamAppId": 2246340,
-        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2246340/library_600x900.jpg"
-      },
-      "icon": {
-        "provider": "steam-original",
-        "steamAppId": 2246340,
-        "url": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2246340/23474d61e4506351f9b26f230fd417d017cf2806.jpg"
-      },
-      "steamAppId": 2246340,
-      "steamUrl": "https://store.steampowered.com/app/2246340/"
-    },
-    {
       "id": "69f7554e10bb08fb909033a0",
       "name": "REPLACED",
       "listId": "69f6115a8bd043c829ca0fb1",
@@ -2831,5 +2831,5 @@
       "steamUrl": "https://store.steampowered.com/app/2377280/"
     }
   ],
-  "updatedAt": "2026-12-07T14:40:01.803Z"
+  "updatedAt": "2026-12-17T15:50:31.395Z"
 }

@@ -3,6 +3,45 @@
   "source": "existing-site-game-sync",
   "games": [
     {
+      "steamAppId": 2967950,
+      "name": "The Witch's Bakery",
+      "steamUrl": "https://store.steampowered.com/app/2967950/",
+      "cardCandidates": [
+        {
+          "kind": "header",
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2967950/87f5e892a4f47f210aa7adfb1f0f2fd5b362d477/header.jpg?t=1796144538"
+        },
+        {
+          "kind": "main-capsule",
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2967950/6442037db25f39a7f79736ec8a2c17663b6df44f/capsule_616x353.jpg?t=1796144538"
+        },
+        {
+          "kind": "small-capsule",
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2967950/af8db0d80cbbaed8db31580689945d9abaa904aa/capsule_231x87.jpg?t=1796144538"
+        },
+        {
+          "kind": "library-hero-2x",
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2967950/library_hero_2x.jpg?t=1796144538"
+        },
+        {
+          "kind": "library-hero",
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2967950/library_hero.jpg?t=1796144538"
+        },
+        {
+          "kind": "library-capsule-2x",
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2967950/c41beaaf094157d94b4b3ccb95a0bafbab90d826/library_capsule_2x.jpg?t=1796144538"
+        },
+        {
+          "kind": "library-capsule",
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2967950/c41beaaf094157d94b4b3ccb95a0bafbab90d826/library_capsule.jpg?t=1796144538"
+        },
+        {
+          "kind": "existing-library-artwork",
+          "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2967950/library_600x900_2x.jpg"
+        }
+      ]
+    },
+    {
       "steamAppId": 2915460,
       "name": "OneShot: World Machine Edition",
       "steamUrl": "https://store.steampowered.com/app/2915460/",
@@ -235,31 +274,31 @@
       "cardCandidates": [
         {
           "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/header.jpg?t=1793873764"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/header.jpg?t=1796732400"
         },
         {
           "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/c6ef4aa97287a7462761dbaa8a00b56d7dcc08d9/capsule_616x353.jpg?t=1793873764"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/c6ef4aa97287a7462761dbaa8a00b56d7dcc08d9/capsule_616x353.jpg?t=1796732400"
         },
         {
           "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/9c07b9beeba4b7a02cf46d930fd393eb9b13f5b0/capsule_231x87.jpg?t=1793873764"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/9c07b9beeba4b7a02cf46d930fd393eb9b13f5b0/capsule_231x87.jpg?t=1796732400"
         },
         {
           "kind": "library-hero-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_hero_2x.jpg?t=1793873764"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_hero_2x.jpg?t=1796732400"
         },
         {
           "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_hero.jpg?t=1793873764"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_hero.jpg?t=1796732400"
         },
         {
           "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_600x900_2x.jpg?t=1793873764"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_600x900_2x.jpg?t=1796732400"
         },
         {
           "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_600x900.jpg?t=1793873764"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_600x900.jpg?t=1796732400"
         },
         {
           "kind": "existing-library-artwork",
@@ -568,6 +607,45 @@
       ]
     },
     {
+      "steamAppId": 2246340,
+      "name": "Monster Hunter: Wilds",
+      "steamUrl": "https://store.steampowered.com/app/2246340/",
+      "cardCandidates": [
+        {
+          "kind": "header",
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963"
+        },
+        {
+          "kind": "main-capsule",
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/a1df989a3b439e15171dc7144c1ce13c32abcae6/capsule_616x353.jpg?t=1797310963"
+        },
+        {
+          "kind": "small-capsule",
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg?t=1797310963"
+        },
+        {
+          "kind": "library-hero-2x",
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/6bfeb9022f014b53f7b6107aa6cd5399563cac29/library_hero_2x.jpg?t=1797310963"
+        },
+        {
+          "kind": "library-hero",
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/6bfeb9022f014b53f7b6107aa6cd5399563cac29/library_hero.jpg?t=1797310963"
+        },
+        {
+          "kind": "library-capsule-2x",
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/e3fc16c6bc498891e952500eda05fe6462ceb9f0/library_600x900_2x.jpg?t=1797310963"
+        },
+        {
+          "kind": "library-capsule",
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/e3fc16c6bc498891e952500eda05fe6462ceb9f0/library_600x900.jpg?t=1797310963"
+        },
+        {
+          "kind": "existing-library-artwork",
+          "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2246340/library_600x900.jpg"
+        }
+      ]
+    },
+    {
       "steamAppId": 428550,
       "name": "Momodora: Reverie Under The Moonlight",
       "steamUrl": "https://store.steampowered.com/app/428550/",
@@ -761,31 +839,31 @@
       "cardCandidates": [
         {
           "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/header.jpg?t=1764008361"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/d82d41d91f84794b7bf44ef4e35df13640a1ef55/header.jpg?t=1796740737"
         },
         {
           "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/capsule_616x353.jpg?t=1764008361"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/eecd3c160c7241a6bb4a0dd2b91647d958f17c98/capsule_616x353.jpg?t=1796740737"
         },
         {
           "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/capsule_231x87.jpg?t=1764008361"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/b91f14bf166ed1e8d1801b9e0e53ffe8d24f479f/capsule_231x87.jpg?t=1796740737"
         },
         {
           "kind": "library-hero-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/905ceedc856dc704ac2dba7bfbaafa2e1ed6a2d3/library_hero_2x.jpg?t=1764008361"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/905ceedc856dc704ac2dba7bfbaafa2e1ed6a2d3/library_hero_2x.jpg?t=1796740737"
         },
         {
           "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/905ceedc856dc704ac2dba7bfbaafa2e1ed6a2d3/library_hero.jpg?t=1764008361"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/905ceedc856dc704ac2dba7bfbaafa2e1ed6a2d3/library_hero.jpg?t=1796740737"
         },
         {
           "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/54a7de937ef37ebae81b1f89c0122953b23355c9/library_capsule_2x.jpg?t=1764008361"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/6c9ac3f9fc8d881981c57c35dacb9fb8ca7c26a7/library_capsule_2x.jpg?t=1796740737"
         },
         {
           "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/54a7de937ef37ebae81b1f89c0122953b23355c9/library_capsule.jpg?t=1764008361"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/6c9ac3f9fc8d881981c57c35dacb9fb8ca7c26a7/library_capsule.jpg?t=1796740737"
         },
         {
           "kind": "existing-library-artwork",
@@ -872,45 +950,6 @@
       ]
     },
     {
-      "steamAppId": 2967950,
-      "name": "The Witch's Bakery",
-      "steamUrl": "https://store.steampowered.com/app/2967950/",
-      "cardCandidates": [
-        {
-          "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2967950/87f5e892a4f47f210aa7adfb1f0f2fd5b362d477/header.jpg?t=1796144538"
-        },
-        {
-          "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2967950/6442037db25f39a7f79736ec8a2c17663b6df44f/capsule_616x353.jpg?t=1796144538"
-        },
-        {
-          "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2967950/af8db0d80cbbaed8db31580689945d9abaa904aa/capsule_231x87.jpg?t=1796144538"
-        },
-        {
-          "kind": "library-hero-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2967950/library_hero_2x.jpg?t=1796144538"
-        },
-        {
-          "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2967950/library_hero.jpg?t=1796144538"
-        },
-        {
-          "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2967950/c41beaaf094157d94b4b3ccb95a0bafbab90d826/library_capsule_2x.jpg?t=1796144538"
-        },
-        {
-          "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2967950/c41beaaf094157d94b4b3ccb95a0bafbab90d826/library_capsule.jpg?t=1796144538"
-        },
-        {
-          "kind": "existing-library-artwork",
-          "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2967950/library_600x900_2x.jpg"
-        }
-      ]
-    },
-    {
       "steamAppId": 2407270,
       "name": "Ai Limit",
       "steamUrl": "https://store.steampowered.com/app/2407270/",
@@ -956,31 +995,31 @@
       "cardCandidates": [
         {
           "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/header.jpg?t=1793890935"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/header.jpg?t=1796386144"
         },
         {
           "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/capsule_616x353.jpg?t=1793890935"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/capsule_616x353.jpg?t=1796386144"
         },
         {
           "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/capsule_231x87.jpg?t=1793890935"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/capsule_231x87.jpg?t=1796386144"
         },
         {
           "kind": "library-hero-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_hero_2x.jpg?t=1793890935"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_hero_2x.jpg?t=1796386144"
         },
         {
           "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_hero.jpg?t=1793890935"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_hero.jpg?t=1796386144"
         },
         {
           "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_600x900_2x.jpg?t=1793890935"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_600x900_2x.jpg?t=1796386144"
         },
         {
           "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_600x900.jpg?t=1793890935"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_600x900.jpg?t=1796386144"
         },
         {
           "kind": "existing-library-artwork",
@@ -1307,31 +1346,31 @@
       "cardCandidates": [
         {
           "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/298ff2fc3f6a700d022b8d3ec58047f2b426be03/header.jpg?t=1795732589"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/298ff2fc3f6a700d022b8d3ec58047f2b426be03/header.jpg?t=1796906121"
         },
         {
           "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/a495751f3ff5c722860319c89d7962ffee7ab743/capsule_616x353.jpg?t=1795732589"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/a495751f3ff5c722860319c89d7962ffee7ab743/capsule_616x353.jpg?t=1796906121"
         },
         {
           "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/772ae02fc6ab5734887bc6621ed5cf7bcc739050/capsule_231x87.jpg?t=1795732589"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/772ae02fc6ab5734887bc6621ed5cf7bcc739050/capsule_231x87.jpg?t=1796906121"
         },
         {
           "kind": "library-hero-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/1fca4058204d34719f8f8e8b7caf3bf494ef01b7/library_hero_2x.jpg?t=1795732589"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/1fca4058204d34719f8f8e8b7caf3bf494ef01b7/library_hero_2x.jpg?t=1796906121"
         },
         {
           "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/1fca4058204d34719f8f8e8b7caf3bf494ef01b7/library_hero.jpg?t=1795732589"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/1fca4058204d34719f8f8e8b7caf3bf494ef01b7/library_hero.jpg?t=1796906121"
         },
         {
           "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/f8dc9ffcdabf10bea97e6b3d9cef3a8109339ca6/library_600x900_2x.jpg?t=1795732589"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/f8dc9ffcdabf10bea97e6b3d9cef3a8109339ca6/library_600x900_2x.jpg?t=1796906121"
         },
         {
           "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/f8dc9ffcdabf10bea97e6b3d9cef3a8109339ca6/library_600x900.jpg?t=1795732589"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/f8dc9ffcdabf10bea97e6b3d9cef3a8109339ca6/library_600x900.jpg?t=1796906121"
         },
         {
           "kind": "existing-library-artwork",
@@ -1463,27 +1502,27 @@
       "cardCandidates": [
         {
           "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/header.jpg?t=1768870344"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/header.jpg?t=1797487809"
         },
         {
           "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/capsule_616x353.jpg?t=1768870344"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/capsule_616x353.jpg?t=1797487809"
         },
         {
           "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/capsule_231x87.jpg?t=1768870344"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/capsule_231x87.jpg?t=1797487809"
         },
         {
           "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_hero.jpg?t=1768870344"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_hero.jpg?t=1797487809"
         },
         {
           "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_600x900_2x.jpg?t=1768870344"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_600x900_2x.jpg?t=1797487809"
         },
         {
           "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_600x900.jpg?t=1768870344"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_600x900.jpg?t=1797487809"
         },
         {
           "kind": "existing-library-artwork",
@@ -1537,31 +1576,31 @@
       "cardCandidates": [
         {
           "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/2d55092d45b1784dcc7cb0ba6ad3f919e62eb5d0/header.jpg?t=1795088968"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/3d16cdbe9779e103635fe500acebc1cca9239773/header_alt_assets_6.jpg?t=1796730226"
         },
         {
           "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/c6f4ba08843f159576c5624cbf06d0bde2a5f41b/capsule_616x353.jpg?t=1795088968"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/53c8b70df10bfa8c5a930d3c6168f9edbb6c9dea/capsule_616x353_alt_assets_6.jpg?t=1796730226"
         },
         {
           "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/396b26f278210ddfbb9e944d8b20da2e8bd17ded/capsule_231x87.jpg?t=1795088968"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/d78a7a8e70e74ddff945bda7196d19239a0582a5/capsule_231x87_alt_assets_6.jpg?t=1796730226"
         },
         {
           "kind": "library-hero-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/4faec44dbc0b62c37a6bc182b95eb2cbb25fc3ee/library_hero_2x.jpg?t=1795088968"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/724294ffe4567d7ffb0de60dad6b13fa7fdeab32/library_hero_2x.jpg?t=1796730226"
         },
         {
           "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/4faec44dbc0b62c37a6bc182b95eb2cbb25fc3ee/library_hero.jpg?t=1795088968"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/724294ffe4567d7ffb0de60dad6b13fa7fdeab32/library_hero.jpg?t=1796730226"
         },
         {
           "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/b24c32ebbee7032db69c4e374617fde75c6abe42/library_capsule_2x.jpg?t=1795088968"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/c5c3cefcdccdccede46e65aea6fe1eff33bcfc37/library_capsule_2x.jpg?t=1796730226"
         },
         {
           "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/b24c32ebbee7032db69c4e374617fde75c6abe42/library_capsule.jpg?t=1795088968"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/c5c3cefcdccdccede46e65aea6fe1eff33bcfc37/library_capsule.jpg?t=1796730226"
         },
         {
           "kind": "existing-library-artwork",
@@ -1576,31 +1615,31 @@
       "cardCandidates": [
         {
           "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/2e96ccd2714fafb5a8df7ddd97ff01fef2096b29/header.jpg?t=1780931183"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/2e96ccd2714fafb5a8df7ddd97ff01fef2096b29/header.jpg?t=1796951944"
         },
         {
           "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/bf4ef234fc768152c33f037d2f3d5b68fe96b42d/capsule_616x353.jpg?t=1780931183"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/bf4ef234fc768152c33f037d2f3d5b68fe96b42d/capsule_616x353.jpg?t=1796951944"
         },
         {
           "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/07c31553c860220fcdae733c9a42b2c20eb23fda/capsule_231x87.jpg?t=1780931183"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/07c31553c860220fcdae733c9a42b2c20eb23fda/capsule_231x87.jpg?t=1796951944"
         },
         {
           "kind": "library-hero-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/0ac7828eda69a8e2950c994aca095ebf2ad5e74b/library_hero_2x.jpg?t=1780931183"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/0ac7828eda69a8e2950c994aca095ebf2ad5e74b/library_hero_2x.jpg?t=1796951944"
         },
         {
           "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/0ac7828eda69a8e2950c994aca095ebf2ad5e74b/library_hero.jpg?t=1780931183"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/0ac7828eda69a8e2950c994aca095ebf2ad5e74b/library_hero.jpg?t=1796951944"
         },
         {
           "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/2306cf262e41bcd626e119da04e59c86925c5b47/library_capsule_2x.jpg?t=1780931183"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/2306cf262e41bcd626e119da04e59c86925c5b47/library_capsule_2x.jpg?t=1796951944"
         },
         {
           "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/2306cf262e41bcd626e119da04e59c86925c5b47/library_capsule.jpg?t=1780931183"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/2306cf262e41bcd626e119da04e59c86925c5b47/library_capsule.jpg?t=1796951944"
         },
         {
           "kind": "existing-library-artwork",
@@ -1802,31 +1841,31 @@
       "cardCandidates": [
         {
           "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/4cdda917a0155258a2e7909d7869f35d8f980f96/header.jpg?t=1795697623"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/4cdda917a0155258a2e7909d7869f35d8f980f96/header.jpg?t=1797343008"
         },
         {
           "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/5a3c09237258e3e4ce4b6eb34dc95a115541251c/capsule_616x353.jpg?t=1795697623"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/5a3c09237258e3e4ce4b6eb34dc95a115541251c/capsule_616x353.jpg?t=1797343008"
         },
         {
           "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/0e28f1b3446dd979013ca3df83a3ced5d7ca611b/capsule_231x87.jpg?t=1795697623"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/0e28f1b3446dd979013ca3df83a3ced5d7ca611b/capsule_231x87.jpg?t=1797343008"
         },
         {
           "kind": "library-hero-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/69fca251a9b4ae48d89283b0ba1fdac37742d818/library_hero_2x.jpg?t=1795697623"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/69fca251a9b4ae48d89283b0ba1fdac37742d818/library_hero_2x.jpg?t=1797343008"
         },
         {
           "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/69fca251a9b4ae48d89283b0ba1fdac37742d818/library_hero.jpg?t=1795697623"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/69fca251a9b4ae48d89283b0ba1fdac37742d818/library_hero.jpg?t=1797343008"
         },
         {
           "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/d4453d651e8e438e5d376a6455694bf79fa63419/library_capsule_2x.jpg?t=1795697623"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/d4453d651e8e438e5d376a6455694bf79fa63419/library_capsule_2x.jpg?t=1797343008"
         },
         {
           "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/d4453d651e8e438e5d376a6455694bf79fa63419/library_capsule.jpg?t=1795697623"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/d4453d651e8e438e5d376a6455694bf79fa63419/library_capsule.jpg?t=1797343008"
         },
         {
           "kind": "existing-library-artwork",
@@ -2125,31 +2164,31 @@
       "cardCandidates": [
         {
           "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/fb7f504258d3ace8267a937de3fb9be130c246d8/header.jpg?t=1796123755"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/fb7f504258d3ace8267a937de3fb9be130c246d8/header.jpg?t=1797004634"
         },
         {
           "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/421afb55230da0cab20b228b57a2cf7561b51bd4/capsule_616x353.jpg?t=1796123755"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/421afb55230da0cab20b228b57a2cf7561b51bd4/capsule_616x353.jpg?t=1797004634"
         },
         {
           "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/0ad736de607cf212e86af7728936657f8a855010/capsule_231x87.jpg?t=1796123755"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/0ad736de607cf212e86af7728936657f8a855010/capsule_231x87.jpg?t=1797004634"
         },
         {
           "kind": "library-hero-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/library_hero_2x.jpg?t=1796123755"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/library_hero_2x.jpg?t=1797004634"
         },
         {
           "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/library_hero.jpg?t=1796123755"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/library_hero.jpg?t=1797004634"
         },
         {
           "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/467acc6e8afde635550fc5b5c3d858fbc7968a37/library_capsule_2x.jpg?t=1796123755"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/467acc6e8afde635550fc5b5c3d858fbc7968a37/library_capsule_2x.jpg?t=1797004634"
         },
         {
           "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/467acc6e8afde635550fc5b5c3d858fbc7968a37/library_capsule.jpg?t=1796123755"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/467acc6e8afde635550fc5b5c3d858fbc7968a37/library_capsule.jpg?t=1797004634"
         },
         {
           "kind": "existing-library-artwork",
@@ -2316,31 +2355,31 @@
       "cardCandidates": [
         {
           "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/d82a7663aad7a678370462212071264cbee7fb47/header.jpg?t=1791916929"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/d82a7663aad7a678370462212071264cbee7fb47/header.jpg?t=1796342161"
         },
         {
           "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/0d49b963f6078682801727468f26fbbe2469cf31/capsule_616x353.jpg?t=1791916929"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/0d49b963f6078682801727468f26fbbe2469cf31/capsule_616x353.jpg?t=1796342161"
         },
         {
           "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/dfb881e30b68473a8b1ade71bc55ca9b407c560e/capsule_231x87.jpg?t=1791916929"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/dfb881e30b68473a8b1ade71bc55ca9b407c560e/capsule_231x87.jpg?t=1796342161"
         },
         {
           "kind": "library-hero-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_hero_2x.jpg?t=1791916929"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_hero_2x.jpg?t=1796342161"
         },
         {
           "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_hero.jpg?t=1791916929"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_hero.jpg?t=1796342161"
         },
         {
           "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_600x900_2x.jpg?t=1791916929"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_600x900_2x.jpg?t=1796342161"
         },
         {
           "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_600x900.jpg?t=1791916929"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_600x900.jpg?t=1796342161"
         },
         {
           "kind": "existing-library-artwork",
@@ -3009,31 +3048,31 @@
       "cardCandidates": [
         {
           "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384"
         },
         {
           "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1777363040"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384"
         },
         {
           "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/3dd81008e9c385caf68152450c22353f6a8abec9/capsule_231x87.jpg?t=1777363040"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/3dd81008e9c385caf68152450c22353f6a8abec9/capsule_231x87.jpg?t=1797422384"
         },
         {
           "kind": "library-hero-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_hero_2x.jpg?t=1777363040"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_hero_2x.jpg?t=1797422384"
         },
         {
           "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_hero.jpg?t=1777363040"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_hero.jpg?t=1797422384"
         },
         {
           "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900_2x.jpg?t=1777363040"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900_2x.jpg?t=1797422384"
         },
         {
           "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg?t=1777363040"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg?t=1797422384"
         },
         {
           "kind": "existing-library-artwork",
@@ -3461,31 +3500,31 @@
       "cardCandidates": [
         {
           "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238"
         },
         {
           "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/eb4f42b7595ecf3b9c9131aaadec283158c1019e/capsule_616x353.jpg?t=1776125736"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/0af0738a69eb4d07967944805033efc5b38f8595/capsule_616x353.jpg?t=1797001238"
         },
         {
           "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/b73ec03fbdb9e21e3c59eb7e59966949d0c17f29/capsule_231x87.jpg?t=1776125736"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/9f502d9a3ac6a5dbf39675285bd6c661c55fb456/capsule_231x87.jpg?t=1797001238"
         },
         {
           "kind": "library-hero-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/70d7e70ae2fd0f8a46661d4a425cd84479dc7a61/library_hero_2x.jpg?t=1776125736"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/76b04e3e326ddf123c44996fc01c53feb2ecfd03/library_hero_2x.jpg?t=1797001238"
         },
         {
           "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/70d7e70ae2fd0f8a46661d4a425cd84479dc7a61/library_hero.jpg?t=1776125736"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/76b04e3e326ddf123c44996fc01c53feb2ecfd03/library_hero.jpg?t=1797001238"
         },
         {
           "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/93637c34351160eaa7d7ff0cce69cb4312abb819/library_capsule_2x.jpg?t=1776125736"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/5a63944159e3d0bf21246b87faaaf87bed08ce36/library_capsule_2x.jpg?t=1797001238"
         },
         {
           "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/93637c34351160eaa7d7ff0cce69cb4312abb819/library_capsule.jpg?t=1776125736"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/5a63944159e3d0bf21246b87faaaf87bed08ce36/library_capsule.jpg?t=1797001238"
         },
         {
           "kind": "existing-library-artwork",
@@ -3788,31 +3827,31 @@
       "cardCandidates": [
         {
           "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1794930905"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1797521634"
         },
         {
           "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/eccd7fa054e32bed3213fb92f6089bebd9978215/capsule_616x353.jpg?t=1794930905"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/eccd7fa054e32bed3213fb92f6089bebd9978215/capsule_616x353.jpg?t=1797521634"
         },
         {
           "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/001d4a5d81e4bb9055b789240e78e04ef6e6da38/capsule_231x87.jpg?t=1794930905"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/001d4a5d81e4bb9055b789240e78e04ef6e6da38/capsule_231x87.jpg?t=1797521634"
         },
         {
           "kind": "library-hero-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/library_hero_2x.jpg?t=1794930905"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/library_hero_2x.jpg?t=1797521634"
         },
         {
           "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/library_hero.jpg?t=1794930905"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/library_hero.jpg?t=1797521634"
         },
         {
           "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/8b21381a43ac5a535a838f723815f8fe14ceaf7c/library_600x900_2x.jpg?t=1794930905"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/8b21381a43ac5a535a838f723815f8fe14ceaf7c/library_600x900_2x.jpg?t=1797521634"
         },
         {
           "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/8b21381a43ac5a535a838f723815f8fe14ceaf7c/library_600x900.jpg?t=1794930905"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/8b21381a43ac5a535a838f723815f8fe14ceaf7c/library_600x900.jpg?t=1797521634"
         },
         {
           "kind": "existing-library-artwork",
@@ -4014,31 +4053,31 @@
       "cardCandidates": [
         {
           "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/f6ddce24d27462ff55f6343c616d12fe71a996f5/header.jpg?t=1793144574"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/f6ddce24d27462ff55f6343c616d12fe71a996f5/header.jpg?t=1797448392"
         },
         {
           "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/9da217e6324a135a6bdcdeb9ecd4d37b1a37c66c/capsule_616x353.jpg?t=1793144574"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/9da217e6324a135a6bdcdeb9ecd4d37b1a37c66c/capsule_616x353.jpg?t=1797448392"
         },
         {
           "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/2025110dcfd2f6730ce66dc0cfbafde69fb1a6a3/capsule_231x87.jpg?t=1793144574"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/2025110dcfd2f6730ce66dc0cfbafde69fb1a6a3/capsule_231x87.jpg?t=1797448392"
         },
         {
           "kind": "library-hero-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/292bb491f66b1322c9a09fb2beec560ac70ab363/library_hero_2x.jpg?t=1793144574"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/292bb491f66b1322c9a09fb2beec560ac70ab363/library_hero_2x.jpg?t=1797448392"
         },
         {
           "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/292bb491f66b1322c9a09fb2beec560ac70ab363/library_hero.jpg?t=1793144574"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/292bb491f66b1322c9a09fb2beec560ac70ab363/library_hero.jpg?t=1797448392"
         },
         {
           "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule_2x.jpg?t=1793144574"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule_2x.jpg?t=1797448392"
         },
         {
           "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule.jpg?t=1793144574"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule.jpg?t=1797448392"
         }
       ]
     },
@@ -4388,31 +4427,31 @@
       "cardCandidates": [
         {
           "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/header.jpg?t=1794939154"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/header.jpg?t=1796726745"
         },
         {
           "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/f1b2b5fcc0ac63617d3b2962132e30e6420fe2f0/capsule_616x353.jpg?t=1794939154"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/f1b2b5fcc0ac63617d3b2962132e30e6420fe2f0/capsule_616x353.jpg?t=1796726745"
         },
         {
           "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/b46958afa6fe4a8da8329782be422284e184661b/capsule_231x87.jpg?t=1794939154"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/b46958afa6fe4a8da8329782be422284e184661b/capsule_231x87.jpg?t=1796726745"
         },
         {
           "kind": "library-hero-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_hero_2x.jpg?t=1794939154"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_hero_2x.jpg?t=1796726745"
         },
         {
           "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_hero.jpg?t=1794939154"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_hero.jpg?t=1796726745"
         },
         {
           "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_600x900_2x.jpg?t=1794939154"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_600x900_2x.jpg?t=1796726745"
         },
         {
           "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_600x900.jpg?t=1794939154"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_600x900.jpg?t=1796726745"
         },
         {
           "kind": "existing-library-artwork",
@@ -5015,27 +5054,27 @@
       "cardCandidates": [
         {
           "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/header.jpg?t=1792046802"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/header.jpg?t=1797378517"
         },
         {
           "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/capsule_616x353.jpg?t=1792046802"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/capsule_616x353.jpg?t=1797378517"
         },
         {
           "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/capsule_231x87.jpg?t=1792046802"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/capsule_231x87.jpg?t=1797378517"
         },
         {
           "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/library_hero.jpg?t=1792046802"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/library_hero.jpg?t=1797378517"
         },
         {
           "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/library_600x900_2x.jpg?t=1792046802"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/library_600x900_2x.jpg?t=1797378517"
         },
         {
           "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/library_600x900.jpg?t=1792046802"
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/library_600x900.jpg?t=1797378517"
         },
         {
           "kind": "existing-library-artwork",
@@ -5379,45 +5418,6 @@
       ]
     },
     {
-      "steamAppId": 2246340,
-      "name": "Monster Hunter: Wilds",
-      "steamUrl": "https://store.steampowered.com/app/2246340/",
-      "cardCandidates": [
-        {
-          "kind": "header",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796260696"
-        },
-        {
-          "kind": "main-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/a1df989a3b439e15171dc7144c1ce13c32abcae6/capsule_616x353.jpg?t=1796260696"
-        },
-        {
-          "kind": "small-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg?t=1796260696"
-        },
-        {
-          "kind": "library-hero-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/6bfeb9022f014b53f7b6107aa6cd5399563cac29/library_hero_2x.jpg?t=1796260696"
-        },
-        {
-          "kind": "library-hero",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/6bfeb9022f014b53f7b6107aa6cd5399563cac29/library_hero.jpg?t=1796260696"
-        },
-        {
-          "kind": "library-capsule-2x",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/e3fc16c6bc498891e952500eda05fe6462ceb9f0/library_600x900_2x.jpg?t=1796260696"
-        },
-        {
-          "kind": "library-capsule",
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/e3fc16c6bc498891e952500eda05fe6462ceb9f0/library_600x900.jpg?t=1796260696"
-        },
-        {
-          "kind": "existing-library-artwork",
-          "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2246340/library_600x900.jpg"
-        }
-      ]
-    },
-    {
       "steamAppId": 1663850,
       "name": "REPLACED",
       "steamUrl": "https://store.steampowered.com/app/1663850/",
@@ -5496,5 +5496,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-07T14:40:01.807Z"
+  "updatedAt": "2026-12-17T15:50:31.403Z"
 }

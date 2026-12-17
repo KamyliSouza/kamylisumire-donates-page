@@ -668,7 +668,7 @@
   "apps": {
     "220": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -709,11 +709,11 @@
     },
     "380": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:39.259Z",
+        "checkedAt": "2026-12-17T15:50:28.955Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/380/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -746,11 +746,11 @@
     },
     "400": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:37.588Z",
+        "checkedAt": "2026-12-17T15:50:27.295Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/400/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -787,11 +787,11 @@
     },
     "420": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:39.941Z",
+        "checkedAt": "2026-12-17T15:50:29.664Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/420/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -824,7 +824,7 @@
     },
     "620": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.393Z",
         "found": true,
         "candidates": [
           {
@@ -865,7 +865,7 @@
     },
     "12210": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -906,7 +906,7 @@
     },
     "19680": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.318Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -943,11 +943,11 @@
     },
     "206440": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:29.979Z",
+        "checkedAt": "2026-12-17T15:50:20.631Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/206440/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.170Z",
         "found": true,
         "candidates": [
           {
@@ -984,7 +984,7 @@
     },
     "214490": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
@@ -1025,7 +1025,7 @@
     },
     "236430": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.124Z",
+        "checkedAt": "2026-12-17T15:50:30.828Z",
         "found": true,
         "candidates": [
           {
@@ -1062,11 +1062,11 @@
     },
     "238320": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:32.652Z",
+        "checkedAt": "2026-12-17T15:50:22.924Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/238320/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.170Z",
         "found": true,
         "candidates": [
           {
@@ -1103,48 +1103,48 @@
     },
     "247080": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.317Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/d82a7663aad7a678370462212071264cbee7fb47/header.jpg?t=1791916929"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/d82a7663aad7a678370462212071264cbee7fb47/header.jpg?t=1796342161"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/0d49b963f6078682801727468f26fbbe2469cf31/capsule_616x353.jpg?t=1791916929"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/0d49b963f6078682801727468f26fbbe2469cf31/capsule_616x353.jpg?t=1796342161"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/dfb881e30b68473a8b1ade71bc55ca9b407c560e/capsule_231x87.jpg?t=1791916929"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/dfb881e30b68473a8b1ade71bc55ca9b407c560e/capsule_231x87.jpg?t=1796342161"
           },
           {
             "kind": "library-hero-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_hero_2x.jpg?t=1791916929"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_hero_2x.jpg?t=1796342161"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_hero.jpg?t=1791916929"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_hero.jpg?t=1796342161"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_600x900_2x.jpg?t=1791916929"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_600x900_2x.jpg?t=1796342161"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_600x900.jpg?t=1791916929"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_600x900.jpg?t=1796342161"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_600x900_2x.jpg?t=1791916929",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_600x900.jpg?t=1791916929"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_600x900_2x.jpg?t=1796342161",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/library_600x900.jpg?t=1796342161"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/247080/d6b5298b33cb990dcbb3fae94db4b421b813a724.jpg"
       }
     },
     "253230": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.393Z",
         "found": true,
         "candidates": [
           {
@@ -1181,7 +1181,7 @@
     },
     "261570": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.169Z",
         "found": true,
         "candidates": [
           {
@@ -1218,7 +1218,7 @@
     },
     "262060": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.126Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
@@ -1259,7 +1259,7 @@
     },
     "268910": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -1296,7 +1296,7 @@
     },
     "312520": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:30.831Z",
         "found": true,
         "candidates": [
           {
@@ -1333,7 +1333,7 @@
     },
     "322210": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.651Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -1370,7 +1370,7 @@
     },
     "327410": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:30.831Z",
         "found": true,
         "candidates": [
           {
@@ -1407,7 +1407,7 @@
     },
     "337340": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.320Z",
+        "checkedAt": "2026-12-17T15:50:31.170Z",
         "found": true,
         "candidates": [
           {
@@ -1444,7 +1444,7 @@
     },
     "362890": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -1485,44 +1485,44 @@
     },
     "367500": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/header.jpg?t=1768870344"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/header.jpg?t=1797487809"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/capsule_616x353.jpg?t=1768870344"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/capsule_616x353.jpg?t=1797487809"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/capsule_231x87.jpg?t=1768870344"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/capsule_231x87.jpg?t=1797487809"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_hero.jpg?t=1768870344"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_hero.jpg?t=1797487809"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_600x900_2x.jpg?t=1768870344"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_600x900_2x.jpg?t=1797487809"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_600x900.jpg?t=1768870344"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_600x900.jpg?t=1797487809"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_600x900_2x.jpg?t=1768870344",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_600x900.jpg?t=1768870344"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_600x900_2x.jpg?t=1797487809",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/library_600x900.jpg?t=1797487809"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/367500/c21a873b4d4ccd64e582e733c9f319fbb4d7899e.jpg"
       }
     },
     "367520": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.316Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -1563,7 +1563,7 @@
     },
     "373770": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -1600,11 +1600,11 @@
     },
     "374320": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:30.635Z",
+        "checkedAt": "2026-12-17T15:50:21.338Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/374320/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.170Z",
         "found": true,
         "candidates": [
           {
@@ -1686,7 +1686,7 @@
     },
     "391540": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.170Z",
         "found": true,
         "candidates": [
           {
@@ -1723,7 +1723,7 @@
     },
     "413150": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.320Z",
+        "checkedAt": "2026-12-17T15:50:31.170Z",
         "found": true,
         "candidates": [
           {
@@ -1764,7 +1764,7 @@
     },
     "413410": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.170Z",
         "found": true,
         "candidates": [
           {
@@ -1801,7 +1801,7 @@
     },
     "414700": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.170Z",
         "found": true,
         "candidates": [
           {
@@ -1838,7 +1838,7 @@
     },
     "418370": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.125Z",
+        "checkedAt": "2026-12-17T15:50:30.829Z",
         "found": true,
         "candidates": [
           {
@@ -1875,7 +1875,7 @@
     },
     "424840": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -1916,7 +1916,7 @@
     },
     "428550": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.125Z",
+        "checkedAt": "2026-12-17T15:50:30.829Z",
         "found": true,
         "candidates": [
           {
@@ -1957,11 +1957,11 @@
     },
     "485510": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:35.215Z",
+        "checkedAt": "2026-12-17T15:50:25.044Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/485510/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.320Z",
+        "checkedAt": "2026-12-17T15:50:31.393Z",
         "found": true,
         "candidates": [
           {
@@ -1998,11 +1998,11 @@
     },
     "489830": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:35.867Z",
+        "checkedAt": "2026-12-17T15:50:25.813Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.393Z",
         "found": true,
         "candidates": [
           {
@@ -2039,7 +2039,7 @@
     },
     "504230": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.318Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -2076,56 +2076,56 @@
     },
     "524220": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:11.737Z",
+        "checkedAt": "2026-12-17T15:50:04.484Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/524220/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.126Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/header.jpg?t=1793890935"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/header.jpg?t=1796386144"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/capsule_616x353.jpg?t=1793890935"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/capsule_616x353.jpg?t=1796386144"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/capsule_231x87.jpg?t=1793890935"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/capsule_231x87.jpg?t=1796386144"
           },
           {
             "kind": "library-hero-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_hero_2x.jpg?t=1793890935"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_hero_2x.jpg?t=1796386144"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_hero.jpg?t=1793890935"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_hero.jpg?t=1796386144"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_600x900_2x.jpg?t=1793890935"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_600x900_2x.jpg?t=1796386144"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_600x900.jpg?t=1793890935"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_600x900.jpg?t=1796386144"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_600x900_2x.jpg?t=1793890935",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_600x900.jpg?t=1793890935"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_600x900_2x.jpg?t=1796386144",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/library_600x900.jpg?t=1796386144"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/524220/ec431ecb2a5178c5a01bb15550f112f93af029bb.jpg"
       }
     },
     "526870": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:12.557Z",
+        "checkedAt": "2026-12-17T15:50:05.251Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/526870/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.126Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
@@ -2166,48 +2166,48 @@
     },
     "552500": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.126Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/header.jpg?t=1764008361"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/d82d41d91f84794b7bf44ef4e35df13640a1ef55/header.jpg?t=1796740737"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/capsule_616x353.jpg?t=1764008361"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/eecd3c160c7241a6bb4a0dd2b91647d958f17c98/capsule_616x353.jpg?t=1796740737"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/capsule_231x87.jpg?t=1764008361"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/b91f14bf166ed1e8d1801b9e0e53ffe8d24f479f/capsule_231x87.jpg?t=1796740737"
           },
           {
             "kind": "library-hero-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/905ceedc856dc704ac2dba7bfbaafa2e1ed6a2d3/library_hero_2x.jpg?t=1764008361"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/905ceedc856dc704ac2dba7bfbaafa2e1ed6a2d3/library_hero_2x.jpg?t=1796740737"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/905ceedc856dc704ac2dba7bfbaafa2e1ed6a2d3/library_hero.jpg?t=1764008361"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/905ceedc856dc704ac2dba7bfbaafa2e1ed6a2d3/library_hero.jpg?t=1796740737"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/54a7de937ef37ebae81b1f89c0122953b23355c9/library_capsule_2x.jpg?t=1764008361"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/6c9ac3f9fc8d881981c57c35dacb9fb8ca7c26a7/library_capsule_2x.jpg?t=1796740737"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/54a7de937ef37ebae81b1f89c0122953b23355c9/library_capsule.jpg?t=1764008361"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/6c9ac3f9fc8d881981c57c35dacb9fb8ca7c26a7/library_capsule.jpg?t=1796740737"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/54a7de937ef37ebae81b1f89c0122953b23355c9/library_capsule_2x.jpg?t=1764008361",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/54a7de937ef37ebae81b1f89c0122953b23355c9/library_capsule.jpg?t=1764008361"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/6c9ac3f9fc8d881981c57c35dacb9fb8ca7c26a7/library_capsule_2x.jpg?t=1796740737",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/6c9ac3f9fc8d881981c57c35dacb9fb8ca7c26a7/library_capsule.jpg?t=1796740737"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/552500/a671f2ddf7359beba9702ac097baf6d50cb07202.jpg"
       }
     },
     "559210": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.169Z",
         "found": true,
         "candidates": [
           {
@@ -2248,7 +2248,7 @@
     },
     "570940": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.170Z",
         "found": true,
         "candidates": [
           {
@@ -2285,7 +2285,7 @@
     },
     "587620": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.125Z",
+        "checkedAt": "2026-12-17T15:50:30.829Z",
         "found": true,
         "candidates": [
           {
@@ -2322,7 +2322,7 @@
     },
     "594330": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -2359,7 +2359,7 @@
     },
     "601150": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.317Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -2396,7 +2396,7 @@
     },
     "678960": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:30.831Z",
         "found": true,
         "candidates": [
           {
@@ -2437,7 +2437,7 @@
     },
     "753640": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.169Z",
         "found": true,
         "candidates": [
           {
@@ -2478,7 +2478,7 @@
     },
     "774361": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.127Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
@@ -2519,7 +2519,7 @@
     },
     "813230": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.126Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
@@ -2560,11 +2560,11 @@
     },
     "814380": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:20.468Z",
+        "checkedAt": "2026-12-17T15:50:11.857Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/814380/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:31.167Z",
         "found": true,
         "candidates": [
           {
@@ -2601,7 +2601,7 @@
     },
     "860510": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:30.831Z",
         "found": true,
         "candidates": [
           {
@@ -2642,7 +2642,7 @@
     },
     "881020": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.320Z",
+        "checkedAt": "2026-12-17T15:50:31.170Z",
         "found": true,
         "candidates": [
           {
@@ -2683,7 +2683,7 @@
     },
     "894020": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.317Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -2769,7 +2769,7 @@
     },
     "914800": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.651Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -2806,7 +2806,7 @@
     },
     "940910": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -2847,11 +2847,11 @@
     },
     "960990": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:07.955Z",
+        "checkedAt": "2026-12-17T15:50:01.538Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/960990/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.124Z",
+        "checkedAt": "2026-12-17T15:50:30.828Z",
         "found": true,
         "candidates": [
           {
@@ -2888,11 +2888,11 @@
     },
     "972660": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:17.442Z",
+        "checkedAt": "2026-12-17T15:50:09.702Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/972660/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:30.831Z",
         "found": true,
         "candidates": [
           {
@@ -2933,7 +2933,7 @@
     },
     "990080": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.651Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -2974,7 +2974,7 @@
     },
     "999220": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.125Z",
+        "checkedAt": "2026-12-17T15:50:30.829Z",
         "found": true,
         "candidates": [
           {
@@ -3015,48 +3015,48 @@
     },
     "1030300": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.170Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/eb4f42b7595ecf3b9c9131aaadec283158c1019e/capsule_616x353.jpg?t=1776125736"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/0af0738a69eb4d07967944805033efc5b38f8595/capsule_616x353.jpg?t=1797001238"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/b73ec03fbdb9e21e3c59eb7e59966949d0c17f29/capsule_231x87.jpg?t=1776125736"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/9f502d9a3ac6a5dbf39675285bd6c661c55fb456/capsule_231x87.jpg?t=1797001238"
           },
           {
             "kind": "library-hero-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/70d7e70ae2fd0f8a46661d4a425cd84479dc7a61/library_hero_2x.jpg?t=1776125736"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/76b04e3e326ddf123c44996fc01c53feb2ecfd03/library_hero_2x.jpg?t=1797001238"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/70d7e70ae2fd0f8a46661d4a425cd84479dc7a61/library_hero.jpg?t=1776125736"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/76b04e3e326ddf123c44996fc01c53feb2ecfd03/library_hero.jpg?t=1797001238"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/93637c34351160eaa7d7ff0cce69cb4312abb819/library_capsule_2x.jpg?t=1776125736"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/5a63944159e3d0bf21246b87faaaf87bed08ce36/library_capsule_2x.jpg?t=1797001238"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/93637c34351160eaa7d7ff0cce69cb4312abb819/library_capsule.jpg?t=1776125736"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/5a63944159e3d0bf21246b87faaaf87bed08ce36/library_capsule.jpg?t=1797001238"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/93637c34351160eaa7d7ff0cce69cb4312abb819/library_capsule_2x.jpg?t=1776125736",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/93637c34351160eaa7d7ff0cce69cb4312abb819/library_capsule.jpg?t=1776125736"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/5a63944159e3d0bf21246b87faaaf87bed08ce36/library_capsule_2x.jpg?t=1797001238",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/5a63944159e3d0bf21246b87faaaf87bed08ce36/library_capsule.jpg?t=1797001238"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1030300/b4a999c1302e3ac123c041fd41bb8a34528c6ab5.jpg"
       }
     },
     "1057090": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.169Z",
         "found": true,
         "candidates": [
           {
@@ -3093,7 +3093,7 @@
     },
     "1057640": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.318Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -3134,52 +3134,52 @@
     },
     "1086940": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:27.215Z",
+        "checkedAt": "2026-12-17T15:50:18.050Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.169Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1777363040"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/3dd81008e9c385caf68152450c22353f6a8abec9/capsule_231x87.jpg?t=1777363040"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/3dd81008e9c385caf68152450c22353f6a8abec9/capsule_231x87.jpg?t=1797422384"
           },
           {
             "kind": "library-hero-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_hero_2x.jpg?t=1777363040"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_hero_2x.jpg?t=1797422384"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_hero.jpg?t=1777363040"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_hero.jpg?t=1797422384"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900_2x.jpg?t=1777363040"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900_2x.jpg?t=1797422384"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg?t=1777363040"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg?t=1797422384"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900_2x.jpg?t=1777363040",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg?t=1777363040"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900_2x.jpg?t=1797422384",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg?t=1797422384"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1086940/d866cae7ea1e471fdbc206287111f1b642373bd9.jpg"
       }
     },
     "1117850": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.318Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -3205,7 +3205,7 @@
     },
     "1145350": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.393Z",
         "found": true,
         "candidates": [
           {
@@ -3246,7 +3246,7 @@
     },
     "1145360": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.317Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -3287,7 +3287,7 @@
     },
     "1150690": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.651Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -3324,7 +3324,7 @@
     },
     "1164050": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.651Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -3361,7 +3361,7 @@
     },
     "1172380": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -3398,11 +3398,11 @@
     },
     "1174180": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:14.982Z",
+        "checkedAt": "2026-12-17T15:50:07.353Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
@@ -3443,7 +3443,7 @@
     },
     "1182620": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.125Z",
+        "checkedAt": "2026-12-17T15:50:30.829Z",
         "found": true,
         "candidates": [
           {
@@ -3484,7 +3484,7 @@
     },
     "1182900": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.320Z",
+        "checkedAt": "2026-12-17T15:50:31.170Z",
         "found": true,
         "candidates": [
           {
@@ -3521,11 +3521,11 @@
     },
     "1196590": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:26.382Z",
+        "checkedAt": "2026-12-17T15:50:17.341Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1196590/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.169Z",
         "found": true,
         "candidates": [
           {
@@ -3566,7 +3566,7 @@
     },
     "1201270": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.317Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -3603,89 +3603,89 @@
     },
     "1229490": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/header.jpg?t=1792046802"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/header.jpg?t=1797378517"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/capsule_616x353.jpg?t=1792046802"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/capsule_616x353.jpg?t=1797378517"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/capsule_231x87.jpg?t=1792046802"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/capsule_231x87.jpg?t=1797378517"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/library_hero.jpg?t=1792046802"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/library_hero.jpg?t=1797378517"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/library_600x900_2x.jpg?t=1792046802"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/library_600x900_2x.jpg?t=1797378517"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/library_600x900.jpg?t=1792046802"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/library_600x900.jpg?t=1797378517"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/library_600x900_2x.jpg?t=1792046802",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/library_600x900.jpg?t=1792046802"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/library_600x900_2x.jpg?t=1797378517",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229490/library_600x900.jpg?t=1797378517"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1229490/665f952065f0512a2079efd77308e6a5af23dfd6.jpg"
       }
     },
     "1244090": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:15.826Z",
+        "checkedAt": "2026-12-17T15:50:08.148Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1244090/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/2e96ccd2714fafb5a8df7ddd97ff01fef2096b29/header.jpg?t=1780931183"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/2e96ccd2714fafb5a8df7ddd97ff01fef2096b29/header.jpg?t=1796951944"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/bf4ef234fc768152c33f037d2f3d5b68fe96b42d/capsule_616x353.jpg?t=1780931183"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/bf4ef234fc768152c33f037d2f3d5b68fe96b42d/capsule_616x353.jpg?t=1796951944"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/07c31553c860220fcdae733c9a42b2c20eb23fda/capsule_231x87.jpg?t=1780931183"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/07c31553c860220fcdae733c9a42b2c20eb23fda/capsule_231x87.jpg?t=1796951944"
           },
           {
             "kind": "library-hero-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/0ac7828eda69a8e2950c994aca095ebf2ad5e74b/library_hero_2x.jpg?t=1780931183"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/0ac7828eda69a8e2950c994aca095ebf2ad5e74b/library_hero_2x.jpg?t=1796951944"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/0ac7828eda69a8e2950c994aca095ebf2ad5e74b/library_hero.jpg?t=1780931183"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/0ac7828eda69a8e2950c994aca095ebf2ad5e74b/library_hero.jpg?t=1796951944"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/2306cf262e41bcd626e119da04e59c86925c5b47/library_capsule_2x.jpg?t=1780931183"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/2306cf262e41bcd626e119da04e59c86925c5b47/library_capsule_2x.jpg?t=1796951944"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/2306cf262e41bcd626e119da04e59c86925c5b47/library_capsule.jpg?t=1780931183"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/2306cf262e41bcd626e119da04e59c86925c5b47/library_capsule.jpg?t=1796951944"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/2306cf262e41bcd626e119da04e59c86925c5b47/library_capsule_2x.jpg?t=1780931183",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/2306cf262e41bcd626e119da04e59c86925c5b47/library_capsule.jpg?t=1780931183"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/2306cf262e41bcd626e119da04e59c86925c5b47/library_capsule_2x.jpg?t=1796951944",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244090/2306cf262e41bcd626e119da04e59c86925c5b47/library_capsule.jpg?t=1796951944"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1244090/529d0f064196911482aeeb8f42ffcc1ff77fed67.jpg"
       }
     },
     "1245620": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:30.831Z",
         "found": true,
         "candidates": [
           {
@@ -3726,7 +3726,7 @@
     },
     "1265920": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.125Z",
+        "checkedAt": "2026-12-17T15:50:30.829Z",
         "found": true,
         "candidates": [
           {
@@ -3767,7 +3767,7 @@
     },
     "1283400": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.126Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
@@ -3808,11 +3808,11 @@
     },
     "1307580": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:22.881Z",
+        "checkedAt": "2026-12-17T15:50:14.318Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1307580/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.318Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -3849,7 +3849,7 @@
     },
     "1332010": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.317Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -3890,7 +3890,7 @@
     },
     "1367590": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.393Z",
         "found": true,
         "candidates": [
           {
@@ -3931,11 +3931,11 @@
     },
     "1369630": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:28.863Z",
+        "checkedAt": "2026-12-17T15:50:19.990Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1369630/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.169Z",
         "found": true,
         "candidates": [
           {
@@ -3972,48 +3972,48 @@
     },
     "1373960": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.124Z",
+        "checkedAt": "2026-12-17T15:50:30.829Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/header.jpg?t=1793873764"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/header.jpg?t=1796732400"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/c6ef4aa97287a7462761dbaa8a00b56d7dcc08d9/capsule_616x353.jpg?t=1793873764"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/c6ef4aa97287a7462761dbaa8a00b56d7dcc08d9/capsule_616x353.jpg?t=1796732400"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/9c07b9beeba4b7a02cf46d930fd393eb9b13f5b0/capsule_231x87.jpg?t=1793873764"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/9c07b9beeba4b7a02cf46d930fd393eb9b13f5b0/capsule_231x87.jpg?t=1796732400"
           },
           {
             "kind": "library-hero-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_hero_2x.jpg?t=1793873764"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_hero_2x.jpg?t=1796732400"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_hero.jpg?t=1793873764"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_hero.jpg?t=1796732400"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_600x900_2x.jpg?t=1793873764"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_600x900_2x.jpg?t=1796732400"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_600x900.jpg?t=1793873764"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_600x900.jpg?t=1796732400"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_600x900_2x.jpg?t=1793873764",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_600x900.jpg?t=1793873764"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_600x900_2x.jpg?t=1796732400",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1373960/library_600x900.jpg?t=1796732400"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1373960/3029a15f13070be45d00b1d49deffcf32d55678e.jpg"
       }
     },
     "1388880": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.393Z",
         "found": true,
         "candidates": [
           {
@@ -4054,7 +4054,7 @@
     },
     "1392860": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:30.831Z",
         "found": true,
         "candidates": [
           {
@@ -4095,7 +4095,7 @@
     },
     "1458140": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:30.831Z",
         "found": true,
         "candidates": [
           {
@@ -4136,7 +4136,7 @@
     },
     "1466640": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.125Z",
+        "checkedAt": "2026-12-17T15:50:30.829Z",
         "found": true,
         "candidates": [
           {
@@ -4172,7 +4172,7 @@
     },
     "1497440": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.125Z",
+        "checkedAt": "2026-12-17T15:50:30.829Z",
         "found": true,
         "candidates": [
           {
@@ -4213,11 +4213,11 @@
     },
     "1507580": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:38.408Z",
+        "checkedAt": "2026-12-17T15:50:28.094Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1507580/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -4258,7 +4258,7 @@
     },
     "1569580": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.126Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
@@ -4299,48 +4299,48 @@
     },
     "1588550": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/header.jpg?t=1794939154"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/header.jpg?t=1796726745"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/f1b2b5fcc0ac63617d3b2962132e30e6420fe2f0/capsule_616x353.jpg?t=1794939154"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/f1b2b5fcc0ac63617d3b2962132e30e6420fe2f0/capsule_616x353.jpg?t=1796726745"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/b46958afa6fe4a8da8329782be422284e184661b/capsule_231x87.jpg?t=1794939154"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/b46958afa6fe4a8da8329782be422284e184661b/capsule_231x87.jpg?t=1796726745"
           },
           {
             "kind": "library-hero-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_hero_2x.jpg?t=1794939154"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_hero_2x.jpg?t=1796726745"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_hero.jpg?t=1794939154"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_hero.jpg?t=1796726745"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_600x900_2x.jpg?t=1794939154"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_600x900_2x.jpg?t=1796726745"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_600x900.jpg?t=1794939154"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_600x900.jpg?t=1796726745"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_600x900_2x.jpg?t=1794939154",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_600x900.jpg?t=1794939154"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_600x900_2x.jpg?t=1796726745",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/library_600x900.jpg?t=1796726745"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1588550/914a73b9181ab7b76cbe6f6b9b279fae3969ac80.jpg"
       }
     },
     "1594940": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.126Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
@@ -4381,7 +4381,7 @@
     },
     "1627720": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.125Z",
+        "checkedAt": "2026-12-17T15:50:30.829Z",
         "found": true,
         "candidates": [
           {
@@ -4422,7 +4422,7 @@
     },
     "1654660": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.651Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -4463,7 +4463,7 @@
     },
     "1663850": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.651Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -4504,7 +4504,7 @@
     },
     "1671210": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.318Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -4545,7 +4545,7 @@
     },
     "1672810": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -4586,11 +4586,11 @@
     },
     "1693980": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:16.796Z",
+        "checkedAt": "2026-12-17T15:50:08.904Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1693980/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
@@ -4676,7 +4676,7 @@
     },
     "1747760": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.125Z",
+        "checkedAt": "2026-12-17T15:50:30.829Z",
         "found": true,
         "candidates": [
           {
@@ -4717,7 +4717,7 @@
     },
     "1774580": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.126Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
@@ -4758,11 +4758,11 @@
     },
     "1782460": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:40.892Z",
+        "checkedAt": "2026-12-17T15:50:30.554Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1782460/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.651Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -4803,11 +4803,11 @@
     },
     "1801110": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:13.382Z",
+        "checkedAt": "2026-12-17T15:50:05.987Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1801110/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.126Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
@@ -4848,7 +4848,7 @@
     },
     "1809540": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.317Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -4889,7 +4889,7 @@
     },
     "1819460": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.318Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -4926,7 +4926,7 @@
     },
     "1859280": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -4967,7 +4967,7 @@
     },
     "1887840": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.316Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -5008,11 +5008,11 @@
     },
     "1895880": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:31.497Z",
+        "checkedAt": "2026-12-17T15:50:22.049Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1895880/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.170Z",
         "found": true,
         "candidates": [
           {
@@ -5053,48 +5053,48 @@
     },
     "1903340": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.170Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1794930905"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1797521634"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/eccd7fa054e32bed3213fb92f6089bebd9978215/capsule_616x353.jpg?t=1794930905"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/eccd7fa054e32bed3213fb92f6089bebd9978215/capsule_616x353.jpg?t=1797521634"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/001d4a5d81e4bb9055b789240e78e04ef6e6da38/capsule_231x87.jpg?t=1794930905"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/001d4a5d81e4bb9055b789240e78e04ef6e6da38/capsule_231x87.jpg?t=1797521634"
           },
           {
             "kind": "library-hero-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/library_hero_2x.jpg?t=1794930905"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/library_hero_2x.jpg?t=1797521634"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/library_hero.jpg?t=1794930905"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/library_hero.jpg?t=1797521634"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/8b21381a43ac5a535a838f723815f8fe14ceaf7c/library_600x900_2x.jpg?t=1794930905"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/8b21381a43ac5a535a838f723815f8fe14ceaf7c/library_600x900_2x.jpg?t=1797521634"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/8b21381a43ac5a535a838f723815f8fe14ceaf7c/library_600x900.jpg?t=1794930905"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/8b21381a43ac5a535a838f723815f8fe14ceaf7c/library_600x900.jpg?t=1797521634"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/8b21381a43ac5a535a838f723815f8fe14ceaf7c/library_600x900_2x.jpg?t=1794930905",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/8b21381a43ac5a535a838f723815f8fe14ceaf7c/library_600x900.jpg?t=1794930905"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/8b21381a43ac5a535a838f723815f8fe14ceaf7c/library_600x900_2x.jpg?t=1797521634",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/8b21381a43ac5a535a838f723815f8fe14ceaf7c/library_600x900.jpg?t=1797521634"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1903340/d569d17097e2a2991cc5097939948ea075bdd653.jpg"
       }
     },
     "1903620": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.169Z",
         "found": true,
         "candidates": [
           {
@@ -5135,7 +5135,7 @@
     },
     "1954200": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.124Z",
+        "checkedAt": "2026-12-17T15:50:30.828Z",
         "found": true,
         "candidates": [
           {
@@ -5176,7 +5176,7 @@
     },
     "1959390": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.170Z",
         "found": true,
         "candidates": [
           {
@@ -5217,11 +5217,11 @@
     },
     "1989270": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:28.207Z",
+        "checkedAt": "2026-12-17T15:50:19.154Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1989270/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.169Z",
         "found": true,
         "candidates": [
           {
@@ -5262,7 +5262,7 @@
     },
     "2050650": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.393Z",
         "found": true,
         "candidates": [
           {
@@ -5303,7 +5303,7 @@
     },
     "2060160": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.651Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -5344,11 +5344,11 @@
     },
     "2114740": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:14.359Z",
+        "checkedAt": "2026-12-17T15:50:06.653Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2114740/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.127Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
@@ -5389,7 +5389,7 @@
     },
     "2124490": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.169Z",
         "found": true,
         "candidates": [
           {
@@ -5430,48 +5430,48 @@
     },
     "2129530": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:30.831Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/4cdda917a0155258a2e7909d7869f35d8f980f96/header.jpg?t=1795697623"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/4cdda917a0155258a2e7909d7869f35d8f980f96/header.jpg?t=1797343008"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/5a3c09237258e3e4ce4b6eb34dc95a115541251c/capsule_616x353.jpg?t=1795697623"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/5a3c09237258e3e4ce4b6eb34dc95a115541251c/capsule_616x353.jpg?t=1797343008"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/0e28f1b3446dd979013ca3df83a3ced5d7ca611b/capsule_231x87.jpg?t=1795697623"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/0e28f1b3446dd979013ca3df83a3ced5d7ca611b/capsule_231x87.jpg?t=1797343008"
           },
           {
             "kind": "library-hero-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/69fca251a9b4ae48d89283b0ba1fdac37742d818/library_hero_2x.jpg?t=1795697623"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/69fca251a9b4ae48d89283b0ba1fdac37742d818/library_hero_2x.jpg?t=1797343008"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/69fca251a9b4ae48d89283b0ba1fdac37742d818/library_hero.jpg?t=1795697623"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/69fca251a9b4ae48d89283b0ba1fdac37742d818/library_hero.jpg?t=1797343008"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/d4453d651e8e438e5d376a6455694bf79fa63419/library_capsule_2x.jpg?t=1795697623"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/d4453d651e8e438e5d376a6455694bf79fa63419/library_capsule_2x.jpg?t=1797343008"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/d4453d651e8e438e5d376a6455694bf79fa63419/library_capsule.jpg?t=1795697623"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/d4453d651e8e438e5d376a6455694bf79fa63419/library_capsule.jpg?t=1797343008"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/d4453d651e8e438e5d376a6455694bf79fa63419/library_capsule_2x.jpg?t=1795697623",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/d4453d651e8e438e5d376a6455694bf79fa63419/library_capsule.jpg?t=1795697623"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/d4453d651e8e438e5d376a6455694bf79fa63419/library_capsule_2x.jpg?t=1797343008",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/d4453d651e8e438e5d376a6455694bf79fa63419/library_capsule.jpg?t=1797343008"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2129530/b50a746147735dbbd2db7539eda28686f9ccc1af.jpg"
       }
     },
     "2215430": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.169Z",
         "found": true,
         "candidates": [
           {
@@ -5512,7 +5512,7 @@
     },
     "2240620": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -5553,48 +5553,48 @@
     },
     "2246340": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.651Z",
+        "checkedAt": "2026-12-17T15:50:30.829Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796260696"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/a1df989a3b439e15171dc7144c1ce13c32abcae6/capsule_616x353.jpg?t=1796260696"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/a1df989a3b439e15171dc7144c1ce13c32abcae6/capsule_616x353.jpg?t=1797310963"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg?t=1796260696"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg?t=1797310963"
           },
           {
             "kind": "library-hero-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/6bfeb9022f014b53f7b6107aa6cd5399563cac29/library_hero_2x.jpg?t=1796260696"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/6bfeb9022f014b53f7b6107aa6cd5399563cac29/library_hero_2x.jpg?t=1797310963"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/6bfeb9022f014b53f7b6107aa6cd5399563cac29/library_hero.jpg?t=1796260696"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/6bfeb9022f014b53f7b6107aa6cd5399563cac29/library_hero.jpg?t=1797310963"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/e3fc16c6bc498891e952500eda05fe6462ceb9f0/library_600x900_2x.jpg?t=1796260696"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/e3fc16c6bc498891e952500eda05fe6462ceb9f0/library_600x900_2x.jpg?t=1797310963"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/e3fc16c6bc498891e952500eda05fe6462ceb9f0/library_600x900.jpg?t=1796260696"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/e3fc16c6bc498891e952500eda05fe6462ceb9f0/library_600x900.jpg?t=1797310963"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/e3fc16c6bc498891e952500eda05fe6462ceb9f0/library_600x900_2x.jpg?t=1796260696",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/e3fc16c6bc498891e952500eda05fe6462ceb9f0/library_600x900.jpg?t=1796260696"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/e3fc16c6bc498891e952500eda05fe6462ceb9f0/library_600x900_2x.jpg?t=1797310963",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/e3fc16c6bc498891e952500eda05fe6462ceb9f0/library_600x900.jpg?t=1797310963"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2246340/23474d61e4506351f9b26f230fd417d017cf2806.jpg"
       }
     },
     "2300840": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.651Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -5635,7 +5635,7 @@
     },
     "2319390": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.317Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -5676,7 +5676,7 @@
     },
     "2377280": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.651Z",
+        "checkedAt": "2026-12-17T15:50:31.394Z",
         "found": true,
         "candidates": [
           {
@@ -5717,7 +5717,7 @@
     },
     "2407270": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.126Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
@@ -5758,48 +5758,48 @@
     },
     "2416450": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.127Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/298ff2fc3f6a700d022b8d3ec58047f2b426be03/header.jpg?t=1795732589"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/298ff2fc3f6a700d022b8d3ec58047f2b426be03/header.jpg?t=1796906121"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/a495751f3ff5c722860319c89d7962ffee7ab743/capsule_616x353.jpg?t=1795732589"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/a495751f3ff5c722860319c89d7962ffee7ab743/capsule_616x353.jpg?t=1796906121"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/772ae02fc6ab5734887bc6621ed5cf7bcc739050/capsule_231x87.jpg?t=1795732589"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/772ae02fc6ab5734887bc6621ed5cf7bcc739050/capsule_231x87.jpg?t=1796906121"
           },
           {
             "kind": "library-hero-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/1fca4058204d34719f8f8e8b7caf3bf494ef01b7/library_hero_2x.jpg?t=1795732589"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/1fca4058204d34719f8f8e8b7caf3bf494ef01b7/library_hero_2x.jpg?t=1796906121"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/1fca4058204d34719f8f8e8b7caf3bf494ef01b7/library_hero.jpg?t=1795732589"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/1fca4058204d34719f8f8e8b7caf3bf494ef01b7/library_hero.jpg?t=1796906121"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/f8dc9ffcdabf10bea97e6b3d9cef3a8109339ca6/library_600x900_2x.jpg?t=1795732589"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/f8dc9ffcdabf10bea97e6b3d9cef3a8109339ca6/library_600x900_2x.jpg?t=1796906121"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/f8dc9ffcdabf10bea97e6b3d9cef3a8109339ca6/library_600x900.jpg?t=1795732589"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/f8dc9ffcdabf10bea97e6b3d9cef3a8109339ca6/library_600x900.jpg?t=1796906121"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/f8dc9ffcdabf10bea97e6b3d9cef3a8109339ca6/library_600x900_2x.jpg?t=1795732589",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/f8dc9ffcdabf10bea97e6b3d9cef3a8109339ca6/library_600x900.jpg?t=1795732589"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/f8dc9ffcdabf10bea97e6b3d9cef3a8109339ca6/library_600x900_2x.jpg?t=1796906121",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/f8dc9ffcdabf10bea97e6b3d9cef3a8109339ca6/library_600x900.jpg?t=1796906121"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2416450/6801b6dca9608f4ce32d718b127cb45ed874d316.jpg"
       }
     },
     "2420660": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.318Z",
+        "checkedAt": "2026-12-17T15:50:31.169Z",
         "found": true,
         "candidates": [
           {
@@ -5840,11 +5840,11 @@
     },
     "2466900": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:25.748Z",
+        "checkedAt": "2026-12-17T15:50:16.733Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2466900/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.318Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
@@ -5885,11 +5885,11 @@
     },
     "2526310": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:08.891Z",
+        "checkedAt": "2026-12-17T15:50:02.145Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2526310/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.124Z",
+        "checkedAt": "2026-12-17T15:50:30.828Z",
         "found": true,
         "candidates": [
           {
@@ -5930,48 +5930,48 @@
     },
     "2679100": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.316Z",
+        "checkedAt": "2026-12-17T15:50:31.168Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/fb7f504258d3ace8267a937de3fb9be130c246d8/header.jpg?t=1796123755"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/fb7f504258d3ace8267a937de3fb9be130c246d8/header.jpg?t=1797004634"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/421afb55230da0cab20b228b57a2cf7561b51bd4/capsule_616x353.jpg?t=1796123755"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/421afb55230da0cab20b228b57a2cf7561b51bd4/capsule_616x353.jpg?t=1797004634"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/0ad736de607cf212e86af7728936657f8a855010/capsule_231x87.jpg?t=1796123755"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/0ad736de607cf212e86af7728936657f8a855010/capsule_231x87.jpg?t=1797004634"
           },
           {
             "kind": "library-hero-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/library_hero_2x.jpg?t=1796123755"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/library_hero_2x.jpg?t=1797004634"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/library_hero.jpg?t=1796123755"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/library_hero.jpg?t=1797004634"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/467acc6e8afde635550fc5b5c3d858fbc7968a37/library_capsule_2x.jpg?t=1796123755"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/467acc6e8afde635550fc5b5c3d858fbc7968a37/library_capsule_2x.jpg?t=1797004634"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/467acc6e8afde635550fc5b5c3d858fbc7968a37/library_capsule.jpg?t=1796123755"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/467acc6e8afde635550fc5b5c3d858fbc7968a37/library_capsule.jpg?t=1797004634"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/467acc6e8afde635550fc5b5c3d858fbc7968a37/library_capsule_2x.jpg?t=1796123755",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/467acc6e8afde635550fc5b5c3d858fbc7968a37/library_capsule.jpg?t=1796123755"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/467acc6e8afde635550fc5b5c3d858fbc7968a37/library_capsule_2x.jpg?t=1797004634",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679100/467acc6e8afde635550fc5b5c3d858fbc7968a37/library_capsule.jpg?t=1797004634"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2679100/f5a09d244d93161bd98ee518156d8dff2761e9e2.jpg"
       }
     },
     "2679460": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.126Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
@@ -6012,7 +6012,7 @@
     },
     "2680010": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.127Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
@@ -6053,7 +6053,7 @@
     },
     "2725260": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.169Z",
         "found": true,
         "candidates": [
           {
@@ -6094,7 +6094,7 @@
     },
     "2778580": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:30.831Z",
         "found": true,
         "candidates": [
           {
@@ -6124,7 +6124,7 @@
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2915460/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.125Z",
+        "checkedAt": "2026-12-17T15:50:30.828Z",
         "found": true,
         "candidates": [
           {
@@ -6165,7 +6165,7 @@
     },
     "2947440": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.319Z",
+        "checkedAt": "2026-12-17T15:50:31.169Z",
         "found": true,
         "candidates": [
           {
@@ -6206,11 +6206,11 @@
     },
     "2967950": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:11.046Z",
+        "checkedAt": "2026-12-17T15:50:00.835Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2967950/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.126Z",
+        "checkedAt": "2026-12-17T15:50:30.828Z",
         "found": true,
         "candidates": [
           {
@@ -6251,11 +6251,11 @@
     },
     "3041230": {
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:36.992Z",
+        "checkedAt": "2026-12-17T15:50:26.727Z",
         "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/3041230/library_600x900_2x.jpg"
       },
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.650Z",
+        "checkedAt": "2026-12-17T15:50:31.393Z",
         "found": true,
         "candidates": [
           {
@@ -6296,93 +6296,93 @@
     },
     "3043580": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:33.891Z",
+        "checkedAt": "2026-12-17T15:50:24.180Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/f6ddce24d27462ff55f6343c616d12fe71a996f5/header.jpg?t=1793144574"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/f6ddce24d27462ff55f6343c616d12fe71a996f5/header.jpg?t=1797448392"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/9da217e6324a135a6bdcdeb9ecd4d37b1a37c66c/capsule_616x353.jpg?t=1793144574"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/9da217e6324a135a6bdcdeb9ecd4d37b1a37c66c/capsule_616x353.jpg?t=1797448392"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/2025110dcfd2f6730ce66dc0cfbafde69fb1a6a3/capsule_231x87.jpg?t=1793144574"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/2025110dcfd2f6730ce66dc0cfbafde69fb1a6a3/capsule_231x87.jpg?t=1797448392"
           },
           {
             "kind": "library-hero-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/292bb491f66b1322c9a09fb2beec560ac70ab363/library_hero_2x.jpg?t=1793144574"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/292bb491f66b1322c9a09fb2beec560ac70ab363/library_hero_2x.jpg?t=1797448392"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/292bb491f66b1322c9a09fb2beec560ac70ab363/library_hero.jpg?t=1793144574"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/292bb491f66b1322c9a09fb2beec560ac70ab363/library_hero.jpg?t=1797448392"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule_2x.jpg?t=1793144574"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule_2x.jpg?t=1797448392"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule.jpg?t=1793144574"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule.jpg?t=1797448392"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule_2x.jpg?t=1793144574",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule.jpg?t=1793144574"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule_2x.jpg?t=1797448392",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule.jpg?t=1797448392"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/3043580/19eefcf12b3946eba0a4de791530ee4fbcb6cbaf.jpg"
       },
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:34.422Z",
-        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule_2x.jpg?t=1793144574"
+        "checkedAt": "2026-12-17T15:50:24.477Z",
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule_2x.jpg?t=1797448392"
       }
     },
     "3124540": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.128Z",
+        "checkedAt": "2026-12-17T15:50:30.830Z",
         "found": true,
         "candidates": [
           {
             "kind": "header",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/2d55092d45b1784dcc7cb0ba6ad3f919e62eb5d0/header.jpg?t=1795088968"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/3d16cdbe9779e103635fe500acebc1cca9239773/header_alt_assets_6.jpg?t=1796730226"
           },
           {
             "kind": "main-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/c6f4ba08843f159576c5624cbf06d0bde2a5f41b/capsule_616x353.jpg?t=1795088968"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/53c8b70df10bfa8c5a930d3c6168f9edbb6c9dea/capsule_616x353_alt_assets_6.jpg?t=1796730226"
           },
           {
             "kind": "small-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/396b26f278210ddfbb9e944d8b20da2e8bd17ded/capsule_231x87.jpg?t=1795088968"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/d78a7a8e70e74ddff945bda7196d19239a0582a5/capsule_231x87_alt_assets_6.jpg?t=1796730226"
           },
           {
             "kind": "library-hero-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/4faec44dbc0b62c37a6bc182b95eb2cbb25fc3ee/library_hero_2x.jpg?t=1795088968"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/724294ffe4567d7ffb0de60dad6b13fa7fdeab32/library_hero_2x.jpg?t=1796730226"
           },
           {
             "kind": "library-hero",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/4faec44dbc0b62c37a6bc182b95eb2cbb25fc3ee/library_hero.jpg?t=1795088968"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/724294ffe4567d7ffb0de60dad6b13fa7fdeab32/library_hero.jpg?t=1796730226"
           },
           {
             "kind": "library-capsule-2x",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/b24c32ebbee7032db69c4e374617fde75c6abe42/library_capsule_2x.jpg?t=1795088968"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/c5c3cefcdccdccede46e65aea6fe1eff33bcfc37/library_capsule_2x.jpg?t=1796730226"
           },
           {
             "kind": "library-capsule",
-            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/b24c32ebbee7032db69c4e374617fde75c6abe42/library_capsule.jpg?t=1795088968"
+            "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/c5c3cefcdccdccede46e65aea6fe1eff33bcfc37/library_capsule.jpg?t=1796730226"
           }
         ],
         "portrait": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/b24c32ebbee7032db69c4e374617fde75c6abe42/library_capsule_2x.jpg?t=1795088968",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/b24c32ebbee7032db69c4e374617fde75c6abe42/library_capsule.jpg?t=1795088968"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/c5c3cefcdccdccede46e65aea6fe1eff33bcfc37/library_capsule_2x.jpg?t=1796730226",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3124540/c5c3cefcdccdccede46e65aea6fe1eff33bcfc37/library_capsule.jpg?t=1796730226"
         ],
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/3124540/a0a5e461c215c2a8916f42111ce41fa887cbec71.jpg"
       }
     },
     "3357650": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:18.987Z",
+        "checkedAt": "2026-12-17T15:50:11.073Z",
         "found": true,
         "candidates": [
           {
@@ -6421,13 +6421,13 @@
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/3357650/5d35e316d15347f1bf378e756930909676d19054.jpg"
       },
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:19.132Z",
+        "checkedAt": "2026-12-17T15:50:11.138Z",
         "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/2c65f388cb3ac6631c8a38ff1a59903263fc70e9/library_capsule_2x.jpg?t=1791454600"
       }
     },
     "3489700": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:41.320Z",
+        "checkedAt": "2026-12-17T15:50:31.170Z",
         "found": true,
         "candidates": [
           {
@@ -6468,7 +6468,7 @@
     },
     "3552140": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:22.061Z",
+        "checkedAt": "2026-12-17T15:50:13.424Z",
         "found": true,
         "candidates": [
           {
@@ -6507,13 +6507,13 @@
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/3552140/11dc3b0827d24a42c8867d9e117f10f130437e9c.jpg"
       },
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:22.080Z",
+        "checkedAt": "2026-12-17T15:50:13.554Z",
         "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3552140/71b5ccdf32bdf441488ddf24cd895de140c69a38/library_capsule_2x.jpg?t=1793898735"
       }
     },
     "3812600": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:24.434Z",
+        "checkedAt": "2026-12-17T15:50:15.671Z",
         "found": true,
         "candidates": [
           {
@@ -6552,7 +6552,7 @@
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/3812600/223fc3dfb2c254906f0d311e682cbcaedab4f181.jpg"
       },
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:24.592Z",
+        "checkedAt": "2026-12-17T15:50:16.034Z",
         "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3812600/e5b5c644ea016beccffb56e76cf61ca78b552a14/library_capsule_2x.jpg?t=1795697370"
       }
     },
@@ -6603,7 +6603,7 @@
     },
     "4115450": {
       "items": {
-        "checkedAt": "2026-12-03T11:39:10.077Z",
+        "checkedAt": "2026-12-17T15:50:03.544Z",
         "found": true,
         "candidates": [
           {
@@ -6642,7 +6642,7 @@
         "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4115450/ce420dc458dd3d7af276f48fbaa44a05876760dc.jpg"
       },
       "portrait": {
-        "checkedAt": "2026-12-03T11:39:10.217Z",
+        "checkedAt": "2026-12-17T15:50:03.624Z",
         "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/471e77854910665c03eb9a53ad06f2ac12903acd/library_capsule_2x.jpg?t=1793261976"
       }
     }
