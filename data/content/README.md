@@ -141,10 +141,11 @@ hospedagem de imagem). A grade usa `preview` e o lightbox carrega `imagem` em al
 
 ## Lives
 
-`lives.json` mantém a lista manual do YouTube em `videos` e usa a Twitch como aba primária automática:
+`lives.json` mantém a lista do YouTube em `videos` (atualizada pelo `sync-lives.yml`) e escolhe a aba aberta ao carregar em
+`defaultPlatform` (`"twitch"` ou `"youtube"`); a Twitch é automática, via Worker:
 
 ```json
-{ "defaultPlatform": "twitch", "twitchCanalUrl": "https://www.twitch.tv/kamyli", "canalUrl": "https://youtube.com/kamyli" }
+{ "defaultPlatform": "youtube", "twitchCanalUrl": "https://www.twitch.tv/kamyli", "canalUrl": "https://youtube.com/kamyli" }
 ```
 
 Cada item de `videos`:

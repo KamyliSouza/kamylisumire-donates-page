@@ -2,7 +2,7 @@
   "eyebrow": "Lives",
   "titulo": "Últimas lives",
   "descricao": "Escolha entre Twitch e YouTube para assistir às lives recentes.",
-  "defaultPlatform": "twitch",
+  "defaultPlatform": "youtube",
   "twitchCanalUrl": "https://www.twitch.tv/kamyli",
   "canalUrl": "https://youtube.com/kamyli",
   "maxItems": 10,

@@ -634,8 +634,8 @@ def validate_lives() -> None:
     if not isinstance(content.get("maxItems"), int) or not 1 <= content["maxItems"] <= 20:
         error("data/content/lives.json: maxItems deve ser inteiro entre 1 e 20.")
 
-    if content.get("defaultPlatform") != "twitch":
-        error("data/content/lives.json: defaultPlatform deve permanecer 'twitch' na V47.4.")
+    if content.get("defaultPlatform") not in ("twitch", "youtube"):
+        error("data/content/lives.json: defaultPlatform deve ser 'twitch' ou 'youtube'.")
 
     twitch_channel = content.get("twitchCanalUrl")
     if not isinstance(twitch_channel, str) or not twitch_channel.startswith("https://www.twitch.tv/"):

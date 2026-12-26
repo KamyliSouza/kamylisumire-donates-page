@@ -325,7 +325,9 @@ pelos Helpers: exatamente sete dias, de domingo a sábado. Pode ser gerado por
 
 Mesmo carrossel visual, duas fontes: **Twitch** (aba primária, automática) e **YouTube**
 (sincronizada pelo GitHub Actions). `data/content/lives.json` mantém os vídeos do YouTube
-(`videoId`, `title`, `date`) e declara `defaultPlatform: "twitch"` e `twitchCanalUrl`.
+(`videoId`, `title`, `date`) e declara `defaultPlatform` (`"twitch"` ou `"youtube"`; hoje `"youtube"`) e `twitchCanalUrl`. A
+aba padrão é aplicada por `lives.js` depois do carregamento; qualquer outro valor cai em Twitch. A Twitch só é
+consultada (Worker `/twitch/videos`) quando a aba é aberta.
 
 - `.github/workflows/sync-lives.yml` (de hora em hora, `17 * * * *`) roda
   `.github/scripts/sync-lives.mjs`: lê os uploads do canal (`UCkhjq3nJqlv5GrBgNRwIBFw`, ou

@@ -7,6 +7,13 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.6.10 — YouTube como aba padrão das Lives
+
+- `data/content/lives.json`: `defaultPlatform` passa de `"twitch"` para `"youtube"`. O `lives.js` já aceitava os dois valores;
+  o que impedia era o validador (`deve permanecer 'twitch' na V47.4`), que agora aceita `"twitch"` ou `"youtube"`.
+- Efeito: a Home abre a aba YouTube; a Twitch só é consultada ao clicar na aba. Voltar a Twitch = trocar o valor no JSON.
+- Sem alteração de HTML/CSS/JS: nenhum cache-buster mudou. Novo `.github/tests/lives-default.test.mjs`.
+
 ## V48.6.9 — Sync automático das lives do YouTube
 
 - Novo `.github/workflows/sync-lives.yml` (manual + de hora em hora) e `.github/scripts/sync-lives.mjs`: atualiza a
