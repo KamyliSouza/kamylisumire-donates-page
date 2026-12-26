@@ -20,7 +20,7 @@ test("a página independente de transmissão e seus arquivos não existem", () =
 
 test("nenhuma página pública oferece embeds de Twitch ou YouTube", () => {
   const pages = [
-    "index.html", "404.html", "agenda/index.html", "artes/index.html",
+    "index.html", "404.html", "agenda/index.html", "lives/index.html", "artes/index.html",
     "blog/index.html", "doacoes/index.html", "jogos/index.html",
     "privacidade/index.html", "uso-de-ia/index.html",
   ];

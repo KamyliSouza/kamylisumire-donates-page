@@ -14,6 +14,7 @@ Visitante (navegador)
 │  │                                       YouTube ─► lives.json (local)
 │  │                             └─ Hero:  /twitch/live ─► snapshot KV
 │  ├─ /agenda/    Agenda ...... data/agenda.json + jogos-artwork.json
+│  ├─ /lives/     Catálogo .... lives-catalogo.json + lives-catalogo-editorial.json + jogos.json
 │  ├─ /jogos/     Jogos ....... jogos.json + jogos-config.json + jogos-editorial.json
 │  ├─ /artes/     Galeria ..... artes.json + imagens HTTPS externas
 │  ├─ /blog/      Blog ........ data/blog/*
@@ -68,6 +69,7 @@ Princípios de disponibilidade:
 | --- | --- |
 | `home/` | `content.js` (conteúdo e composição de cards), `home.js` (Agenda da Home), `lives.js`, `twitch-live.js`, `carousel.js`, `home-interactions.js` (coração dos CTAs e click + arrasta) |
 | `agenda/` | `agenda-model.js` (regras puras, testável em Node) e `agenda.js` (DOM) |
+| `lives/` | `lives-model.js` (junção catálogo + correções + jogos, filtros; testável em Node) e `lives.js` (DOM) |
 | `artes/` | `artes.js` (grade, busca, lightbox) |
 | `blog/` | `blog.js` (listagem e busca) |
 | `jogos/` | `jogos.js` (catálogo, filtros, paginação, modos de visualização, popup de detalhes e fichas editoriais) |

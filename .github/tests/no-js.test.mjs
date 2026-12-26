@@ -8,7 +8,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..")
 const read = (rel) => fs.readFileSync(path.join(ROOT, rel), "utf8");
 
 const NOTICE = "Este site precisa de JavaScript. Ative-o no navegador e recarregue a página.";
-const JS_PAGES = ["index.html", "agenda/index.html", "jogos/index.html", "artes/index.html", "blog/index.html", "privacidade/index.html", "uso-de-ia/index.html", "404.html"];
+const JS_PAGES = ["index.html", "agenda/index.html", "lives/index.html", "jogos/index.html", "artes/index.html", "blog/index.html", "privacidade/index.html", "uso-de-ia/index.html", "404.html"];
 const noscriptStyle = (html) => [...html.matchAll(/<noscript>\s*<style>([\s\S]*?)<\/style>\s*<\/noscript>/g)].map((m) => m[1]);
 
 for (const rel of JS_PAGES) {

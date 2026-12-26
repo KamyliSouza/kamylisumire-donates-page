@@ -7,6 +7,17 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.7.0 — Página /lives/ (catálogo de lives)
+
+- Nova página `/lives/`: todas as lives do canal (`lives-catalogo.json`), aba de **playlists** e filtros por jogo, playlist, ano e
+  busca; o jogo de cada live vem da sugestão do catálogo ou da correção manual (`lives-catalogo-editorial.json`), e um jogo pode
+  estar em várias playlists. Filtros na URL; vídeos abrem no YouTube em outra aba (sem player/iframe/API no navegador).
+- O item **Lives** da barra de navegação passa a abrir `/lives/` (`navbar.json` e fallback do `content.js`; `navbar.js` marca o item
+  como página atual). O widget de Lives da Home não foi alterado.
+- Novos `lives/index.html`, `css/pages/lives.css`, `js/pages/lives/lives-model.js` e `lives.js`; página no `sitemap.xml` e nas listas
+  do validador e dos testes. Novo `.github/tests/lives-page.test.mjs` (11 testes).
+- Cache-busters: `navbar.js` e `content.js` → `?v=48.7.0` em todas as páginas; novos arquivos em `?v=48.7.0`.
+
 ## V48.6.11 — Catálogo de lives (dados)
 
 - Primeira parte do catálogo que alimentará a página `/lives/` (a página vem num patch seguinte; este não muda nenhuma tela).

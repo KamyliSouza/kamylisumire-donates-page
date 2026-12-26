@@ -23,7 +23,7 @@
     "lives": {
       "texto": "Lives",
       "icone": "none",
-      "url": "/#lives"
+      "url": "/lives/"
     },
     "agenda": {
       "texto": "Agenda",

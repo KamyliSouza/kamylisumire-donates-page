@@ -1147,7 +1147,7 @@ def validate_jogos() -> None:
 
 NO_JS_NOTICE = "Este site precisa de JavaScript. Ative-o no navegador e recarregue a página."
 NO_JS_PAGES = (
-    "index.html", "agenda/index.html", "jogos/index.html", "artes/index.html", "blog/index.html",
+    "index.html", "agenda/index.html", "lives/index.html", "jogos/index.html", "artes/index.html", "blog/index.html",
     "privacidade/index.html", "uso-de-ia/index.html", "404.html",
 )
 
@@ -2334,9 +2334,9 @@ def validate_architecture() -> None:
 
     for rel, html in (("index.html", index), ("doacoes/index.html", donations), ("blog/index.html", blog_index), ("404.html", not_found)):
         for asset in (
-            "js/core/content.js?v=48.6.6",
+            "js/core/content.js?v=48.7.0",
             "js/core/mobile-overlay.js?v=48.3.47",
-            "js/core/navbar.js?v=48.6.0",
+            "js/core/navbar.js?v=48.7.0",
             "js/core/external-links.js?v=47",
             "js/core/footer.js?v=48.6.3",
             "css/core/navbar.css?v=48.6.8",
@@ -2363,15 +2363,16 @@ def validate_architecture() -> None:
         ("artes/index.html", artes_index),
         ("jogos/index.html", jogos_index),
         ("agenda/index.html", read_text("agenda/index.html")),
+        ("lives/index.html", read_text("lives/index.html")),
         ("404.html", not_found),
         ("privacidade/index.html", privacy_html),
         ("uso-de-ia/index.html", read_text("uso-de-ia/index.html")),
     ):
         if "js/core/mobile-overlay.js?v=48.3.47" not in html:
             error(f"{rel}: controlador mobile V48.3.47 ausente.")
-        if "js/core/navbar.js?v=48.6.0" not in html:
+        if "js/core/navbar.js?v=48.7.0" not in html:
             error(f"{rel}: cache-buster V48.3.47 ausente para js/core/navbar.js.")
-        if "js/core/content.js?v=48.6.6" not in html:
+        if "js/core/content.js?v=48.7.0" not in html:
             error(f"{rel}: cache-buster V48.3.64 ausente para js/core/content.js.")
 
     for asset in (
@@ -2544,7 +2545,7 @@ def validate_architecture() -> None:
     ):
         if token not in controls_css:
             error(f"css/core/controls.css: contrato V48.6.0 ausente: {token}")
-    for rel in ("index.html", "404.html", "agenda/index.html", "artes/index.html", "blog/index.html",
+    for rel in ("index.html", "404.html", "agenda/index.html", "lives/index.html", "artes/index.html", "blog/index.html",
                 "doacoes/index.html", "jogos/index.html", "privacidade/index.html", "uso-de-ia/index.html"):
         html = read_text(rel)
         if "css/core/controls.css?v=48.6.7" not in html:
@@ -2961,6 +2962,7 @@ def validate_architecture() -> None:
         'blog/index.html': 'blogIndexPage',
         'jogos/index.html': 'jogosPage',
         'agenda/index.html': 'agendaPage',
+        'lives/index.html': 'livesPage',
         'privacidade/index.html': 'conteudo',
         'uso-de-ia/index.html': 'conteudo',
         '404.html': 'conteudo',
@@ -3132,6 +3134,7 @@ def validate_architecture() -> None:
         "artes/index.html": ("css/core/variables.css?v=48.3.58",),
         "jogos/index.html": ("css/core/variables.css?v=48.3.58",),
         "agenda/index.html": ("css/core/variables.css?v=48.3.58",),
+        "lives/index.html": ("css/core/variables.css?v=48.3.58", "css/pages/lives.css?v=48.7.0"),
         "privacidade/index.html": (
             "css/core/variables.css?v=48.3.58",
             "css/pages/privacidade.css?v=48.3.7",
@@ -3200,6 +3203,7 @@ def validate_architecture() -> None:
         ("blog/index.html", blog_index),
         ("jogos/index.html", jogos_index),
         ("agenda/index.html", read_text("agenda/index.html")),
+        ("lives/index.html", read_text("lives/index.html")),
         ("privacidade/index.html", privacy_html),
         ("uso-de-ia/index.html", read_text("uso-de-ia/index.html")),
     ):
@@ -3539,7 +3543,7 @@ def validate_architecture() -> None:
 
     for rel in (
         "index.html", "404.html", "doacoes/index.html", "blog/index.html",
-        "artes/index.html", "jogos/index.html", "agenda/index.html", "privacidade/index.html",
+        "artes/index.html", "jogos/index.html", "agenda/index.html", "lives/index.html", "privacidade/index.html",
         "uso-de-ia/index.html",
     ):
         html = read_text(rel)
@@ -4027,6 +4031,7 @@ def validate_seo_and_deployment() -> None:
         "https://kamylisumire.com/doacoes/",
         "https://kamylisumire.com/jogos/",
         "https://kamylisumire.com/agenda/",
+        "https://kamylisumire.com/lives/",
         "https://kamylisumire.com/privacidade/",
         "https://kamylisumire.com/uso-de-ia/",
     }
@@ -4075,6 +4080,7 @@ def validate_seo_and_deployment() -> None:
         ("doacoes/index.html", donations),
         ("jogos/index.html", jogos_index),
         ("agenda/index.html", read_text("agenda/index.html")),
+        ("lives/index.html", read_text("lives/index.html")),
         ("privacidade/index.html", privacy_index),
         ("uso-de-ia/index.html", ai_index),
     ):
@@ -4234,7 +4240,7 @@ def validate_security_contracts() -> None:
 READING_MODE_VERSION = "48.6.7"  # preferences.js (V48.6.7: theme-color acompanha o tema)
 SETTINGS_VERSION = "48.3.66"  # settings.js (Configurações na navbar)
 FOOTER_JS_VERSION = "48.6.3"  # footer.js (link Contato com mailto: validado)
-CONTENT_JS_VERSION = "48.6.6"  # content.js (V48.6.6: ícone do Apoie! reserva espaço até a navbar.json chegar)
+CONTENT_JS_VERSION = "48.7.0"  # content.js (V48.7.0: item Lives da navbar abre /lives/)
 NAVBAR_CSS_VERSION = "48.6.8"  # css/core/navbar.css (V48.6.8: título mobile sem corte vertical)
 READING_CSS_VERSION = "48.6.7"  # css/core/reading.css
 FAVICON_JS_VERSION = "48.3.77"  # favicon.js: ícone gerado com a cor do tema
@@ -4255,7 +4261,7 @@ def validate_reading_mode() -> None:
     reading_link = f"css/core/reading.css?v={READING_CSS_VERSION}"
     core_pages = {
         "index.html", "404.html", "doacoes/index.html", "artes/index.html", "blog/index.html",
-        "jogos/index.html", "agenda/index.html", "privacidade/index.html", "uso-de-ia/index.html",
+        "jogos/index.html", "agenda/index.html", "lives/index.html", "privacidade/index.html", "uso-de-ia/index.html",
     }
 
     bootstraps: dict[str, str] = {}
@@ -4504,7 +4510,7 @@ def validate_settings_placement() -> None:
 
 CORE_PAGES_SETTINGS = (
     "index.html", "404.html", "doacoes/index.html", "artes/index.html", "blog/index.html",
-    "jogos/index.html", "agenda/index.html", "privacidade/index.html", "uso-de-ia/index.html",
+    "jogos/index.html", "agenda/index.html", "lives/index.html", "privacidade/index.html", "uso-de-ia/index.html",
 )
 
 

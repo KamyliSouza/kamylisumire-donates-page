@@ -79,7 +79,7 @@ test("campos de texto têm pelo menos 16px (iOS dá zoom na página abaixo disso
 });
 
 test("theme-color: uma tag por esquema em todas as páginas e preferences.js a mantém em dia", () => {
-  const pages = ["index.html", "404.html", "agenda/index.html", "artes/index.html", "blog/index.html", "doacoes/index.html", "jogos/index.html", "privacidade/index.html", "uso-de-ia/index.html"];
+  const pages = ["index.html", "404.html", "agenda/index.html", "lives/index.html", "artes/index.html", "blog/index.html", "doacoes/index.html", "jogos/index.html", "privacidade/index.html", "uso-de-ia/index.html"];
   for (const rel of pages) {
     const html = read(rel);
     const tags = [...html.matchAll(/<meta name="theme-color"[^>]*>/g)].map(m => m[0]);

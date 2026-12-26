@@ -6,7 +6,7 @@ import vm from 'node:vm';
 const VERSION = '48.3.77';
 const PAGES = [
   'index.html', '404.html', 'doacoes/index.html', 'blog/index.html', 'artes/index.html',
-  'jogos/index.html', 'agenda/index.html', 'privacidade/index.html', 'uso-de-ia/index.html'
+  'jogos/index.html', 'agenda/index.html', 'lives/index.html', 'privacidade/index.html', 'uso-de-ia/index.html'
 ];
 const read = path => readFileSync(new URL(`../../${path}`, import.meta.url), 'utf8');
 

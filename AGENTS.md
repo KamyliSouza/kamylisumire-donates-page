@@ -323,6 +323,24 @@ pelos Helpers: exatamente sete dias, de domingo a sábado. Pode ser gerado por
 - `ranking.js` renderiza a aba ativa quando cache/API concluem; durante `loading`, trocar de
   aba mantém a mensagem de carregamento e não simula ranking vazio.
 
+### Página /lives/ (catálogo de lives)
+
+Catálogo de **todas** as lives do canal (V48.7.0), separado do widget de Lives da Home (que não foi alterado). O item "Lives"
+da navbar abre `/lives/` (`navbar.json` → `lives.url: "/lives/"`, espelhado no fallback do `content.js`; `data-nav-page="lives"`,
+`aria-current="page"`).
+
+- Dados: `data/content/lives-catalogo.json` (gerado), `lives-catalogo-editorial.json` (correções manuais) e `jogos.json` (nomes).
+  `js/pages/lives/lives-model.js` (regras puras, testável em Node) junta tudo: o jogo de uma live é a entrada manual se existir
+  (lista vazia = "sem jogo"), senão a sugestão do catálogo; IDs que saíram do Trello são descartados. Playlist sem entrada manual
+  herda os jogos das suas lives; um jogo pode estar em várias playlists. `lives.js` só desenha (textContent, sem innerHTML).
+- Duas listas: **Lives** (busca por título sem acento, filtros de jogo, playlist e ano, "Mostrar mais" de 24 em 24) e **Playlists**
+  (jogos de cada playlist; "Ver as lives" abre a lista filtrada). Os filtros ficam na URL (`?jogo=`, `?playlist=`, `?ano=`, `?q=`,
+  `?aba=playlists`), então um link pode apontar para um jogo.
+- Vídeos abrem no YouTube em outra aba (`rel="noopener noreferrer"`); sem player, iframe ou chamada à API no navegador. Miniaturas:
+  `https://i.ytimg.com/vi/<id>/mqdefault.jpg`.
+- Carregamento sem pulo: `#livesStatus[data-state="loading"]` ocupa a altura da tela até o painel chegar (mesma regra de Agenda e
+  Jogos). Catálogo vazio mostra "ainda está sendo gerado".
+
 ### Lives (componente da Home)
 
 Mesmo carrossel visual, duas fontes: **Twitch** (aba primária, automática) e **YouTube**

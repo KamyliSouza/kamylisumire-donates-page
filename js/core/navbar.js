@@ -6,6 +6,7 @@
     const onDonations = path.includes("/doacoes");
     const onArts = /\/artes(?:\/|$)/.test(path);
     const onGames = /\/jogos(?:\/|$)/.test(path);
+    const onLives = /\/lives(?:\/|$)/.test(path);
     const onHome = Boolean(document.getElementById("inicio"));
     const sitePath = window.KAMYLI_SITE_PATH || (value => value);
 
@@ -45,7 +46,7 @@
                         <span data-nav-label>Início</span>
                     </a>
 
-                    <a class="site-nav-link" data-nav-key="lives" data-nav-section="lives" href="${sitePath("/#lives")}">
+                    <a class="site-nav-link" data-nav-key="lives" data-nav-page="lives" href="${sitePath("/lives/")}">
                         <span class="site-nav-item-icon" data-nav-icon aria-hidden="true" hidden></span>
                         <span data-nav-label>Lives</span>
                     </a>
@@ -656,6 +657,9 @@
     const gamesLink = mount.querySelector(
         '[data-nav-page="jogos"]'
     );
+    const livesLink = mount.querySelector(
+        '[data-nav-page="lives"]'
+    );
 
     function keepActiveLinkVisible(link, behavior = "smooth") {
         if (
@@ -693,7 +697,8 @@
                     (onDonations && item === donationsLink) ||
                     (onArts && item === artsLink) ||
                     (/\/blog(?:\/|$)/.test(path) && item === blogLink) ||
-                    (onGames && item === gamesLink)
+                    (onGames && item === gamesLink) ||
+                    (onLives && item === livesLink)
                         ? "page"
                         : "location"
                 );
@@ -1123,6 +1128,8 @@
         setActiveLink(artsLink, "auto");
     } else if (onGames) {
         setActiveLink(gamesLink, "auto");
+    } else if (onLives) {
+        setActiveLink(livesLink, "auto");
     } else if (/\/blog(?:\/|$)/.test(path)) {
         setActiveLink(blogLink, "auto");
     } else if (onDonations) {
