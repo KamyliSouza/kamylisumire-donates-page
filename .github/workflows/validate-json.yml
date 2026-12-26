@@ -86,6 +86,8 @@ jobs:
           node --check .github/scripts/sync-jogos.mjs
           node --check .github/scripts/sync-agenda.mjs
           node --check .github/scripts/sync-lives.mjs
+          node --check .github/scripts/sync-catalogo.mjs
+          node --check .github/scripts/lives-games.mjs
           node --check .github/scripts/agenda-week.mjs
 
       - name: Run automated tests

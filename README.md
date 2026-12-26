@@ -76,6 +76,8 @@ node --check workers.js
 node --check .github/scripts/sync-jogos.mjs
 node --check .github/scripts/sync-agenda.mjs
 node --check .github/scripts/sync-lives.mjs
+node --check .github/scripts/sync-catalogo.mjs
+node --check .github/scripts/lives-games.mjs
 node --check .github/scripts/agenda-week.mjs
 node --test .github/tests/*.test.mjs
 git diff --check

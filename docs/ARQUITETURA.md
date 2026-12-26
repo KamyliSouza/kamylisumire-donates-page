@@ -27,6 +27,7 @@ GitHub Actions (fora do navegador)
 ├─ validate-json.yml ... validação, sintaxe e testes
 ├─ sync-agenda.yml ..... Trello ─► data/agenda.json
 ├─ sync-lives.yml ...... YouTube ─► data/content/lives.json
+├─ sync-catalogo.yml ... YouTube + jogos.json ─► data/content/lives-catalogo.json
 └─ sync-jogos.yml ...... Trello + Steam ─► data/content/jogos*.json
 ```
 

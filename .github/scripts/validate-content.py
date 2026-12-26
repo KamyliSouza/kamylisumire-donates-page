@@ -51,6 +51,8 @@ REQUIRED_FILES = (
     "data/content/jogos.json",
     "data/content/jogos-config.json",
     "data/content/jogos-editorial.json",
+    "data/content/lives-catalogo.json",
+    "data/content/lives-catalogo-editorial.json",
     "data/content/redes.json",
     "data/content/jogos-artwork-cache.json",
     "data/content/buttons.json",
@@ -1205,6 +1207,133 @@ def validate_view_mode() -> None:
     privacy = read_text("privacidade/index.html")
     if "modo de visualização" not in privacy:
         error("privacidade/index.html: a seção 6 deve citar o modo de visualização salvo em localStorage.")
+
+
+def validate_lives_catalogo() -> None:
+    """Catálogo de lives: gerado (lives-catalogo.json) + correções manuais (lives-catalogo-editorial.json)."""
+    path = "data/content/lives-catalogo.json"
+    editorial_path = "data/content/lives-catalogo-editorial.json"
+    catalog = load_json(path)
+    editorial = load_json(editorial_path)
+    video_pattern = re.compile(r"^[A-Za-z0-9_-]{6,20}$")
+    playlist_pattern = re.compile(r"^[A-Za-z0-9_-]{10,64}$")
+    trello_pattern = re.compile(r"^[a-f0-9]{24}$", re.I)
+
+    game_ids: set[str] = set()
+    try:
+        game_ids = {g.get("id") for g in load_json("data/content/jogos.json").get("games", []) if isinstance(g, dict)}
+    except Exception:  # jogos.json já é validado em outro ponto
+        pass
+
+    if not isinstance(catalog, dict):
+        error(f"{path}: raiz deve ser um objeto JSON.")
+        return
+    if set(catalog) - {"version", "updatedAt", "channelId", "lives", "playlists"}:
+        error(f"{path}: chaves não reconhecidas na raiz.")
+    if catalog.get("version") != 1:
+        error(f"{path}: version deve permanecer 1.")
+    if not re.fullmatch(r"UC[A-Za-z0-9_-]{22}", str(catalog.get("channelId", ""))):
+        error(f"{path}: channelId inválido.")
+    lives = catalog.get("lives")
+    playlists = catalog.get("playlists")
+    if not isinstance(lives, list) or not isinstance(playlists, list):
+        error(f"{path}: lives e playlists devem ser listas.")
+        return
+
+    live_ids: set[str] = set()
+    previous = None
+    for index, live in enumerate(lives):
+        label = f"{path}: lives[{index}]"
+        if not isinstance(live, dict):
+            error(f"{label} deve ser objeto.")
+            continue
+        if set(live) - {"videoId", "title", "date", "seconds", "games"}:
+            error(f"{label} contém chaves desconhecidas.")
+        vid = live.get("videoId")
+        if not isinstance(vid, str) or not video_pattern.fullmatch(vid):
+            error(f"{label}.videoId possui formato inesperado.")
+        elif vid in live_ids:
+            error(f"{label}.videoId está duplicado.")
+        else:
+            live_ids.add(vid)
+        if not isinstance(live.get("title"), str) or not live["title"].strip():
+            error(f"{label}.title deve ser texto não vazio.")
+        if not is_iso_date(live.get("date")):
+            error(f"{label}.date deve ser YYYY-MM-DD.")
+        else:
+            if previous and live["date"] > previous:
+                warn(f"{label}.date ({live['date']}) quebra a ordem decrescente do catálogo.")
+            previous = live["date"]
+        seconds = live.get("seconds")
+        if not isinstance(seconds, int) or isinstance(seconds, bool) or seconds < 0:
+            error(f"{label}.seconds deve ser inteiro >= 0.")
+        games = live.get("games")
+        if not isinstance(games, list) or any(not isinstance(g, str) or not trello_pattern.fullmatch(g) for g in games):
+            error(f"{label}.games deve ser lista de IDs do Trello (24 caracteres).")
+        elif game_ids:
+            for g in games:
+                if g not in game_ids:
+                    warn(f"{label}.games cita um jogo que não está mais em jogos.json ({g}).")
+
+    playlist_ids: set[str] = set()
+    for index, playlist in enumerate(playlists):
+        label = f"{path}: playlists[{index}]"
+        if not isinstance(playlist, dict):
+            error(f"{label} deve ser objeto.")
+            continue
+        if set(playlist) - {"id", "title", "videoIds"}:
+            error(f"{label} contém chaves desconhecidas.")
+        pid = playlist.get("id")
+        if not isinstance(pid, str) or not playlist_pattern.fullmatch(pid):
+            error(f"{label}.id possui formato inesperado.")
+        elif pid in playlist_ids:
+            error(f"{label}.id está duplicado.")
+        else:
+            playlist_ids.add(pid)
+        if not isinstance(playlist.get("title"), str) or not playlist["title"].strip():
+            error(f"{label}.title deve ser texto não vazio.")
+        ids = playlist.get("videoIds")
+        if not isinstance(ids, list) or not ids or any(not isinstance(v, str) for v in ids):
+            error(f"{label}.videoIds deve ser lista não vazia de IDs.")
+        else:
+            for vid in ids:
+                if vid not in live_ids:
+                    error(f"{label}.videoIds cita uma live ausente do catálogo ({vid}).")
+
+    if not isinstance(editorial, dict):
+        error(f"{editorial_path}: raiz deve ser um objeto JSON.")
+        return
+    if set(editorial) - {"version", "lives", "playlists"}:
+        error(f"{editorial_path}: chaves não reconhecidas na raiz.")
+    if editorial.get("version") != 1:
+        error(f"{editorial_path}: version deve permanecer 1.")
+    for section, pattern in (("lives", video_pattern), ("playlists", playlist_pattern)):
+        entries = editorial.get(section)
+        if not isinstance(entries, dict):
+            error(f"{editorial_path}: {section} deve ser um objeto.")
+            continue
+        for key, entry in entries.items():
+            label = f"{editorial_path}: {section}[{key}]"
+            if not pattern.fullmatch(key):
+                error(f"{label}: chave com formato inesperado.")
+            if not isinstance(entry, dict) or set(entry) - {"games"}:
+                error(f"{label} deve ser objeto apenas com 'games'.")
+                continue
+            games = entry.get("games")
+            if not isinstance(games, list) or any(not isinstance(g, str) or not trello_pattern.fullmatch(g) for g in games) or len(set(games)) != len(games):
+                error(f"{label}.games deve ser lista sem repetição de IDs do Trello (24 caracteres).")
+            elif game_ids:
+                for g in games:
+                    if g not in game_ids:
+                        warn(f"{label}.games cita um jogo que não está mais em jogos.json ({g}).")
+            if catalog_known(section, key, live_ids, playlist_ids) is False:
+                warn(f"{label}: não existe no catálogo atual (live/playlist removida?).")
+
+
+def catalog_known(section: str, key: str, live_ids: set, playlist_ids: set):
+    if section == "lives":
+        return key in live_ids if live_ids else None
+    return key in playlist_ids if playlist_ids else None
 
 
 def validate_jogos_editorial() -> None:
@@ -4516,6 +4645,7 @@ def main() -> int:
     validate_view_mode()
     validate_no_js()
     validate_lives()
+    validate_lives_catalogo()
     validate_blog()
     validate_agenda()
     validate_security_contracts()

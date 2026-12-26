@@ -51,6 +51,8 @@ node --check workers.js
 node --check .github/scripts/sync-jogos.mjs
 node --check .github/scripts/sync-agenda.mjs
 node --check .github/scripts/sync-lives.mjs
+node --check .github/scripts/sync-catalogo.mjs
+node --check .github/scripts/lives-games.mjs
 node --check .github/scripts/agenda-week.mjs
 node --test .github/tests/*.test.mjs
 git diff --check
@@ -338,6 +340,14 @@ consultada (Worker `/twitch/videos`) quando a aba é aberta.
   `YOUTUBE_API_KEY`: existe somente no GitHub Actions, sem chave no navegador nem no repositório;
   sem o secret o sync se ignora. Sem nenhuma live encontrada ou com erro da API, o sync falha antes
   do commit e o último arquivo válido continua publicado. Custo: 1 unidade de cota por chamada.
+- **Catálogo de lives** (base da página `/lives/`): `.github/workflows/sync-catalogo.yml` (a cada 6 h, `43 */6 * * *`) roda
+  `.github/scripts/sync-catalogo.mjs` e grava `data/content/lives-catalogo.json` (gerado; nunca edite à mão): **todas** as lives
+  encerradas e públicas do canal (`videoId`, `title`, `date`, `seconds`, `games`) e as playlists (`id`, `title`, `videoIds`, só com
+  lives; playlists sem live são omitidas). `games` é uma **sugestão** por título (`lives-games.mjs`: o jogo é o trecho "Gancho -
+  **Jogo** - pt.N"; IDs do Trello de `jogos.json`; o gancho é ignorado). As correções manuais ficam em
+  `data/content/lives-catalogo-editorial.json` (`lives[videoId].games` e `playlists[playlistId].games`, listas de IDs do Trello): o
+  script **nunca** escreve nesse arquivo e uma entrada manual substitui a sugestão por inteiro (lista vazia = "sem jogo"). O sync
+  falha antes do commit se não achar nenhuma live, se a leitura for incompleta ou se o catálogo encolher mais de 50 %.
 - O navegador continua sem iframe/player, `YT.Player`, `iframe_api` e sem chamar a YouTube Data
   API ou usar chave Google. Dados da Twitch são normalizados pelo Worker e **não** são
   copiados para o JSON.

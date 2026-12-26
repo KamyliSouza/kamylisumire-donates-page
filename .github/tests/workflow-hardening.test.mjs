@@ -10,6 +10,7 @@ const workflows = new Map([
   ['.github/workflows/sync-jogos.yml', read('.github/workflows/sync-jogos.yml')],
   ['.github/workflows/sync-agenda.yml', read('.github/workflows/sync-agenda.yml')],
   ['.github/workflows/sync-lives.yml', read('.github/workflows/sync-lives.yml')],
+  ['.github/workflows/sync-catalogo.yml', read('.github/workflows/sync-catalogo.yml')],
 ]);
 
 test('jobs da CI possuem timeout explícito e limitado', () => {
@@ -18,6 +19,7 @@ test('jobs da CI possuem timeout explícito e limitado', () => {
     ['.github/workflows/sync-jogos.yml', 20],
     ['.github/workflows/sync-agenda.yml', 20],
     ['.github/workflows/sync-lives.yml', 20],
+    ['.github/workflows/sync-catalogo.yml', 20],
   ]);
 
   for (const [path, yaml] of workflows) {
@@ -42,7 +44,7 @@ test('validação cancela execuções obsoletas sem alterar serialização edito
   assert.match(validate, /group:\s*validate-\$\{\{ github\.ref \}\}/);
   assert.match(validate, /cancel-in-progress:\s*true/);
 
-  for (const path of ['.github/workflows/sync-jogos.yml', '.github/workflows/sync-agenda.yml', '.github/workflows/sync-lives.yml']) {
+  for (const path of ['.github/workflows/sync-jogos.yml', '.github/workflows/sync-agenda.yml', '.github/workflows/sync-lives.yml', '.github/workflows/sync-catalogo.yml']) {
     const yaml = workflows.get(path);
     assert.match(yaml, /group:\s*editorial-sync-\$\{\{ github\.ref \}\}/);
     assert.match(yaml, /cancel-in-progress:\s*false/);

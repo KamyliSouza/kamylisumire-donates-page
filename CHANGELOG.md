@@ -7,6 +7,22 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.6.11 — Catálogo de lives (dados)
+
+- Primeira parte do catálogo que alimentará a página `/lives/` (a página vem num patch seguinte; este não muda nenhuma tela).
+- Novo `.github/workflows/sync-catalogo.yml` (manual + a cada 6 h) e `.github/scripts/sync-catalogo.mjs`: lê **todos** os uploads do
+  canal e as playlists pela YouTube Data API v3 (só no Actions) e grava `data/content/lives-catalogo.json` com as lives encerradas
+  e públicas (Shorts e vídeos comuns ficam de fora) e as playlists que contêm lives. Cota ~100 unidades por execução.
+- `.github/scripts/lives-games.mjs` sugere o jogo de cada live pelo título ("Gancho - Jogo - pt.N"): ignora o gancho, ignora acento,
+  caixa, sufixo de ano `(2023)` e troca II/III… por 2/3…; aceita mais de um jogo por live. Nos 15 títulos reais atuais, 12 casam
+  (os 3 restantes não estão no Trello). É só sugestão.
+- Novo `data/content/lives-catalogo-editorial.json` (manual, vazio): `lives[videoId].games` e `playlists[playlistId].games` com IDs
+  do Trello; vence a sugestão e nunca é escrito pelo script. O Kamyli Editor ganhará a tela para editá-lo.
+- Segurança do sync: falha antes do commit sem nenhuma live, com leitura incompleta ou se o catálogo encolher mais de 50 %; sem o
+  secret `YOUTUBE_API_KEY` se ignora.
+- Validador (`validate_lives_catalogo`) cobre os dois arquivos; novo `.github/tests/lives-catalogo.test.mjs` (7 testes, API simulada).
+- Sem alteração de HTML/CSS/JS: nenhum cache-buster mudou. `lives-catalogo.json` entra como semente vazia até a primeira execução.
+
 ## V48.6.10 — YouTube como aba padrão das Lives
 
 - `data/content/lives.json`: `defaultPlatform` passa de `"twitch"` para `"youtube"`. O `lives.js` já aceitava os dois valores;
