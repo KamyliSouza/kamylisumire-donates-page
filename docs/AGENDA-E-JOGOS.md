@@ -32,6 +32,7 @@ Trello ──► GitHub Actions ──► data/agenda.json              ──�
 | --- | --- | --- | --- |
 | Sync agenda from Trello | `.github/workflows/sync-agenda.yml` | 06:29, 18:29 e domingo 00:10 | `29 9,21 * * *` e `10 3 * * 0` |
 | Sync games from Trello | `.github/workflows/sync-jogos.yml` | 06:17 e 18:17 | `17 9,21 * * *` |
+| Sync lives from YouTube | `.github/workflows/sync-lives.yml` | toda hora, no minuto 17 | `17 * * * *` |
 
 Comportamento comum dos dois workflows:
 

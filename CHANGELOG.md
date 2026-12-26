@@ -7,6 +7,22 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.6.9 — Sync automático das lives do YouTube
+
+- Novo `.github/workflows/sync-lives.yml` (manual + de hora em hora) e `.github/scripts/sync-lives.mjs`: atualiza a
+  aba YouTube das Lives (`data/content/lives.json`, só `videos`) a partir dos uploads do canal, pela YouTube Data API
+  v3 — **somente no GitHub Actions**, com o secret `YOUTUBE_API_KEY`; o navegador continua sem API, chave, player ou iframe.
+  - Só entram lives encerradas e públicas (vídeos comuns e Shorts são ignorados); até 15, da mais nova para a mais
+    antiga; `date` no fuso America/Sao_Paulo. Estreias (premieres) contam como live para o YouTube.
+  - Entradas já existentes mantêm título/data do arquivo (edição manual vence); se o canal tiver menos lives que o limite,
+    as antigas completam a lista. Sem nenhuma live encontrada ou com erro da API o sync falha antes do commit; sem o
+    secret ele se ignora com um aviso. Custo ~2 a 10 unidades de cota por execução.
+  - ID do canal padrão no script; `vars.YOUTUBE_CHANNEL_ID` opcional sobrescreve.
+- Novo `.github/tests/sync-lives.test.mjs` (10 testes, API simulada); `workflow-hardening.test.mjs` cobre o novo workflow.
+- Sem alteração de HTML/CSS/JS: nenhum cache-buster mudou. AGENTS.md, README, docs/ atualizados.
+- Editor: o Kamyli Editor continua editando os textos da seção; a lista de vídeos passa a ser reescrita pelo bot, então
+  faça `git pull` antes de editar `lives.json` por lá.
+
 ## V48.6.8 — Dados extremos sem corte (break-ui)
 
 - Auditoria com dados no pior caso (títulos de 100+ caracteres, texto sem espaço, fonte do sistema a 200%, 320/390/1440 px).

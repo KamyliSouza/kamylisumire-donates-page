@@ -50,6 +50,7 @@ find js -type f -name '*.js' -print0 | xargs -0 -r -n1 node --check
 node --check workers.js
 node --check .github/scripts/sync-jogos.mjs
 node --check .github/scripts/sync-agenda.mjs
+node --check .github/scripts/sync-lives.mjs
 node --check .github/scripts/agenda-week.mjs
 node --test .github/tests/*.test.mjs
 git diff --check
@@ -323,11 +324,20 @@ pelos Helpers: exatamente sete dias, de domingo a sábado. Pode ser gerado por
 ### Lives (componente da Home)
 
 Mesmo carrossel visual, duas fontes: **Twitch** (aba primária, automática) e **YouTube**
-(manual/local). `data/content/lives.json` mantém os vídeos do YouTube (`videoId`, `title`,
-`date`) e declara `defaultPlatform: "twitch"` e `twitchCanalUrl`.
+(sincronizada pelo GitHub Actions). `data/content/lives.json` mantém os vídeos do YouTube
+(`videoId`, `title`, `date`) e declara `defaultPlatform: "twitch"` e `twitchCanalUrl`.
 
-- YouTube continua sem iframe/player, `YT.Player`, `iframe_api`, playlists automáticas, YouTube
-  Data API ou chave Google. Dados da Twitch são normalizados pelo Worker e **não** são
+- `.github/workflows/sync-lives.yml` (de hora em hora, `17 * * * *`) roda
+  `.github/scripts/sync-lives.mjs`: lê os uploads do canal (`UCkhjq3nJqlv5GrBgNRwIBFw`, ou
+  `vars.YOUTUBE_CHANNEL_ID`) pela YouTube Data API v3 e grava em `videos` **só lives já
+  encerradas** e públicas (vídeos comuns e Shorts não têm `liveStreamingDetails`), até 15, da mais
+  nova para a mais antiga; `date` é o dia civil de America/Sao_Paulo. Só `videos` é reescrito. Entradas
+  já presentes mantêm o título/data do arquivo (edição manual vence). A chave é o secret
+  `YOUTUBE_API_KEY`: existe somente no GitHub Actions, sem chave no navegador nem no repositório;
+  sem o secret o sync se ignora. Sem nenhuma live encontrada ou com erro da API, o sync falha antes
+  do commit e o último arquivo válido continua publicado. Custo: 1 unidade de cota por chamada.
+- O navegador continua sem iframe/player, `YT.Player`, `iframe_api` e sem chamar a YouTube Data
+  API ou usar chave Google. Dados da Twitch são normalizados pelo Worker e **não** são
   copiados para o JSON.
 - Não existe página independente `/live/` nem player/chat incorporado de Twitch ou YouTube.
   A reprodução acontece nos serviços oficiais por links externos; não recrie embeds ou a rota
@@ -691,7 +701,7 @@ Estados consolidados: `tokens:streamlabs_state`, `twitch:app_access_token_state`
 - Textos editoriais entram por `textContent`.
 - Páginas HTML aninhadas resolvem assets locais a partir da localização real do documento
   (`../css`, `../js`) ou por caminho absoluto; o validador percorre todo `*.html` versionado.
-- Secrets de Trello e Steam existem somente no GitHub Actions.
+- Secrets de Trello, Steam e YouTube existem somente no GitHub Actions.
 
 ## 9. Privacidade e conformidade
 

@@ -26,6 +26,7 @@ Visitante (navegador)
 GitHub Actions (fora do navegador)
 ├─ validate-json.yml ... validação, sintaxe e testes
 ├─ sync-agenda.yml ..... Trello ─► data/agenda.json
+├─ sync-lives.yml ...... YouTube ─► data/content/lives.json
 └─ sync-jogos.yml ...... Trello + Steam ─► data/content/jogos*.json
 ```
 
@@ -90,7 +91,8 @@ nativos e só então aplica ordem, visibilidade, tamanho e variante. Os nativos 
 **Lives.** O mesmo componente tem duas abas:
 
 1. **Twitch (padrão):** últimas VODs servidas pelo Worker a partir do KV;
-2. **YouTube:** lista manual de `data/content/lives.json` (sem player, iframe ou YouTube Data API).
+2. **YouTube:** lista de `data/content/lives.json`, atualizada de hora em hora pelo `sync-lives.yml` (YouTube Data API só no
+   Actions; o navegador não usa API, player nem iframe).
 
 **Hero ao vivo.** O Hero consulta `/twitch/live`. Online, mostra `Sobre | Ao vivo`, anel no avatar e
 selo `AO VIVO` acoplado à borda; offline, erro ou snapshot vencido mantêm o Hero padrão.

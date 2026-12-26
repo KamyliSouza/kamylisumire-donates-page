@@ -14,6 +14,7 @@ find js -type f -name '*.js' -print0 | xargs -0 -r -n1 node --check     # 2. sin
 node --check workers.js                                                  # 2. sintaxe do Worker
 node --check .github/scripts/sync-jogos.mjs                              # 2. sintaxe dos syncs
 node --check .github/scripts/sync-agenda.mjs
+node --check .github/scripts/sync-lives.mjs
 node --check .github/scripts/agenda-week.mjs
 node --test .github/tests/*.test.mjs                                     # 3. testes automatizados
 git diff --check                                                         # 4. (local) espaços em branco finais
@@ -196,7 +197,7 @@ dos painéis depois do reveal.
 4. `/jogos/` com `jogosPorPagina: 15`: no máximo 15 cards por página no filtro **Todos**; trocar para `3` numa
    cópia de teste altera a paginação sem mexer em `jogos.js` nem no sync; sem `jogos-config.json` o fallback é 15;
    busca e troca de categoria voltam à página 1; `0` ou valor não inteiro é rejeitado pelo validador;
-5. a CI executa `node --check` em `sync-jogos.mjs` e `sync-agenda.mjs`;
+5. a CI executa `node --check` em `sync-jogos.mjs`, `sync-agenda.mjs` e `sync-lives.mjs`;
 6. `/jogos/` (manual, desktop e ~375 px, temas claro e escuro): alternar **Pôsteres/Compacto** sem overflow
    horizontal e conferir que a escolha continua depois de recarregar a página (na `/agenda/`, o mesmo com **Padrão/Compacto**, também a 360 px, e a escolha de uma página não muda a da outra); clicar num cartão abre o popup com o foco no botão de fechar; `Esc`, o botão × e o clique no
    fundo fecham e devolvem o foco ao cartão; a página atrás não rola com o popup aberto; no celular a capa fica
