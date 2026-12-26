@@ -1,7 +1,4752 @@
 {
   "version": 1,
-  "updatedAt": "",
+  "updatedAt": "2026-12-26T18:08:13.572Z",
   "channelId": "UCkhjq3nJqlv5GrBgNRwIBFw",
-  "lives": [],
-  "playlists": []
+  "lives": [
+    {
+      "videoId": "KeI6SNz7Jy4",
+      "title": "OLHA O RATO! Mas Esse Não é Borrachudo...🐭 - Tails of Iron - pt.1【Kamyli Sumire】",
+      "date": "2026-12-25",
+      "seconds": 11141,
+      "games": []
+    },
+    {
+      "videoId": "48dzRnHesyo",
+      "title": "Jogando Easy Delivery Co. Acabei ReStory【Kamyli Sumire】",
+      "date": "2026-12-24",
+      "seconds": 12096,
+      "games": [
+        "6a8c26bf1c7224def8a39d5e"
+      ]
+    },
+    {
+      "videoId": "vp7zzzb3S3I",
+      "title": "\"Gotta Catch 'Em All!\" 🦖 - Monster Hunter Wilds - pt.4【Kamyli Sumire】",
+      "date": "2026-12-23",
+      "seconds": 11606,
+      "games": [
+        "69f61f4c049f8b1e5871f0cf"
+      ]
+    },
+    {
+      "videoId": "qaakaeLRJ_g",
+      "title": "Aquele Que a Epic Nunca Vai Dar de Graça 🐎 - Red Dead Redemption 2 - pt.1 【Kamyli Sumire】",
+      "date": "2026-12-22",
+      "seconds": 15089,
+      "games": [
+        "69f61cb0d980238b4ceb5d8d"
+      ]
+    },
+    {
+      "videoId": "jOpfuNW78ug",
+      "title": "DEZ Vezes Melhor que DARK SOULS II 🔥- Phantom Blade Zero - pt.10 【Kamyli Sumire】",
+      "date": "2026-12-21",
+      "seconds": 13881,
+      "games": [
+        "6af443d3cb30e05d851e3c45"
+      ]
+    },
+    {
+      "videoId": "ztS3XLmOeb0",
+      "title": "Um Clássico Point and Click de TERROR!🖱️ - Clock Tower: Rewind 【Kamyli Sumire】",
+      "date": "2026-12-20",
+      "seconds": 14788,
+      "games": []
+    },
+    {
+      "videoId": "7XQXnF1irAI",
+      "title": "Chegando no TERCEIRO ATO! 🎲 - Baldur's Gate III - pt.14 【Kamyli Sumire】",
+      "date": "2026-12-19",
+      "seconds": 15446,
+      "games": [
+        "6a45076724ceaca4cb34ad3a"
+      ]
+    },
+    {
+      "videoId": "nfLQHRjCpn0",
+      "title": "\"Gotta Catch 'Em All!\" 🦖 - Monster Hunter Wilds - pt.3【Kamyli Sumire】",
+      "date": "2026-12-18",
+      "seconds": 12689,
+      "games": [
+        "69f61f4c049f8b1e5871f0cf"
+      ]
+    },
+    {
+      "videoId": "s8VqJR1a7u4",
+      "title": "Inspirado Nos Clássicos da FromSoftware - Queen's Domain - pt.1【Kamyli Sumire】",
+      "date": "2026-12-17",
+      "seconds": 12359,
+      "games": []
+    },
+    {
+      "videoId": "G6OfP6zN9ts",
+      "title": "NOVE Vezes Melhor que DARK SOULS II 🔥- Phantom Blade Zero - pt.9 【Kamyli Sumire】",
+      "date": "2026-12-16",
+      "seconds": 12726,
+      "games": [
+        "6af443d3cb30e05d851e3c45"
+      ]
+    },
+    {
+      "videoId": "xH0o5D4UEFk",
+      "title": "\"Gotta Catch 'Em All!\" 🦖 - Monster Hunter Wilds - pt.2 【Kamyli Sumire】",
+      "date": "2026-12-15",
+      "seconds": 14395,
+      "games": [
+        "69f61f4c049f8b1e5871f0cf"
+      ]
+    },
+    {
+      "videoId": "WvKtn_4I-1U",
+      "title": "Pães que Curam Corações 🥐 - The Witch's Bakery - pt.10【Kamyli Sumire】",
+      "date": "2026-12-14",
+      "seconds": 15996,
+      "games": [
+        "6ad8b090209b6c9ad8332e99"
+      ]
+    },
+    {
+      "videoId": "QTyJbv-5Xzg",
+      "title": "Androides Também CHORAM? - NieR:Automata - pt.4 【Kamyli Sumire】",
+      "date": "2026-12-13",
+      "seconds": 13135,
+      "games": [
+        "6ac786cf44d431a5e8ed0b6a"
+      ]
+    },
+    {
+      "videoId": "dg4hBomVRnU",
+      "title": "O Retorno dos Que Não Se Foram! - Baldur's Gate III - pt.13 【Kamyli Sumire】",
+      "date": "2026-12-12",
+      "seconds": 16520,
+      "games": [
+        "6a45076724ceaca4cb34ad3a"
+      ]
+    },
+    {
+      "videoId": "yQ7ESlEZNeo",
+      "title": "Não Virou Outro JOGO?! 🍪 -  Hollow Knight: Silksong – Sea of Sorrow - pt.2 【Kamyli Sumire】",
+      "date": "2026-12-11",
+      "seconds": 11984,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "sLntr6EqnHk",
+      "title": "Não Virou Outro JOGO?! 🍪 -  Hollow Knight: Silksong – Sea of Sorrow  - pt.1 【Kamyli Sumire】",
+      "date": "2026-12-11",
+      "seconds": 14138,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "GFKw3VJgUR4",
+      "title": "\"Gotta Catch 'Em All!\" 🦖 - Monster Hunter Wilds - pt.1 【Kamyli Sumire】",
+      "date": "2026-12-10",
+      "seconds": 16872,
+      "games": [
+        "69f61f4c049f8b1e5871f0cf"
+      ]
+    },
+    {
+      "videoId": "eSmAMfXMT5U",
+      "title": "OITO Vezes Melhor que DARK SOULS II 🔥- Phantom Blade Zero - pt.8 【Kamyli Sumire】",
+      "date": "2026-12-09",
+      "seconds": 14559,
+      "games": [
+        "6af443d3cb30e05d851e3c45"
+      ]
+    },
+    {
+      "videoId": "evgQRvaW4v8",
+      "title": "Quem vai cair PRIMEIRO?! 🍷| PUKEY GODDESS SHOT TRICK 【Kamyli Sumire】",
+      "date": "2026-12-08",
+      "seconds": 11148,
+      "games": []
+    },
+    {
+      "videoId": "j3u4GBfBaf4",
+      "title": "Pães que Curam Corações 🥐 - The Witch's Bakery - pt.9【Kamyli Sumire】",
+      "date": "2026-12-07",
+      "seconds": 12885,
+      "games": [
+        "6ad8b090209b6c9ad8332e99"
+      ]
+    },
+    {
+      "videoId": "mK2WXTDuV9o",
+      "title": "Vamos SALVAR o Nosso SOL! ☀️- OneShot: World Machine Edition - pt.2 【Kamyli Sumire】",
+      "date": "2026-12-06",
+      "seconds": 19644,
+      "games": [
+        "6ac7864531552b70cfbd8715"
+      ]
+    },
+    {
+      "videoId": "eD2ISEvgU2E",
+      "title": "Vamos SALVAR o Nosso SOL! ☀️- OneShot: World Machine Edition - pt.1 【Kamyli Sumire】",
+      "date": "2026-12-05",
+      "seconds": 14870,
+      "games": [
+        "6ac7864531552b70cfbd8715"
+      ]
+    },
+    {
+      "videoId": "IHYbG2qwRSA",
+      "title": "SETE Vezes Melhor que DARK SOULS II 🔥- Phantom Blade Zero - pt.7 【Kamyli Sumire】",
+      "date": "2026-12-04",
+      "seconds": 11535,
+      "games": [
+        "6af443d3cb30e05d851e3c45"
+      ]
+    },
+    {
+      "videoId": "fEDgxCaj61M",
+      "title": "SEIS Vezes Melhor que DARK SOULS II 🔥- Phantom Blade Zero - pt.6 【Kamyli Sumire】",
+      "date": "2026-12-03",
+      "seconds": 16430,
+      "games": [
+        "6af443d3cb30e05d851e3c45"
+      ]
+    },
+    {
+      "videoId": "fnB71vqanWA",
+      "title": "Pães que Curam Corações 🥐 - The Witch's Bakery - pt.8【Kamyli Sumire】",
+      "date": "2026-12-02",
+      "seconds": 10387,
+      "games": [
+        "6ad8b090209b6c9ad8332e99"
+      ]
+    },
+    {
+      "videoId": "UUUklEepDJA",
+      "title": "Cinco Vezes Melhor que DARK SOULS II 🔥- Phantom Blade Zero - pt.5 【Kamyli Sumire】",
+      "date": "2026-12-01",
+      "seconds": 13807,
+      "games": [
+        "6af443d3cb30e05d851e3c45"
+      ]
+    },
+    {
+      "videoId": "ZPB1kE3zfoU",
+      "title": "Pães que Curam Corações 🥐 - The Witch's Bakery - pt.7【Kamyli Sumire】",
+      "date": "2026-11-30",
+      "seconds": 10346,
+      "games": [
+        "6ad8b090209b6c9ad8332e99"
+      ]
+    },
+    {
+      "videoId": "PKI5YbHUbuA",
+      "title": "Terminando Endling e Começando A Lenda do Herói 【Kamyli Sumire】",
+      "date": "2026-11-29",
+      "seconds": 10939,
+      "games": [
+        "6b0c168735cd802316fa09d1",
+        "6b0808b6c40055f2611513df"
+      ]
+    },
+    {
+      "videoId": "8jpQkRvUnB4",
+      "title": "Uma Mãe, Seus Filhotes e Um Mundo Despedaçado 🦊 - Endling - Extinction is Forever 【Kamyli Sumire】",
+      "date": "2026-11-28",
+      "seconds": 12792,
+      "games": [
+        "6b0c168735cd802316fa09d1"
+      ]
+    },
+    {
+      "videoId": "-YmEv7-U0MM",
+      "title": "Androides Também CHORAM? - NieR:Automata - pt.3 【Kamyli Sumire】",
+      "date": "2026-11-27",
+      "seconds": 12438,
+      "games": [
+        "6ac786cf44d431a5e8ed0b6a"
+      ]
+    },
+    {
+      "videoId": "Ey1oLQ9-uGM",
+      "title": "Quatro Vezes Melhor que DARK SOULS II 🔥- Phantom Blade Zero - pt.4 【Kamyli Sumire】",
+      "date": "2026-11-25",
+      "seconds": 10371,
+      "games": [
+        "6af443d3cb30e05d851e3c45"
+      ]
+    },
+    {
+      "videoId": "b1wwmo_cN6s",
+      "title": "Pães que Curam Corações 🥐 - The Witch's Bakery - pt.6【Kamyli Sumire】",
+      "date": "2026-11-24",
+      "seconds": 9956,
+      "games": [
+        "6ad8b090209b6c9ad8332e99"
+      ]
+    },
+    {
+      "videoId": "IHC3VTTIwfk",
+      "title": "O que Esta Acontecendo Com a JUDIE?! - Beyond: Two Souls - pt.4【Kamyli Sumire】(+16)",
+      "date": "2026-11-23",
+      "seconds": 7749,
+      "games": [
+        "6ac780be5c055a504686072a"
+      ]
+    },
+    {
+      "videoId": "tIjbDB5C5yI",
+      "title": "O Retorno dos Que Não Se Foram! - Baldur's Gate III - pt.12 【Kamyli Sumire】",
+      "date": "2026-11-21",
+      "seconds": 14987,
+      "games": [
+        "6a45076724ceaca4cb34ad3a"
+      ]
+    },
+    {
+      "videoId": "vJ-4IPM5xuc",
+      "title": "Androides Também CHORAM? - NieR:Automata - pt.2 【Kamyli Sumire】",
+      "date": "2026-11-20",
+      "seconds": 12615,
+      "games": [
+        "6ac786cf44d431a5e8ed0b6a"
+      ]
+    },
+    {
+      "videoId": "3EZgH3ayEPE",
+      "title": "Pães que Curam Corações 🥐 - The Witch's Bakery - pt.5【Kamyli Sumire】",
+      "date": "2026-11-18",
+      "seconds": 9442,
+      "games": [
+        "6ad8b090209b6c9ad8332e99"
+      ]
+    },
+    {
+      "videoId": "HEPx4MdlqKU",
+      "title": "O que Esta Acontecendo Com a JUDIE?! - Beyond: Two Souls - pt.3【Kamyli Sumire】(+16)",
+      "date": "2026-11-17",
+      "seconds": 9012,
+      "games": [
+        "6ac780be5c055a504686072a"
+      ]
+    },
+    {
+      "videoId": "-T46SShzfNM",
+      "title": "Três Vezes Melhor que DARK SOULS II 🔥- Phantom Blade Zero - pt.3 【Kamyli Sumire】",
+      "date": "2026-11-16",
+      "seconds": 9922,
+      "games": [
+        "6af443d3cb30e05d851e3c45"
+      ]
+    },
+    {
+      "videoId": "BO8vvtFZ-GE",
+      "title": "O Retorno dos Que Não Se Foram! - Baldur's Gate III - pt.11 【Kamyli Sumire】",
+      "date": "2026-11-14",
+      "seconds": 12520,
+      "games": [
+        "6a45076724ceaca4cb34ad3a"
+      ]
+    },
+    {
+      "videoId": "1dMAUBnHRdU",
+      "title": "Sexta-Feira 13 do Terror! - Parasocial | パラソーシャル 【Kamyli Sumire】",
+      "date": "2026-11-13",
+      "seconds": 9397,
+      "games": []
+    },
+    {
+      "videoId": "fT5m15kwoo4",
+      "title": "Androides Também CHORAM? - NieR:Automata - pt.1 【Kamyli Sumire】",
+      "date": "2026-11-11",
+      "seconds": 11316,
+      "games": [
+        "6ac786cf44d431a5e8ed0b6a"
+      ]
+    },
+    {
+      "videoId": "TtKRjYsft3g",
+      "title": "O que Esta Acontecendo Com a JUDIE?! - Beyond: Two Souls - pt.2【Kamyli Sumire】(+16)",
+      "date": "2026-11-10",
+      "seconds": 11024,
+      "games": [
+        "6ac780be5c055a504686072a"
+      ]
+    },
+    {
+      "videoId": "TY4lrGs11kI",
+      "title": "Pães que Curam Corações 🥐 - The Witch's Bakery - pt.4【Kamyli Sumire】",
+      "date": "2026-11-09",
+      "seconds": 9932,
+      "games": [
+        "6ad8b090209b6c9ad8332e99"
+      ]
+    },
+    {
+      "videoId": "MK6tZ1rY8Tk",
+      "title": "O Retorno dos Que Não Se Foram! - Baldur's Gate III - pt.10 【Kamyli Sumire】",
+      "date": "2026-11-07",
+      "seconds": 14289,
+      "games": [
+        "6a45076724ceaca4cb34ad3a"
+      ]
+    },
+    {
+      "videoId": "bbeWbaIJ9rU",
+      "title": "O Jogo Que Pode Superar ELDEN RING! 🔥- Phantom Blade Zero - pt.2 【Kamyli Sumire】",
+      "date": "2026-11-06",
+      "seconds": 13711,
+      "games": [
+        "6af443d3cb30e05d851e3c45"
+      ]
+    },
+    {
+      "videoId": "WbtXaMK3FD0",
+      "title": "Experimentando as DLCs - DARK SOULS II - pt.8【Kamyli Sumire】",
+      "date": "2026-11-04",
+      "seconds": 8899,
+      "games": [
+        "69f803c6bc8f6fae77d6a82e"
+      ]
+    },
+    {
+      "videoId": "s8baLnJtnFA",
+      "title": "Temos Coisas Velhas NOVAS Para Consertar - ReStory: Chill Electronics Repairs - pt.9【Kamyli Sumire】",
+      "date": "2026-11-03",
+      "seconds": 10885,
+      "games": [
+        "6a8c26bf1c7224def8a39d5e"
+      ]
+    },
+    {
+      "videoId": "gR5tQKE-5n0",
+      "title": "Jogo Brasileiro de TERROR!👻 - Otherside Tapes: Favela - pt.2【Kamyli Sumire】",
+      "date": "2026-11-02",
+      "seconds": 8101,
+      "games": []
+    },
+    {
+      "videoId": "GrpAROqws9k",
+      "title": "Bora Jogar o HYPE do Momento 🔥 - Phantom Blade Zero - pt.1【Kamyli Sumire】",
+      "date": "2026-11-01",
+      "seconds": 14967,
+      "games": [
+        "6af443d3cb30e05d851e3c45"
+      ]
+    },
+    {
+      "videoId": "C3ZHhrjsIkk",
+      "title": "Estamos na METADE! Só Falta a Paciência😭 - DARK SOULS II - pt.7【Kamyli Sumire】",
+      "date": "2026-10-31",
+      "seconds": 7404,
+      "games": [
+        "69f803c6bc8f6fae77d6a82e"
+      ]
+    },
+    {
+      "videoId": "mFSHjUZHUjQ",
+      "title": "Estamos na METADE! Só Falta a Paciência😭 - DARK SOULS II - pt.6【Kamyli Sumire】",
+      "date": "2026-10-30",
+      "seconds": 15051,
+      "games": [
+        "69f803c6bc8f6fae77d6a82e"
+      ]
+    },
+    {
+      "videoId": "fk2KLaDBfec",
+      "title": "Jogo Brasileiro de TERROR!👻 - Otherside Tapes: Favela - pt.1【Kamyli Sumire】",
+      "date": "2026-10-28",
+      "seconds": 9219,
+      "games": []
+    },
+    {
+      "videoId": "Z35ClwZE8Vs",
+      "title": "Pães que Curam Corações 🥐 - The Witch's Bakery - pt.3【Kamyli Sumire】",
+      "date": "2026-10-26",
+      "seconds": 10727,
+      "games": [
+        "6ad8b090209b6c9ad8332e99"
+      ]
+    },
+    {
+      "videoId": "zeN3KMEMWn0",
+      "title": "O Retorno dos Que Não Se Foram! - Baldur's Gate III - pt.9 【Kamyli Sumire】",
+      "date": "2026-10-24",
+      "seconds": 14515,
+      "games": [
+        "6a45076724ceaca4cb34ad3a"
+      ]
+    },
+    {
+      "videoId": "kzGQOTruCCI",
+      "title": "Primeira Vez Pela SEGUNDA VEZ! - DARK SOULS II - pt.5【Kamyli Sumire】",
+      "date": "2026-10-23",
+      "seconds": 11757,
+      "games": [
+        "69f803c6bc8f6fae77d6a82e"
+      ]
+    },
+    {
+      "videoId": "XAKwyKpQTsQ",
+      "title": "Se Não Acabar Hoje... NAO ACABA MAIS! - Kena: Bridge of Spirits - pt.6【Kamyli Sumire】",
+      "date": "2026-10-22",
+      "seconds": 11557,
+      "games": [
+        "6a918de403bda7275ace22ad"
+      ]
+    },
+    {
+      "videoId": "QidJmuOTtmw",
+      "title": "Na Expectativa Para a CONTINUAÇAO! - Kena: Bridge of Spirits - pt.5【Kamyli Sumire】",
+      "date": "2026-10-21",
+      "seconds": 14383,
+      "games": [
+        "6a918de403bda7275ace22ad"
+      ]
+    },
+    {
+      "videoId": "7OzEjWzNolQ",
+      "title": "Pães que Curam Corações 🥐 - The Witch's Bakery - pt.2【Kamyli Sumire】",
+      "date": "2026-10-20",
+      "seconds": 9943,
+      "games": [
+        "6ad8b090209b6c9ad8332e99"
+      ]
+    },
+    {
+      "videoId": "e-tagkM5CHE",
+      "title": "Primeira Vez Pela SEGUNDA VEZ! - DARK SOULS II - pt.4【Kamyli Sumire】",
+      "date": "2026-10-19",
+      "seconds": 12077,
+      "games": [
+        "69f803c6bc8f6fae77d6a82e"
+      ]
+    },
+    {
+      "videoId": "POe49dkZ0ds",
+      "title": "Pães que Curam Corações 🥐 - The Witch's Bakery - pt.1【Kamyli Sumire】",
+      "date": "2026-10-14",
+      "seconds": 10165,
+      "games": [
+        "6ad8b090209b6c9ad8332e99"
+      ]
+    },
+    {
+      "videoId": "vEnckpJPxqw",
+      "title": "Na Expectativa Para a CONTINUAÇAO! - Kena: Bridge of Spirits - pt.4【Kamyli Sumire】",
+      "date": "2026-10-13",
+      "seconds": 9671,
+      "games": [
+        "6a918de403bda7275ace22ad"
+      ]
+    },
+    {
+      "videoId": "lTzh5Da-iYU",
+      "title": "Eu Preciso de UM MILHÃO DE YENES! - ReStory: Chill Electronics Repairs - pt.8【Kamyli Sumire】",
+      "date": "2026-10-12",
+      "seconds": 10837,
+      "games": [
+        "6a8c26bf1c7224def8a39d5e"
+      ]
+    },
+    {
+      "videoId": "_WlA77COQHs",
+      "title": "Primeira Vez Pela SEGUNDA VEZ! - DARK SOULS II - pt.3【Kamyli Sumire】",
+      "date": "2026-10-10",
+      "seconds": 14927,
+      "games": [
+        "69f803c6bc8f6fae77d6a82e"
+      ]
+    },
+    {
+      "videoId": "Lcs7h1Sj9dY",
+      "title": "O Maior TERROR Que Há: Puzzles! - Out of Sight - Pt. 1【Kamyli Sumire】",
+      "date": "2026-10-09",
+      "seconds": 13535,
+      "games": [
+        "6ac78f54120b899e0b9edf72"
+      ]
+    },
+    {
+      "videoId": "VZAYKsFL0L4",
+      "title": "O que Esta Acontecendo Com a JUDIE?! - Beyond: Two Souls - pt.1【Kamyli Sumire】(+16)",
+      "date": "2026-10-08",
+      "seconds": 10243,
+      "games": [
+        "6ac780be5c055a504686072a"
+      ]
+    },
+    {
+      "videoId": "UnPlj7bnCIA",
+      "title": "Operamos Um MIALGRE!🔥Jogando Warhammer: Vermintide 2 Com Uma GALERA! - pt.6【Kamyli Sumire】",
+      "date": "2026-10-07",
+      "seconds": 11713,
+      "games": [
+        "6a8c27dec02f32f6e36cbb39"
+      ]
+    },
+    {
+      "videoId": "d7HYOGgI_F8",
+      "title": "Eu Preciso de UM MILHÃO DE YENES! - ReStory: Chill Electronics Repairs - pt.7【Kamyli Sumire】",
+      "date": "2026-10-05",
+      "seconds": 11639,
+      "games": [
+        "6a8c26bf1c7224def8a39d5e"
+      ]
+    },
+    {
+      "videoId": "lBxc3p6nc7E",
+      "title": "Primeira Vez Pela SEGUNDA VEZ! - DARK SOULS II - pt.2【Kamyli Sumire】",
+      "date": "2026-10-03",
+      "seconds": 14947,
+      "games": [
+        "69f803c6bc8f6fae77d6a82e"
+      ]
+    },
+    {
+      "videoId": "y7aIfZdWJrA",
+      "title": "É Muito Melhor do Que Parece! - Steelrising - pt.2【Kamyli Sumire】",
+      "date": "2026-10-02",
+      "seconds": 12115,
+      "games": [
+        "6ac780fe4d2f284f965e9233"
+      ]
+    },
+    {
+      "videoId": "eUgCBEECqqc",
+      "title": "Eu Preciso de UM MILHÃO DE YENES! - ReStory: Chill Electronics Repairs - pt.6【Kamyli Sumire】",
+      "date": "2026-09-30",
+      "seconds": 9603,
+      "games": [
+        "6a8c26bf1c7224def8a39d5e"
+      ]
+    },
+    {
+      "videoId": "Amu3Xx0gITM",
+      "title": "Na Expectativa Para a CONTINUAÇAO! - Kena: Bridge of Spirits - pt.3【Kamyli Sumire】",
+      "date": "2026-09-28",
+      "seconds": 9537,
+      "games": [
+        "6a918de403bda7275ace22ad"
+      ]
+    },
+    {
+      "videoId": "_6WGHCNjDrA",
+      "title": "Primeira Vez Pela SEGUNDA VEZ! - DARK SOULS II - pt.1【Kamyli Sumire】",
+      "date": "2026-09-26",
+      "seconds": 15015,
+      "games": [
+        "69f803c6bc8f6fae77d6a82e"
+      ]
+    },
+    {
+      "videoId": "3krOYzofltw",
+      "title": "Eu Sou Uma FREIRA e o DIABO É O NARRADOR!  - INDIKA - pt.2【Kamyli Sumire】",
+      "date": "2026-09-25",
+      "seconds": 8531,
+      "games": [
+        "69f61e47d6aa01a3d7cf48f9"
+      ]
+    },
+    {
+      "videoId": "Vq1L4675XsM",
+      "title": "Lies of Pedro de TAUBATE? - Vamos Experimentar Steelrising【Kamyli Sumire】",
+      "date": "2026-09-23",
+      "seconds": 11339,
+      "games": [
+        "6ac780fe4d2f284f965e9233"
+      ]
+    },
+    {
+      "videoId": "ktydhO1pLPI",
+      "title": "O Cronograma a Gente Inventa na HORA! - ReStory: Chill Electronics Repairs - pt.5【Kamyli Sumire】",
+      "date": "2026-09-22",
+      "seconds": 10332,
+      "games": [
+        "6a8c26bf1c7224def8a39d5e"
+      ]
+    },
+    {
+      "videoId": "ycVHtPI7rgk",
+      "title": "Na Expectativa Para a CONTINUAÇAO! - Kena: Bridge of Spirits - pt.2【Kamyli Sumire】",
+      "date": "2026-09-21",
+      "seconds": 11731,
+      "games": [
+        "6a918de403bda7275ace22ad"
+      ]
+    },
+    {
+      "videoId": "hnhFXpYMlk8",
+      "title": "Toda Ação Tem uma REAÇÃO! - Life is Strange: Episódio 5【Kamyli Sumire】",
+      "date": "2026-09-19",
+      "seconds": 11331,
+      "games": [
+        "69f61d7b0734be288f7bf634"
+      ]
+    },
+    {
+      "videoId": "-xgFA4Dsyos",
+      "title": "Eu Sou Uma FREIRA e o DIABO É O NARRADOR!  - INDIKA【Kamyli Sumire】",
+      "date": "2026-09-18",
+      "seconds": 9571,
+      "games": [
+        "69f61e47d6aa01a3d7cf48f9"
+      ]
+    },
+    {
+      "videoId": "XNqdQqtGuNw",
+      "title": "Será Que é Tao BOM Quanto Dizem?! - Vamos Experimentar Aniimo【Kamyli Sumire】",
+      "date": "2026-09-17",
+      "seconds": 9177,
+      "games": []
+    },
+    {
+      "videoId": "iap_VbPqyuI",
+      "title": "O Fim da Nossa JORNADA?🔥Jogando Warhammer: Vermintide 2 Com Uma GALERA! - pt.5【Kamyli Sumire】",
+      "date": "2026-09-16",
+      "seconds": 9101,
+      "games": [
+        "6a8c27dec02f32f6e36cbb39"
+      ]
+    },
+    {
+      "videoId": "9DRmQBlp4qI",
+      "title": "O Cronograma a Gente Inventa na HORA! - ReStory: Chill Electronics Repairs - pt.4【Kamyli Sumire】",
+      "date": "2026-09-15",
+      "seconds": 11673,
+      "games": [
+        "6a8c26bf1c7224def8a39d5e"
+      ]
+    },
+    {
+      "videoId": "OVNUyvImdiY",
+      "title": "Na Expectativa Para a CONTINUAÇAO! - Kena: Bridge of Spirits - pt.1【Kamyli Sumire】",
+      "date": "2026-09-14",
+      "seconds": 12502,
+      "games": [
+        "6a918de403bda7275ace22ad"
+      ]
+    },
+    {
+      "videoId": "TL17ih9zDk4",
+      "title": "Minha Fabrica Minha Vida - Vamos Jogar Satisfactory!【Kamyli Sumire】",
+      "date": "2026-09-13",
+      "seconds": 10767,
+      "games": [
+        "6aad40d75b30964698d1793c"
+      ]
+    },
+    {
+      "videoId": "OIEwQH5RjKw",
+      "title": "Se não acabar hoje, NAO ACABA MAIS! - OKAMI HD - pt.14【Kamyli Sumire】",
+      "date": "2026-09-12",
+      "seconds": 15620,
+      "games": [
+        "69f61ec0b8ae2c6aa8a42099"
+      ]
+    },
+    {
+      "videoId": "NmNbkvtIarM",
+      "title": "Toda Ação Tem uma REAÇÃO! - Life is Strange: Episódio 4【Kamyli Sumire】",
+      "date": "2026-09-11",
+      "seconds": 17223,
+      "games": [
+        "69f61d7b0734be288f7bf634"
+      ]
+    },
+    {
+      "videoId": "QPu76rxKwU0",
+      "title": "Me tornei uma BRUXA! - Little Witch in The Woods - pt.4【Kamyli Sumire】",
+      "date": "2026-09-10",
+      "seconds": 9247,
+      "games": [
+        "6a773b3b29dd1551286cf2f0"
+      ]
+    },
+    {
+      "videoId": "IwLxMw0vn14",
+      "title": "Como Esse Jogo Coube em um DISCO DE PS2?! - OKAMI HD - pt.13【Kamyli Sumire】",
+      "date": "2026-09-09",
+      "seconds": 10982,
+      "games": [
+        "69f61ec0b8ae2c6aa8a42099"
+      ]
+    },
+    {
+      "videoId": "nwwuHizOEUM",
+      "title": "BORA JOGAR JOURNEY! 🗺️ Não sei nem do que se trata, mas dizem ser bom!",
+      "date": "2026-09-08",
+      "seconds": 7696,
+      "games": []
+    },
+    {
+      "videoId": "nOequnjHuEg",
+      "title": "Aceito MEMORIA RAM Como Pagamento! - ReStory: Chill Electronics Repairs - pt.3【Kamyli Sumire】",
+      "date": "2026-09-07",
+      "seconds": 11922,
+      "games": [
+        "6a8c26bf1c7224def8a39d5e"
+      ]
+    },
+    {
+      "videoId": "kFO2WApsK0s",
+      "title": "Como Esse Jogo Coube em um DISCO DE PS2?! - OKAMI HD - pt.12【Kamyli Sumire】",
+      "date": "2026-09-05",
+      "seconds": 11273,
+      "games": [
+        "69f61ec0b8ae2c6aa8a42099"
+      ]
+    },
+    {
+      "videoId": "CuzFPOw0US0",
+      "title": "Toda Ação Tem uma REAÇÃO! - Life is Strange: Episódio 3【Kamyli Sumire】",
+      "date": "2026-09-04",
+      "seconds": 11741,
+      "games": [
+        "69f61d7b0734be288f7bf634"
+      ]
+    },
+    {
+      "videoId": "lqQ43_ft-uk",
+      "title": "Me tornei uma BRUXA! - Little Witch in The Woods - pt.3【Kamyli Sumire】",
+      "date": "2026-09-03",
+      "seconds": 10369,
+      "games": [
+        "6a773b3b29dd1551286cf2f0"
+      ]
+    },
+    {
+      "videoId": "DlAeK2d_RSY",
+      "title": "Abri Uma ASSISTENCIA TECNICA! Bora Jogar ReStory - pt.2【Kamyli Sumire】",
+      "date": "2026-09-02",
+      "seconds": 11058,
+      "games": [
+        "6a8c26bf1c7224def8a39d5e"
+      ]
+    },
+    {
+      "videoId": "9pP5o4miOJk",
+      "title": "Fogo... FOGO RESOLVE!🔥Jogando Warhammer: Vermintide 2 Com Uma GALERA! - pt.4【Kamyli Sumire】",
+      "date": "2026-09-01",
+      "seconds": 7815,
+      "games": [
+        "6a8c27dec02f32f6e36cbb39"
+      ]
+    },
+    {
+      "videoId": "OSDdfmsllWI",
+      "title": "Como Esse Jogo Coube em um DISCO DE PS2?! - OKAMI HD - pt.11【Kamyli Sumire】",
+      "date": "2026-08-31",
+      "seconds": 10380,
+      "games": [
+        "69f61ec0b8ae2c6aa8a42099"
+      ]
+    },
+    {
+      "videoId": "cyZYjW_YhQA",
+      "title": "Rumo ao ATO 2! O Que Será Que Nos Espera? - Baldur's Gate III - pt.8 【Kamyli Sumire】",
+      "date": "2026-08-29",
+      "seconds": 17417,
+      "games": [
+        "6a45076724ceaca4cb34ad3a"
+      ]
+    },
+    {
+      "videoId": "UGHNkOUguh4",
+      "title": "Toda Ação Tem uma REAÇÃO! - Life is Strange: Episódio 2【Kamyli Sumire】",
+      "date": "2026-08-28",
+      "seconds": 13845,
+      "games": [
+        "69f61d7b0734be288f7bf634"
+      ]
+    },
+    {
+      "videoId": "u89cclW34sI",
+      "title": "Devolvendo as Cores a um Mundo sem Cor! - OKAMI HD - pt.10【Kamyli Sumire】",
+      "date": "2026-08-26",
+      "seconds": 10985,
+      "games": [
+        "69f61ec0b8ae2c6aa8a42099"
+      ]
+    },
+    {
+      "videoId": "l8nuT1cw3mU",
+      "title": "Exterminadores de RATOS! Jogando Warhammer: Vermintide 2 Com Uma GALERA! - pt.3【Kamyli Sumire】",
+      "date": "2026-08-25",
+      "seconds": 8504,
+      "games": [
+        "6a8c27dec02f32f6e36cbb39"
+      ]
+    },
+    {
+      "videoId": "C9-TPxCreWU",
+      "title": "O Desafio é NÃO CHORAR! - Impostor Factory (To The Moon 3) - pt.2 [FINAL]【Kamyli Sumire】",
+      "date": "2026-08-24",
+      "seconds": 8767,
+      "games": [
+        "69f610cb34db20f09f320c51",
+        "69f6106579fa3546c8c66277"
+      ]
+    },
+    {
+      "videoId": "XBy3bGjG58g",
+      "title": "Abri Uma ASSISTENCIA TECNICA! Bora Jogar ReStory【Kamyli Sumire】",
+      "date": "2026-08-23",
+      "seconds": 8659,
+      "games": [
+        "6a8c26bf1c7224def8a39d5e"
+      ]
+    },
+    {
+      "videoId": "5gTp4gbg2kA",
+      "title": "O Jogo Mais Próximo de um RPG DE MESA! - Baldur's Gate III - pt.7 【Kamyli Sumire】",
+      "date": "2026-08-22",
+      "seconds": 20492,
+      "games": [
+        "6a45076724ceaca4cb34ad3a"
+      ]
+    },
+    {
+      "videoId": "vipYTUzwRCg",
+      "title": "O Desafio é NÃO CHORAR! - Impostor Factory (To The Moon 3) - pt.1【Kamyli Sumire】",
+      "date": "2026-08-21",
+      "seconds": 9593,
+      "games": [
+        "69f610cb34db20f09f320c51",
+        "69f6106579fa3546c8c66277"
+      ]
+    },
+    {
+      "videoId": "rCQ4oPhPbuE",
+      "title": "Tudo o que Fazemos Tem Uma CONSEQUÊNCIA! - Life is Strange - pt.1【Kamyli Sumire】",
+      "date": "2026-08-20",
+      "seconds": 10463,
+      "games": [
+        "69f61d7b0734be288f7bf634"
+      ]
+    },
+    {
+      "videoId": "Xwjj_jm0U28",
+      "title": "Devolvendo as Cores a um Mundo sem Cor! - OKAMI HD - pt.9【Kamyli Sumire】",
+      "date": "2026-08-19",
+      "seconds": 11583,
+      "games": [
+        "69f61ec0b8ae2c6aa8a42099"
+      ]
+    },
+    {
+      "videoId": "ip60m10BjoQ",
+      "title": "Jogando Warhammer: Vermintide 2 Com Uma GALERA! - pt.2【Kamyli Sumire】",
+      "date": "2026-08-18",
+      "seconds": 10141,
+      "games": [
+        "6a8c27dec02f32f6e36cbb39"
+      ]
+    },
+    {
+      "videoId": "-uwblCCi3p8",
+      "title": "Será Que Consigo Avançar no SAVE?!🐈 - Witchspire - pt.2【Kamyli Sumire】",
+      "date": "2026-08-17",
+      "seconds": 11139,
+      "games": [
+        "6a7f02a2285a3842d8553534"
+      ]
+    },
+    {
+      "videoId": "Wwr3TAXMt8Y",
+      "title": "O Jogo Mais Próximo de um RPG DE MESA! - Baldur's Gate III - pt.6【Kamyli Sumire】",
+      "date": "2026-08-15",
+      "seconds": 17601,
+      "games": [
+        "6a45076724ceaca4cb34ad3a"
+      ]
+    },
+    {
+      "videoId": "4TIGJ5GFiDg",
+      "title": "Me tornei uma BRUXA! - Little Witch in The Woods - pt.2【Kamyli Sumire】",
+      "date": "2026-08-14",
+      "seconds": 10443,
+      "games": [
+        "6a773b3b29dd1551286cf2f0"
+      ]
+    },
+    {
+      "videoId": "6-qe7QnClko",
+      "title": "Devolvendo as Cores a um Mundo sem Cor! - OKAMI HD - pt.8",
+      "date": "2026-08-13",
+      "seconds": 10674,
+      "games": [
+        "69f61ec0b8ae2c6aa8a42099"
+      ]
+    },
+    {
+      "videoId": "1M48nmve3Mw",
+      "title": "Só Tem MALUCO Nessa Família - Resident Evil 7: Biohazard - pt.2 [FINAL]",
+      "date": "2026-08-12",
+      "seconds": 16013,
+      "games": [
+        "69f610db9f91697e2a4853e6"
+      ]
+    },
+    {
+      "videoId": "FYi6D-aae34",
+      "title": "O Meu Familiar é um GATINHO!🐈 - Witchspire - pt.1",
+      "date": "2026-08-11",
+      "seconds": 14279,
+      "games": [
+        "6a7f02a2285a3842d8553534"
+      ]
+    },
+    {
+      "videoId": "6MxP5mS_AqA",
+      "title": "Devolvendo as Cores a um Mundo sem Cor! - OKAMI HD - pt.7",
+      "date": "2026-08-10",
+      "seconds": 9497,
+      "games": [
+        "69f61ec0b8ae2c6aa8a42099"
+      ]
+    },
+    {
+      "videoId": "yljoppC-64A",
+      "title": "Onde eu Vim Parar?! Jogando Warhammer: Vermintide 2 Com Uma GALERA!",
+      "date": "2026-08-09",
+      "seconds": 9315,
+      "games": [
+        "6a8c27dec02f32f6e36cbb39"
+      ]
+    },
+    {
+      "videoId": "7yzeHzOnKkg",
+      "title": "Me tornei uma BRUXA! - Little Witch in The Woods - pt.1",
+      "date": "2026-08-08",
+      "seconds": 13729,
+      "games": [
+        "6a773b3b29dd1551286cf2f0"
+      ]
+    },
+    {
+      "videoId": "_9UmeN495hA",
+      "title": "Só Tem MALUCO Nessa Família - Resident Evil 7: Biohazard - pt.1",
+      "date": "2026-08-07",
+      "seconds": 14770,
+      "games": [
+        "69f610db9f91697e2a4853e6"
+      ]
+    },
+    {
+      "videoId": "ISDdM6by2xI",
+      "title": "A Vingança do GENERAL Traído - The First Berserker: Khazan - pt.5",
+      "date": "2026-08-06",
+      "seconds": 11731,
+      "games": [
+        "69f61d5a3264aa0f8005d5e8"
+      ]
+    },
+    {
+      "videoId": "7YBKBjJjA5g",
+      "title": "Tentando Não Ter um INFARTO - Amnesia: Rebirth - pt.3 [FINAL]",
+      "date": "2026-08-05",
+      "seconds": 9445,
+      "games": [
+        "6a773b0c10f9a9a195d17615"
+      ]
+    },
+    {
+      "videoId": "RgIErjHzD8E",
+      "title": "Devolvendo as Cores a um Mundo sem Cor! - OKAMI HD - pt.6",
+      "date": "2026-08-03",
+      "seconds": 11151,
+      "games": [
+        "69f61ec0b8ae2c6aa8a42099"
+      ]
+    },
+    {
+      "videoId": "kzTcfoMYyvo",
+      "title": "O Jogo Mais Próximo de um RPG DE MESA! - Baldur's Gate III - pt.5",
+      "date": "2026-08-01",
+      "seconds": 11609,
+      "games": [
+        "6a45076724ceaca4cb34ad3a"
+      ]
+    },
+    {
+      "videoId": "RxN_AEcDpKE",
+      "title": "Tentando Não Ter um INFARTO - Amnesia: Rebirth - pt.2",
+      "date": "2026-07-31",
+      "seconds": 12529,
+      "games": [
+        "6a773b0c10f9a9a195d17615"
+      ]
+    },
+    {
+      "videoId": "ZmlKd0fLy0I",
+      "title": "A Vingança do GENERAL Traído - The First Berserker: Khazan - pt.4",
+      "date": "2026-07-30",
+      "seconds": 11049,
+      "games": [
+        "69f61d5a3264aa0f8005d5e8"
+      ]
+    },
+    {
+      "videoId": "Ik258f96kp4",
+      "title": "Devolvendo as Cores a um Mundo sem Cor! - OKAMI HD - pt.5",
+      "date": "2026-07-29",
+      "seconds": 11591,
+      "games": [
+        "69f61ec0b8ae2c6aa8a42099"
+      ]
+    },
+    {
+      "videoId": "Jy4C57HIEBw",
+      "title": "Tentando Não Ter um INFARTO - Amnesia: Rebirth - pt.1",
+      "date": "2026-07-27",
+      "seconds": 11719,
+      "games": [
+        "6a773b0c10f9a9a195d17615"
+      ]
+    },
+    {
+      "videoId": "FX4RVm8KQL8",
+      "title": "A Vingança do GENERAL Traído - The First Berserker: Khazan - pt.3",
+      "date": "2026-07-25",
+      "seconds": 15295,
+      "games": [
+        "69f61d5a3264aa0f8005d5e8"
+      ]
+    },
+    {
+      "videoId": "TyxKUVnMfXo",
+      "title": "A Vingança do GENERAL Traído - The First Berserker: Khazan - pt.2",
+      "date": "2026-07-24",
+      "seconds": 18985,
+      "games": [
+        "69f61d5a3264aa0f8005d5e8"
+      ]
+    },
+    {
+      "videoId": "8wS-3GxreME",
+      "title": "O FInal da Estrada Está CHEGANDO! - Road 96 - pt.3 / Jogando Demos",
+      "date": "2026-07-23",
+      "seconds": 11865,
+      "games": [
+        "6a3d9b18a33b3afc5040ef6f"
+      ]
+    },
+    {
+      "videoId": "DryTNOU57WI",
+      "title": "Devolvendo as Cores a um Mundo sem Cor! - OKAMI HD - pt.5",
+      "date": "2026-07-22",
+      "seconds": 11785,
+      "games": [
+        "69f61ec0b8ae2c6aa8a42099"
+      ]
+    },
+    {
+      "videoId": "4fdc11K516M",
+      "title": "A Vingança do GENERAL Traido - The First Berserker: Khazan - pt.1",
+      "date": "2026-07-20",
+      "seconds": 12063,
+      "games": [
+        "69f61d5a3264aa0f8005d5e8"
+      ]
+    },
+    {
+      "videoId": "vlcaF4TtEss",
+      "title": "O Jogo Mais Próximo de um RPG DE MESA! - Baldur's Gate III - pt.4",
+      "date": "2026-07-18",
+      "seconds": 22375,
+      "games": [
+        "6a45076724ceaca4cb34ad3a"
+      ]
+    },
+    {
+      "videoId": "DT-DyJFlJ1U",
+      "title": "Devolvendo as Cores a um Mundo sem Cor! - OKAMI HD - pt.4",
+      "date": "2026-07-17",
+      "seconds": 12323,
+      "games": [
+        "69f61ec0b8ae2c6aa8a42099"
+      ]
+    },
+    {
+      "videoId": "QNfmE-3A6BE",
+      "title": "Uma História Diferente a Cada CARONA! - Road 96 - pt.2",
+      "date": "2026-07-16",
+      "seconds": 12783,
+      "games": [
+        "6a3d9b18a33b3afc5040ef6f"
+      ]
+    },
+    {
+      "videoId": "MY2O5zzL7V4",
+      "title": "Devolvendo as Cores a um Mundo sem Cor! - OKAMI HD - pt.3",
+      "date": "2026-07-15",
+      "seconds": 11581,
+      "games": [
+        "69f61ec0b8ae2c6aa8a42099"
+      ]
+    },
+    {
+      "videoId": "FaAPklr2-H0",
+      "title": "Uma História Diferente a Cada CARONA! - Road 96 - pt.1",
+      "date": "2026-07-13",
+      "seconds": 11972,
+      "games": [
+        "6a3d9b18a33b3afc5040ef6f"
+      ]
+    },
+    {
+      "videoId": "PSBYEToSYuA",
+      "title": "O Jogo Mais Próximo de um RPG DE MESA! - Baldur's Gate III - pt.3",
+      "date": "2026-07-11",
+      "seconds": 16179,
+      "games": [
+        "6a45076724ceaca4cb34ad3a"
+      ]
+    },
+    {
+      "videoId": "_mThlbaIA_w",
+      "title": "Devolvendo as Cores a um Mundo sem Cor! - OKAMI HD - pt.2",
+      "date": "2026-07-10",
+      "seconds": 11658,
+      "games": [
+        "69f61ec0b8ae2c6aa8a42099"
+      ]
+    },
+    {
+      "videoId": "372IkP7e-b4",
+      "title": "A IA mais INTELIGENTE dos Jogos?! - Alien: Isolation - pt.3",
+      "date": "2026-07-09",
+      "seconds": 10649,
+      "games": [
+        "69f6110c5b06b1debf173cc8"
+      ]
+    },
+    {
+      "videoId": "3fbsXb0txzs",
+      "title": "Colorindo o Mundo em um CLASSICO de Playstation 2 - OKAMI HD - pt.1",
+      "date": "2026-07-08",
+      "seconds": 11165,
+      "games": [
+        "69f61ec0b8ae2c6aa8a42099"
+      ]
+    },
+    {
+      "videoId": "d6qk1h5_qD4",
+      "title": "O Jogo Mais Próximo de um RPG DE MESA! - Baldur's Gate III - pt.2",
+      "date": "2026-07-06",
+      "seconds": 14397,
+      "games": [
+        "6a45076724ceaca4cb34ad3a"
+      ]
+    },
+    {
+      "videoId": "gy0kN_QHtjc",
+      "title": "Somos uma SACERDOTISA! - Momodora: Moonlit Farewell - pt.6 [FINAL] / Jogando Demos",
+      "date": "2026-07-04",
+      "seconds": 15337,
+      "games": [
+        "69f610b4b5260ef382158d18"
+      ]
+    },
+    {
+      "videoId": "g7QcOOx5TN0",
+      "title": "A IA mais INTELIGENTE dos Jogos?! - Alien: Isolation - pt.2",
+      "date": "2026-07-03",
+      "seconds": 14973,
+      "games": [
+        "69f6110c5b06b1debf173cc8"
+      ]
+    },
+    {
+      "videoId": "TlVrOkEQEFs",
+      "title": "Somos uma SACERDOTISA! Vamos Salvar a Todos - Momodora: Moonlit Farewell - pt.5",
+      "date": "2026-07-02",
+      "seconds": 11593,
+      "games": [
+        "69f610b4b5260ef382158d18"
+      ]
+    },
+    {
+      "videoId": "aldOKR0Cct4",
+      "title": "O Jogo Mais Próximo de um RPG DE MESA! - Baldur's Gate III - pt.1",
+      "date": "2026-07-01",
+      "seconds": 11517,
+      "games": [
+        "6a45076724ceaca4cb34ad3a"
+      ]
+    },
+    {
+      "videoId": "YaySUh5zPq4",
+      "title": "A IA mais INTELIGENTE dos Jogos?! - Alien: Isolation - pt.1",
+      "date": "2026-06-29",
+      "seconds": 12191,
+      "games": [
+        "69f6110c5b06b1debf173cc8"
+      ]
+    },
+    {
+      "videoId": "Mc7pRloEQzk",
+      "title": "Arlecchino Comprou o MEU jogo e o DELE! - Lies of P - pt.12",
+      "date": "2026-06-27",
+      "seconds": 26733,
+      "games": [
+        "69f611875121a14860ee1d5e"
+      ]
+    },
+    {
+      "videoId": "yvejWtxy3Co",
+      "title": "Vamos Explorar a DLC do Jogão! - Lies of P - pt.11",
+      "date": "2026-06-26",
+      "seconds": 16263,
+      "games": [
+        "69f611875121a14860ee1d5e"
+      ]
+    },
+    {
+      "videoId": "kiuhy_KnSwY",
+      "title": "Somos uma SACERDOTISA! Vamos Salvar a Todos - Momodora: Moonlit Farewell - pt.4",
+      "date": "2026-06-25",
+      "seconds": 11579,
+      "games": [
+        "69f610b4b5260ef382158d18"
+      ]
+    },
+    {
+      "videoId": "m-HoQhIlEDs",
+      "title": "Vamos Explorar a DLC do Jogão! - Lies of P - pt.10",
+      "date": "2026-06-24",
+      "seconds": 12077,
+      "games": [
+        "69f611875121a14860ee1d5e"
+      ]
+    },
+    {
+      "videoId": "eMeZBETJsAg",
+      "title": "Somos uma SACERDOTISA! Vamos Salvar a Todos - Momodora: Moonlit Farewell - pt.3",
+      "date": "2026-06-22",
+      "seconds": 11697,
+      "games": [
+        "69f610b4b5260ef382158d18"
+      ]
+    },
+    {
+      "videoId": "iIp6eql65UE",
+      "title": "Vamos Explorar a DLC do Jogão! - Lies of P - pt.9",
+      "date": "2026-06-20",
+      "seconds": 14899,
+      "games": [
+        "69f611875121a14860ee1d5e"
+      ]
+    },
+    {
+      "videoId": "eUP8D-CGVxY",
+      "title": "Vamos Explorar a DLC do Jogão! - Lies of P - pt.8",
+      "date": "2026-06-19",
+      "seconds": 15575,
+      "games": [
+        "69f611875121a14860ee1d5e"
+      ]
+    },
+    {
+      "videoId": "dT27CS9EqT4",
+      "title": "Somos uma SACERDOTISA! Vamos Salvar a Todos - Momodora: Moonlit Farewell - pt.2",
+      "date": "2026-06-18",
+      "seconds": 11388,
+      "games": [
+        "69f610b4b5260ef382158d18"
+      ]
+    },
+    {
+      "videoId": "lZwtnb8-x6w",
+      "title": "Vamos Explorar a DLC do Jogão! - Lies of P - pt.7",
+      "date": "2026-06-17",
+      "seconds": 11437,
+      "games": [
+        "69f611875121a14860ee1d5e"
+      ]
+    },
+    {
+      "videoId": "RFrMbublAyE",
+      "title": "Somos uma SACERDOTISA! Vamos Salvar a Todos - Momodora: Moonlit Farewell - pt.1",
+      "date": "2026-06-15",
+      "seconds": 10987,
+      "games": [
+        "69f610b4b5260ef382158d18"
+      ]
+    },
+    {
+      "videoId": "DlBjN_v-LLo",
+      "title": "Não Acredite nas MENTIRAS Dele! - Lies of P - pt.6",
+      "date": "2026-06-13",
+      "seconds": 18485,
+      "games": [
+        "69f611875121a14860ee1d5e"
+      ]
+    },
+    {
+      "videoId": "KzPq6uCCeXQ",
+      "title": "Vamos Explorar esse Metroidvania BRASILEIRO! - Momodora: Reverie Under The Moonlight - pt.2 [FINAL]",
+      "date": "2026-06-12",
+      "seconds": 13367,
+      "games": [
+        "69f61138d3eaa850adc1966f"
+      ]
+    },
+    {
+      "videoId": "9HK_tTLDfsc",
+      "title": "Não Acredite nas MENTIRAS Dele! - Lies of P - pt.5",
+      "date": "2026-06-11",
+      "seconds": 12169,
+      "games": [
+        "69f611875121a14860ee1d5e"
+      ]
+    },
+    {
+      "videoId": "1Qs3rcShILg",
+      "title": "Vamos Explorar esse Metroidvania BRASILEIRO! - Momodora: Reverie Under The Moonlight - pt.1",
+      "date": "2026-06-10",
+      "seconds": 11425,
+      "games": [
+        "69f61138d3eaa850adc1966f"
+      ]
+    },
+    {
+      "videoId": "7RuNP8PxhFs",
+      "title": "Não Acredite nas MENTIRAS Dele! - Lies of P - pt.4",
+      "date": "2026-06-08",
+      "seconds": 12115,
+      "games": [
+        "69f611875121a14860ee1d5e"
+      ]
+    },
+    {
+      "videoId": "cBFxoQ8Htq8",
+      "title": "Experimentando Varias DEMOS de Joguinhos da STEAM",
+      "date": "2026-06-06",
+      "seconds": 14994,
+      "games": []
+    },
+    {
+      "videoId": "wZXUTCIItTc",
+      "title": "Não Acredite nas MENTIRAS Dele! - Lies of P - pt.3",
+      "date": "2026-06-05",
+      "seconds": 17525,
+      "games": [
+        "69f611875121a14860ee1d5e"
+      ]
+    },
+    {
+      "videoId": "uRycPFGida0",
+      "title": "Vamos Explorar o Belo e ASSUSTADOR Mundo de ANIMAL WELL - pt.2 [PRIMEIRO FINAL]",
+      "date": "2026-06-04",
+      "seconds": 13909,
+      "games": [
+        "69f610ec5a1036adfa304a2e"
+      ]
+    },
+    {
+      "videoId": "3nDu4ef67Pg",
+      "title": "Não Acredite nas MENTIRAS Dele! - Lies of P - pt.2",
+      "date": "2026-06-03",
+      "seconds": 19063,
+      "games": [
+        "69f611875121a14860ee1d5e"
+      ]
+    },
+    {
+      "videoId": "9woIHVVWruM",
+      "title": "Esse Jogo é Mais DIVERTIDO do que Parece. - Ai Limit - pt.8 [FINAL]",
+      "date": "2026-06-01",
+      "seconds": 12157,
+      "games": [
+        "69f61218b15ee55ae8c0d463"
+      ]
+    },
+    {
+      "videoId": "oeaU5UCXDFw",
+      "title": "Não Acredite nas MENTIRAS Dele! - Lies of P - pt.1",
+      "date": "2026-05-30",
+      "seconds": 14777,
+      "games": [
+        "69f611875121a14860ee1d5e"
+      ]
+    },
+    {
+      "videoId": "drhdyCq8vdA",
+      "title": "Esse Jogo é Mais DIVERTIDO do que Parece. - Ai Limit - pt.7",
+      "date": "2026-05-29",
+      "seconds": 18415,
+      "games": [
+        "69f61218b15ee55ae8c0d463"
+      ]
+    },
+    {
+      "videoId": "6IQZHWP4Ft0",
+      "title": "Vamos Explorar o Belo e ASSUSTADOR Mundo de ANIMAL WELL - pt.1",
+      "date": "2026-05-28",
+      "seconds": 11963,
+      "games": [
+        "69f610ec5a1036adfa304a2e"
+      ]
+    },
+    {
+      "videoId": "hPWHANtUIW0",
+      "title": "Jogando o MELHOR SOULS 2 a Minha Maneira - DARK SOULS II - pt.5",
+      "date": "2026-05-27",
+      "seconds": 12802,
+      "games": [
+        "69f803c6bc8f6fae77d6a82e"
+      ]
+    },
+    {
+      "videoId": "L6XpDyHabc0",
+      "title": "Esse Jogo é Mais DIVERTIDO do que Parece. - Ai Limit - pt.6",
+      "date": "2026-05-25",
+      "seconds": 12565,
+      "games": [
+        "69f61218b15ee55ae8c0d463"
+      ]
+    },
+    {
+      "videoId": "XpVLSPp8eT8",
+      "title": "O Patinho Feio da FromSoftware: é tão ruim assim? - DARK SOULS II - pt.4",
+      "date": "2026-05-23",
+      "seconds": 17994,
+      "games": [
+        "69f803c6bc8f6fae77d6a82e"
+      ]
+    },
+    {
+      "videoId": "C4ZxQKmEsiU",
+      "title": "Esse Jogo é Mais DIVERTIDO do que Parece. - Ai Limit - pt.5",
+      "date": "2026-05-22",
+      "seconds": 15427,
+      "games": [
+        "69f61218b15ee55ae8c0d463"
+      ]
+    },
+    {
+      "videoId": "BKz1WVhZAjk",
+      "title": "O Patinho Feio da FromSoftware: é tão ruim assim? - DARK SOULS II - pt.3",
+      "date": "2026-05-21",
+      "seconds": 12277,
+      "games": [
+        "69f803c6bc8f6fae77d6a82e"
+      ]
+    },
+    {
+      "videoId": "2uTnWeItFIg",
+      "title": "Dirigindo no FIM DO MUNDO! O Que Está Acontecendo? - Pacific Drive - pt.1",
+      "date": "2026-05-20",
+      "seconds": 12485,
+      "games": [
+        "69f6112274f583c65c0b31f3"
+      ]
+    },
+    {
+      "videoId": "I_fywKB40T0",
+      "title": "O Patinho Feio da FromSoftware: é tão ruim assim? - DARK SOULS II - pt.2",
+      "date": "2026-05-18",
+      "seconds": 13342,
+      "games": [
+        "69f803c6bc8f6fae77d6a82e"
+      ]
+    },
+    {
+      "videoId": "gaqIJrtFosE",
+      "title": "Mais HORAS do que Estrelas no Céu! - Sea of Stars: Throes of the Watchmaker  -  pt.15 [FINAL DA DLC]",
+      "date": "2026-05-17",
+      "seconds": 8235,
+      "games": [
+        "69f6102989c646e4cddfb1e6"
+      ]
+    },
+    {
+      "videoId": "cg-bdBbD1qs",
+      "title": "O Patinho Feio da FromSoftware: é tão ruim assim? - DARK SOULS II - pt.1",
+      "date": "2026-05-16",
+      "seconds": 15590,
+      "games": [
+        "69f803c6bc8f6fae77d6a82e"
+      ]
+    },
+    {
+      "videoId": "0_UzhZ7W2OM",
+      "title": "Esse Jogo é Mais DIVERTIDO do que Parece. - Ai Limit - pt.4",
+      "date": "2026-05-15",
+      "seconds": 17113,
+      "games": [
+        "69f61218b15ee55ae8c0d463"
+      ]
+    },
+    {
+      "videoId": "gfthNOGvPQI",
+      "title": "Mais HORAS do que Estrelas no Céu! - Sea of Stars: Throes of the Watchmaker  -  pt.14",
+      "date": "2026-05-13",
+      "seconds": 11311,
+      "games": [
+        "69f6102989c646e4cddfb1e6"
+      ]
+    },
+    {
+      "videoId": "DbO3sbsNDOU",
+      "title": "Esse Jogo é Mais DIVERTIDO do que Parece. - Ai Limit - pt.3",
+      "date": "2026-05-11",
+      "seconds": 12605,
+      "games": [
+        "69f61218b15ee55ae8c0d463"
+      ]
+    },
+    {
+      "videoId": "vHKNPqC_qgM",
+      "title": "Fugimos de Casa... Vamos Para o Mais Longe Possível  - BOKURA - pt.2",
+      "date": "2026-05-10",
+      "seconds": 7343,
+      "games": [
+        "69f611c779707a69a3e1f2ef"
+      ]
+    },
+    {
+      "videoId": "jJ3s6puj2S4",
+      "title": "Vamos Explorar a DLC do Jogo Sem FIm - Sea of Stars: Throes of the Watchmaker  - pt.13",
+      "date": "2026-05-09",
+      "seconds": 11623,
+      "games": [
+        "69f6102989c646e4cddfb1e6"
+      ]
+    },
+    {
+      "videoId": "7QW-N13btms",
+      "title": "Um SoulsLike de ANIME Com uma Gameplay TRADICIONAL - Ai Limit - pt.2",
+      "date": "2026-05-08",
+      "seconds": 13610,
+      "games": [
+        "69f61218b15ee55ae8c0d463"
+      ]
+    },
+    {
+      "videoId": "4F2cYE_JG1U",
+      "title": "Vamos Explorar a DLC do Jogo Sem FIm - Sea of Stars: Throes of the Watchmaker  - pt.12",
+      "date": "2026-05-06",
+      "seconds": 11219,
+      "games": [
+        "69f6102989c646e4cddfb1e6"
+      ]
+    },
+    {
+      "videoId": "vmn7enQ2QfU",
+      "title": "Um SoulsLike de ANIME Com uma Gameplay TRADICIONAL - Ai Limit - pt.1",
+      "date": "2026-05-04",
+      "seconds": 12327,
+      "games": [
+        "69f61218b15ee55ae8c0d463"
+      ]
+    },
+    {
+      "videoId": "1BRUPz7L8q8",
+      "title": "Temos Que Mostrar a Terra pra DIANA! - PRAGMATA - pt.4",
+      "date": "2026-05-03",
+      "seconds": 8313,
+      "games": [
+        "69f611c14461a574d405309d"
+      ]
+    },
+    {
+      "videoId": "TBU4xtxtoE4",
+      "title": "O Mar INFINITO de Estrelas! Tentando Acabar Antes de 2027 - Sea of Stars - pt.11 [Final]",
+      "date": "2026-05-02",
+      "seconds": 14885,
+      "games": [
+        "69f6102989c646e4cddfb1e6"
+      ]
+    },
+    {
+      "videoId": "Kj4Aqrtkvp0",
+      "title": "O Mar INFINITO de Estrelas! Tentando Acabar Antes de 2027 - Sea of Stars - pt.10",
+      "date": "2026-05-01",
+      "seconds": 14097,
+      "games": [
+        "69f6102989c646e4cddfb1e6"
+      ]
+    },
+    {
+      "videoId": "Ls4Y6wAsYAM",
+      "title": "Vamos Experimentar o GTA de Animes - NTE: Neverness to Everness",
+      "date": "2026-04-29",
+      "seconds": 9880,
+      "games": []
+    },
+    {
+      "videoId": "K5wZW7WaqgA",
+      "title": "Temos Que Mostrar a Terra pra DIANA! - PRAGMATA - pt.3",
+      "date": "2026-04-27",
+      "seconds": 11545,
+      "games": [
+        "69f611c14461a574d405309d"
+      ]
+    },
+    {
+      "videoId": "u4wG1Gv1B5o",
+      "title": "Fugimos de Casa... Vamos Para o Mais Longe Possível  - BOKURA - pt.1",
+      "date": "2026-04-26",
+      "seconds": 8977,
+      "games": [
+        "69f611c779707a69a3e1f2ef"
+      ]
+    },
+    {
+      "videoId": "8kzqqIM7CNQ",
+      "title": "Half-Life 2: Episode Two - Vamos Jogar as DLCs Desse jogo Sem Fim! - pt.6",
+      "date": "2026-04-25",
+      "seconds": 18342,
+      "games": [
+        "69f8d037326d319caae25b0e"
+      ]
+    },
+    {
+      "videoId": "DckmaLdjF90",
+      "title": "O Wheatley ME TRAIU... Vamos Fugir da Aperture Science! - Portal 2 - pt.2 [Final]",
+      "date": "2026-04-24",
+      "seconds": 9921,
+      "games": [
+        "69f610e64dec0c7ff526c242"
+      ]
+    },
+    {
+      "videoId": "dtsZ2ln11T8",
+      "title": "Vamos Derrubar o IMPERIO na Base da FORÇA! - Star Wars Jedi: Fallen Order - pt.6 - [Final]",
+      "date": "2026-04-22",
+      "seconds": 14895,
+      "games": [
+        "69f6121fad2af601b30102fc"
+      ]
+    },
+    {
+      "videoId": "Sw52F1-H-X0",
+      "title": "Vamos Jogar o Simulador de BABA Espacial! - PRAGMATA - pt.2",
+      "date": "2026-04-20",
+      "seconds": 11477,
+      "games": [
+        "69f611c14461a574d405309d"
+      ]
+    },
+    {
+      "videoId": "kLD0Q3XhcGw",
+      "title": "O Bolo é Uma Mentira... O BOLO É UMA MENTIRA! - Portal 2 - pt.1",
+      "date": "2026-04-18",
+      "seconds": 11358,
+      "games": [
+        "69f610e64dec0c7ff526c242"
+      ]
+    },
+    {
+      "videoId": "rMwD9WtZfOQ",
+      "title": "Vamos Jogar o Simulador de BABA Espacial! - PRAGMATA - pt.1",
+      "date": "2026-04-17",
+      "seconds": 12483,
+      "games": [
+        "69f611c14461a574d405309d"
+      ]
+    },
+    {
+      "videoId": "akGbQKgrDI8",
+      "title": "Vamos Derrubar o IMPERIO na Base da FORÇA! - Star Wars Jedi: Fallen Order: - pt.5",
+      "date": "2026-04-15",
+      "seconds": 12033,
+      "games": [
+        "69f6121fad2af601b30102fc"
+      ]
+    },
+    {
+      "videoId": "wk_BdUoIaFI",
+      "title": "O que é o Mar de Estrelas? - Sea of Stars - pt.9",
+      "date": "2026-04-13",
+      "seconds": 11511,
+      "games": [
+        "69f6102989c646e4cddfb1e6"
+      ]
+    },
+    {
+      "videoId": "dKnpQhev_QE",
+      "title": "Me Prometeram BOLO🎂! CADE MEU BOLO?! - Portal e Portal 2- pt.1",
+      "date": "2026-04-12",
+      "seconds": 11250,
+      "games": [
+        "69f610e39e83454dc5afc77b",
+        "69f610e64dec0c7ff526c242"
+      ]
+    },
+    {
+      "videoId": "1ob1SzzX-84",
+      "title": "Vamos Derrubar o IMPERIO na Base da FORÇA! - Star Wars Jedi: Fallen Order: - pt.4",
+      "date": "2026-04-10",
+      "seconds": 11329,
+      "games": [
+        "69f6121fad2af601b30102fc"
+      ]
+    },
+    {
+      "videoId": "YPXXJIKmQsI",
+      "title": "Vamos INVESTIGAR o Assassinato de Brás Cubas! - A Investigação Póstuma - pt.2",
+      "date": "2026-04-08",
+      "seconds": 9813,
+      "games": []
+    },
+    {
+      "videoId": "-3C7jf-lZ1Q",
+      "title": "Comemorando 1 ANO de Lives Com Meu Jogo FAVORITO!🍓",
+      "date": "2026-04-07",
+      "seconds": 11646,
+      "games": []
+    },
+    {
+      "videoId": "h4JAfRnLsh0",
+      "title": "Encontramos a ALQUIMISTA e Ela Vai nos AJUDAR?! - Sea of Stars - pt.8",
+      "date": "2026-04-06",
+      "seconds": 12835,
+      "games": [
+        "69f6102989c646e4cddfb1e6"
+      ]
+    },
+    {
+      "videoId": "J-870XFqc5k",
+      "title": "Ele Não Sabe, mas EU QUERO DIVÓRCIO! - It Takes Two Ft. @Henry_Simon_07 - pt.4​",
+      "date": "2026-04-04",
+      "seconds": 11627,
+      "games": []
+    },
+    {
+      "videoId": "MzJglQFkaWg",
+      "title": "Vamos Derrubar o IMPERIO na Base da FORÇA! - Star Wars Jedi: Fallen Order: - pt.3",
+      "date": "2026-04-03",
+      "seconds": 11668,
+      "games": [
+        "69f6121fad2af601b30102fc"
+      ]
+    },
+    {
+      "videoId": "HZqg7APuJL0",
+      "title": "Vamos INVESTIGAR o Assassinato de Brás Cubas! - A Investigação Póstuma",
+      "date": "2026-04-02",
+      "seconds": 11629,
+      "games": []
+    },
+    {
+      "videoId": "0cGKd1h9tCQ",
+      "title": "Sea of Stars: Vamos Derrotar a Malvada ALQUIMISTA! - pt.7",
+      "date": "2026-04-01",
+      "seconds": 12045,
+      "games": [
+        "69f6102989c646e4cddfb1e6"
+      ]
+    },
+    {
+      "videoId": "vBNsZJS20MY",
+      "title": "Trabalhei o Dia Todo. Agora, Vamos Trabalhar no JOGO: RETRO REWIND! - pt.1",
+      "date": "2026-03-30",
+      "seconds": 11369,
+      "games": [
+        "69f611b9b5a703dea130a0dc"
+      ]
+    },
+    {
+      "videoId": "Tkj7sJp9PbA",
+      "title": "Nos Temos que Consertar Nosso RELACIONAMENTO! - It Takes Two Ft. @Henry_Simon_07​",
+      "date": "2026-03-28",
+      "seconds": 9939,
+      "games": []
+    },
+    {
+      "videoId": "0DziPSU-5ug",
+      "title": "O Jogo Mais LINDO DE TODOS! Vamos Jogar GRIS!",
+      "date": "2026-03-27",
+      "seconds": 13193,
+      "games": []
+    },
+    {
+      "videoId": "4uhTJSU_2qw",
+      "title": "Star Wars Jedi: Fallen Order: Nós Temos a FORÇA, mas Ninguém pode Saber! - pt.2",
+      "date": "2026-03-25",
+      "seconds": 11004,
+      "games": [
+        "69f6121fad2af601b30102fc"
+      ]
+    },
+    {
+      "videoId": "KIQTnmtmmeg",
+      "title": "Sea of Stars: Vamos Derrotar a Malvada ALQUIMISTA! - pt.6",
+      "date": "2026-03-23",
+      "seconds": 10954,
+      "games": [
+        "69f6102989c646e4cddfb1e6"
+      ]
+    },
+    {
+      "videoId": "u3XxIN2Rp0A",
+      "title": "It Takes Two: Hoje é Dia de Bagunça... EM DOBRO! Ft. @Henry_Simon_07",
+      "date": "2026-03-21",
+      "seconds": 11720,
+      "games": []
+    },
+    {
+      "videoId": "XUnSooHiCtw",
+      "title": "Viewfinder: Torrando TODOS Os Meus DOIS NEURONIOS! - pt.1",
+      "date": "2026-03-20",
+      "seconds": 15193,
+      "games": []
+    },
+    {
+      "videoId": "0SD7PqsQBT0",
+      "title": "Star Wars Jedi: Fallen Order: Nos Temos a FORÇA mas Ninguém pode Saber! - pt.1",
+      "date": "2026-03-19",
+      "seconds": 11932,
+      "games": [
+        "69f6121fad2af601b30102fc"
+      ]
+    },
+    {
+      "videoId": "4oEXGfQ4BAY",
+      "title": "Devil May Cry 5: Eu Não Sei Fazer Combo... SOCORRO! - pt.4",
+      "date": "2026-03-18",
+      "seconds": 14477,
+      "games": [
+        "69f611ede1b8f4b20bcbe549"
+      ]
+    },
+    {
+      "videoId": "aqkcJenERzM",
+      "title": "Sea of Stars: Vamos Derrotar a Malvada ALQUIMISTA! - pt.5",
+      "date": "2026-03-16",
+      "seconds": 10313,
+      "games": [
+        "69f6102989c646e4cddfb1e6"
+      ]
+    },
+    {
+      "videoId": "FciDebs8KF8",
+      "title": "It Takes Two: Hoje é Dia de Bagunça... EM DOBRO! Ft. @Henry_Simon_07",
+      "date": "2026-03-14",
+      "seconds": 11719,
+      "games": []
+    },
+    {
+      "videoId": "9h7Bf9yLXOM",
+      "title": "SOMA: Vamos de TERROR Nessa SEXTA-FEIRA 13! - pt.1",
+      "date": "2026-03-13",
+      "seconds": 13988,
+      "games": []
+    },
+    {
+      "videoId": "JW_iR5ZiPgo",
+      "title": "Devil May Cry 5: Eu Não Sei Fazer Combo... SOCORRO! - pt.3",
+      "date": "2026-03-11",
+      "seconds": 10406,
+      "games": [
+        "69f611ede1b8f4b20bcbe549"
+      ]
+    },
+    {
+      "videoId": "lwmlXRS8Pqo",
+      "title": "Sea of Stars: Vamos Derrotar a Malvada ALQUIMISTA! - pt.4",
+      "date": "2026-03-09",
+      "seconds": 11045,
+      "games": [
+        "69f6102989c646e4cddfb1e6"
+      ]
+    },
+    {
+      "videoId": "rxyZM5x2utQ",
+      "title": "Layers of Fear: Vamos nos Imergir na Loucura dessa ARTE! - pt.1",
+      "date": "2026-03-07",
+      "seconds": 14682,
+      "games": []
+    },
+    {
+      "videoId": "_03dy7kiu_I",
+      "title": "Half Life 2: Vamos Jogar as DLCs Desse jogo Sem Fim! - pt.5",
+      "date": "2026-03-06",
+      "seconds": 14064,
+      "games": [
+        "69f6108860ecd45a7237742b"
+      ]
+    },
+    {
+      "videoId": "wxiAZxUghzE",
+      "title": "Onirism: Roubaram nosso Bichinho de Pelúcia. VAMOS PEGAR DE VOLTA!  - pt.2",
+      "date": "2026-03-04",
+      "seconds": 11778,
+      "games": [
+        "69f6102c3c7cf7092c6dfb53"
+      ]
+    },
+    {
+      "videoId": "DU8NPSt2B_g",
+      "title": "Sea of Stars: Vamos Derrotar a Malvada ALQUIMISTA! - pt.3",
+      "date": "2026-03-02",
+      "seconds": 12270,
+      "games": [
+        "69f6102989c646e4cddfb1e6"
+      ]
+    },
+    {
+      "videoId": "j8EXZoeGAeY",
+      "title": "Resident Evil Requiem: O HOMEM BRAÇUDO Está Entre Nós! - pt.2",
+      "date": "2026-02-28",
+      "seconds": 27489,
+      "games": []
+    },
+    {
+      "videoId": "WKXCJpOW6io",
+      "title": "Resident Evil Requiem: O HOMEM BRAÇUDO Está Entre Nós! - pt.1",
+      "date": "2026-02-27",
+      "seconds": 22081,
+      "games": []
+    },
+    {
+      "videoId": "_BlQD7dlbAU",
+      "title": "Devil May Cry 5: Vamos Caçar Demônios COM ESTILO! - pt.2",
+      "date": "2026-02-25",
+      "seconds": 11976,
+      "games": [
+        "69f611ede1b8f4b20bcbe549"
+      ]
+    },
+    {
+      "videoId": "K3JayVCeyQM",
+      "title": "Sea of Stars: Vamos Derrotar a Malvada ALQUIMISTA! - pt.2",
+      "date": "2026-02-23",
+      "seconds": 11901,
+      "games": [
+        "69f6102989c646e4cddfb1e6"
+      ]
+    },
+    {
+      "videoId": "gQHggjk4xuc",
+      "title": "Terraria: Vou Jogar Com Meus AMIGOS! - pt.1",
+      "date": "2026-02-22",
+      "seconds": 14369,
+      "games": []
+    },
+    {
+      "videoId": "zCh_wDeiQAc",
+      "title": "Half Life 2: Deu Tudo Errado em Black Mesa. Vamos SALVAR A TERRA! - pt.4",
+      "date": "2026-02-21",
+      "seconds": 12916,
+      "games": [
+        "69f6108860ecd45a7237742b",
+        "69f610855ae632679d138fbd"
+      ]
+    },
+    {
+      "videoId": "Rd2g0v7rJMM",
+      "title": "Devil May Cry 5: Vamos Caçar Demônios COM ESTILO! - pt.1",
+      "date": "2026-02-20",
+      "seconds": 14768,
+      "games": [
+        "69f611ede1b8f4b20bcbe549"
+      ]
+    },
+    {
+      "videoId": "Go-k6sI3DwM",
+      "title": "Sea of Stars: Vamos Derrotar a Malvada ALQUIMISTA! - pt.1",
+      "date": "2026-02-18",
+      "seconds": 11577,
+      "games": [
+        "69f6102989c646e4cddfb1e6"
+      ]
+    },
+    {
+      "videoId": "meXEeVyxxsY",
+      "title": "Half Life 2: Deu Tudo Errado em Black Mesa. Vamos SALVAR A TERRA! - pt.3",
+      "date": "2026-02-16",
+      "seconds": 15291,
+      "games": [
+        "69f6108860ecd45a7237742b",
+        "69f610855ae632679d138fbd"
+      ]
+    },
+    {
+      "videoId": "VyNfW2wx4N8",
+      "title": "Heartopia: Vamos Ver o Collab de MY LITTLE PONY!!",
+      "date": "2026-02-15",
+      "seconds": 12622,
+      "games": []
+    },
+    {
+      "videoId": "XRTW-ROhzI0",
+      "title": "Finding Paradise: Vamos Todos CHORAR Juntos! - pt.2",
+      "date": "2026-02-14",
+      "seconds": 12094,
+      "games": [
+        "69f6107c1efa58354b2184b0"
+      ]
+    },
+    {
+      "videoId": "-P0a2SO_8wk",
+      "title": "Resident Evil 4 Remake: O Jogo do Protagonista Bonito  - pt.5",
+      "date": "2026-02-13",
+      "seconds": 13454,
+      "games": [
+        "69f61083e995944fd0c28f31"
+      ]
+    },
+    {
+      "videoId": "Ir0oJYgiBj4",
+      "title": "Half Life 2: Deu Tudo Errado em Black Mesa. Vamos SALVAR A TERRA! - pt.2",
+      "date": "2026-02-11",
+      "seconds": 11487,
+      "games": [
+        "69f6108860ecd45a7237742b",
+        "69f610855ae632679d138fbd"
+      ]
+    },
+    {
+      "videoId": "UInz8O8xB1I",
+      "title": "Onirism: Roubaram nosso Bichinho de Pelúcia. VAMOS PEGAR DE VOLTA!  - pt.1",
+      "date": "2026-02-09",
+      "seconds": 11794,
+      "games": [
+        "69f6102c3c7cf7092c6dfb53"
+      ]
+    },
+    {
+      "videoId": "xbKKeC40JNw",
+      "title": "Finding Paradise: Vamos Todos CHORAR Juntos! - pt.1",
+      "date": "2026-02-08",
+      "seconds": 13254,
+      "games": [
+        "69f6107c1efa58354b2184b0"
+      ]
+    },
+    {
+      "videoId": "CTr867U3dc8",
+      "title": "Resident Evil 4 Remake: O Jogo do Protagonista Bonito  - pt.4",
+      "date": "2026-02-06",
+      "seconds": 13264,
+      "games": [
+        "69f61083e995944fd0c28f31"
+      ]
+    },
+    {
+      "videoId": "F6FEs3HPgZc",
+      "title": "Half Life 2: Deu Tudo Errado em Black Mesa. Vamos SALVAR A TERRA! - pt.1",
+      "date": "2026-02-04",
+      "seconds": 12262,
+      "games": [
+        "69f6108860ecd45a7237742b",
+        "69f610855ae632679d138fbd"
+      ]
+    },
+    {
+      "videoId": "mW5s9OelIcA",
+      "title": "Black Mesa: Terminando Black Mesa e Começando Half Life 2 - pt.5",
+      "date": "2026-02-02",
+      "seconds": 13160,
+      "games": [
+        "69f610855ae632679d138fbd",
+        "69f6108860ecd45a7237742b"
+      ]
+    },
+    {
+      "videoId": "j6f18gRO9CQ",
+      "title": "Heartopia: Coisas Fofas Paz e Tranquilidade",
+      "date": "2026-02-01",
+      "seconds": 9961,
+      "games": []
+    },
+    {
+      "videoId": "AcAxpxtXrBI",
+      "title": "Black Mesa: Vamos Explorar a Dimensão dos Aliens!! - pt.4",
+      "date": "2026-01-31",
+      "seconds": 17311,
+      "games": [
+        "69f610855ae632679d138fbd"
+      ]
+    },
+    {
+      "videoId": "DTM38dag4gc",
+      "title": "Black Mesa: Uma Invasão ALIENIGINA?! - pt.3",
+      "date": "2026-01-30",
+      "seconds": 15549,
+      "games": [
+        "69f610855ae632679d138fbd"
+      ]
+    },
+    {
+      "videoId": "DO64DxFz5oQ",
+      "title": "Resident Evil 4 Remake: O Jogo do Protagonista Bonito  - pt.3",
+      "date": "2026-01-28",
+      "seconds": 11307,
+      "games": [
+        "69f61083e995944fd0c28f31"
+      ]
+    },
+    {
+      "videoId": "D8PttoPzE-w",
+      "title": "Resident Evil 4 Remake: O Jogo do Protagonista Bonito  - pt.2",
+      "date": "2026-01-26",
+      "seconds": 11623,
+      "games": [
+        "69f61083e995944fd0c28f31"
+      ]
+    },
+    {
+      "videoId": "GCzTl2o6NEs",
+      "title": "No, I'm not a Human: Não deixe NINGUEM Entrar!",
+      "date": "2026-01-24",
+      "seconds": 14606,
+      "games": []
+    },
+    {
+      "videoId": "yEAIDcBdKBk",
+      "title": "Black Mesa: Uma Invasão ALIENIGINA?! - pt.2",
+      "date": "2026-01-23",
+      "seconds": 14784,
+      "games": [
+        "69f610855ae632679d138fbd"
+      ]
+    },
+    {
+      "videoId": "FYetvGpeHiU",
+      "title": "Arknights Endfield: Vamos Experimentar o Gacha de Fábrica",
+      "date": "2026-01-22",
+      "seconds": 11243,
+      "games": []
+    },
+    {
+      "videoId": "LwW2r0kcqA0",
+      "title": "Black Mesa: Uma Invasão ALIENIGINA?! - pt.1 & Finalizando Com Arknights Endfield",
+      "date": "2026-01-21",
+      "seconds": 12601,
+      "games": [
+        "69f610855ae632679d138fbd"
+      ]
+    },
+    {
+      "videoId": "AEQ5JQUoO7U",
+      "title": "Resident Evil 4 Remake: O Jogo do Protagonista Bonito  - pt.1",
+      "date": "2026-01-19",
+      "seconds": 12612,
+      "games": [
+        "69f61083e995944fd0c28f31"
+      ]
+    },
+    {
+      "videoId": "wHevV8xe22w",
+      "title": "Skyrim: Vamos Farmar e Explorar! SEM MODS - pt.5",
+      "date": "2026-01-17",
+      "seconds": 14213,
+      "games": []
+    },
+    {
+      "videoId": "nw-BCIQALls",
+      "title": "Stellar Blade: Se não Acabar Hoje não Acaba Mais!  - pt.6",
+      "date": "2026-01-16",
+      "seconds": 17126,
+      "games": [
+        "69f6107ed98d82881a4b2dd8"
+      ]
+    },
+    {
+      "videoId": "6Wsg6vcmSHc",
+      "title": "Stellar Blade: Eu Quero Todas as ROUPINHAS!  - pt.5",
+      "date": "2026-01-14",
+      "seconds": 14715,
+      "games": [
+        "69f6107ed98d82881a4b2dd8"
+      ]
+    },
+    {
+      "videoId": "4LNy98vtoa0",
+      "title": "Stellar Blade: Eu Quero Todas as ROUPINHAS!  - pt.4",
+      "date": "2026-01-12",
+      "seconds": 11136,
+      "games": [
+        "69f6107ed98d82881a4b2dd8"
+      ]
+    },
+    {
+      "videoId": "3IWDoIWLG5E",
+      "title": "Skyrim: Jogando Pela Primeira Vez! SEM MODS - pt.4",
+      "date": "2026-01-10",
+      "seconds": 17744,
+      "games": []
+    },
+    {
+      "videoId": "TOIgPqC8Q28",
+      "title": "Skyrim: Jogando Pela Primeira Vez! SEM MODS - pt.3",
+      "date": "2026-01-09",
+      "seconds": 14618,
+      "games": []
+    },
+    {
+      "videoId": "rFYBBL1FbL4",
+      "title": "Stellar Blade: Eu Quero Todas as ROUPINHAS!  - pt.3",
+      "date": "2026-01-07",
+      "seconds": 11784,
+      "games": [
+        "69f6107ed98d82881a4b2dd8"
+      ]
+    },
+    {
+      "videoId": "o_X7Mib_sRY",
+      "title": "Stellar Blade: Eu Quero Todas as ROUPINHAS!  - pt.2",
+      "date": "2026-01-05",
+      "seconds": 11933,
+      "games": [
+        "69f6107ed98d82881a4b2dd8"
+      ]
+    },
+    {
+      "videoId": "j5GdJPNy4MY",
+      "title": "Skyrim: Jogando Pela Primeira Vez! SEM MODS - pt.2",
+      "date": "2026-01-03",
+      "seconds": 13831,
+      "games": []
+    },
+    {
+      "videoId": "oURLBenGBRk",
+      "title": "Skyrim: Jogando Pela Primeira Vez! - pt.1",
+      "date": "2026-01-02",
+      "seconds": 15131,
+      "games": []
+    },
+    {
+      "videoId": "PVbmsE2vQf8",
+      "title": "Stellar Blade: Eu Quero Todas as ROUPINHAS!  - pt.1",
+      "date": "2025-12-31",
+      "seconds": 15101,
+      "games": [
+        "69f6107ed98d82881a4b2dd8"
+      ]
+    },
+    {
+      "videoId": "hQtZV5IbGkc",
+      "title": "Clair Obscur: Expedition 33: Vamos de GOTY! - pt.7",
+      "date": "2025-12-29",
+      "seconds": 19815,
+      "games": [
+        "69f610789a21da0f045d8abb"
+      ]
+    },
+    {
+      "videoId": "nSlmMiueASU",
+      "title": "Clair Obscur: Expedition 33: Vamos de GOTY! - pt.6",
+      "date": "2025-12-27",
+      "seconds": 15410,
+      "games": [
+        "69f610789a21da0f045d8abb"
+      ]
+    },
+    {
+      "videoId": "Ys5Syoqda4w",
+      "title": "Clair Obscur: Expedition 33: Vamos de GOTY! - pt.5",
+      "date": "2025-12-26",
+      "seconds": 14771,
+      "games": [
+        "69f610789a21da0f045d8abb"
+      ]
+    },
+    {
+      "videoId": "8bIxDRjpMdc",
+      "title": "Clair Obscur: Expedition 33: Vamos de GOTY! - pt.4",
+      "date": "2025-12-24",
+      "seconds": 13989,
+      "games": [
+        "69f610789a21da0f045d8abb"
+      ]
+    },
+    {
+      "videoId": "obww_7LXjjM",
+      "title": "Live Experimentando Visual Novo & Jogando MEGABONK!",
+      "date": "2025-12-23",
+      "seconds": 12607,
+      "games": []
+    },
+    {
+      "videoId": "qqhntA6Ov30",
+      "title": "Clair Obscur: Expedition 33: Vamos de GOTY! - pt.3",
+      "date": "2025-12-22",
+      "seconds": 12521,
+      "games": [
+        "69f610789a21da0f045d8abb"
+      ]
+    },
+    {
+      "videoId": "o9EMdD1wDUc",
+      "title": "Clair Obscur: Expedition 33: Vamos de GOTY! - pt.2",
+      "date": "2025-12-20",
+      "seconds": 13144,
+      "games": [
+        "69f610789a21da0f045d8abb"
+      ]
+    },
+    {
+      "videoId": "Cbwzyw6nQKA",
+      "title": "Clair Obscur: Expedition 33: Vamos de GOTY! - pt.1",
+      "date": "2025-12-19",
+      "seconds": 13967,
+      "games": [
+        "69f610789a21da0f045d8abb"
+      ]
+    },
+    {
+      "videoId": "ybY6RiaFWMg",
+      "title": "Dark Souls III: TENTANDO Derrotar o Demon Prince - pt.9 (FINAL)",
+      "date": "2025-12-17",
+      "seconds": 13579,
+      "games": [
+        "69f61072624b42dcb4de09c3"
+      ]
+    },
+    {
+      "videoId": "3x3H7CHp3RE",
+      "title": "Dark Souls III: TENTANDO Derrotar o Demon Prince na PEDRADA - pt.8",
+      "date": "2025-12-15",
+      "seconds": 14989,
+      "games": [
+        "69f61072624b42dcb4de09c3"
+      ]
+    },
+    {
+      "videoId": "j51ZrgeoV-Y",
+      "title": "Dark Souls Remastered: Tentando Não SURTAR Ao Vivo! - pt.8 (FINAL)",
+      "date": "2025-12-14",
+      "seconds": 15055,
+      "games": [
+        "69f61075a999aa6c143108dd"
+      ]
+    },
+    {
+      "videoId": "Y5btlmM1sUk",
+      "title": "Dark Souls Remastered: Tentando Não SURTAR Ao Vivo! - pt.7",
+      "date": "2025-12-13",
+      "seconds": 15742,
+      "games": [
+        "69f61075a999aa6c143108dd"
+      ]
+    },
+    {
+      "videoId": "CYCVv_6NvCc",
+      "title": "Dark Souls Remastered: Tentando Não SURTAR Ao Vivo! - pt.6",
+      "date": "2025-12-12",
+      "seconds": 12237,
+      "games": [
+        "69f61075a999aa6c143108dd"
+      ]
+    },
+    {
+      "videoId": "Y46LCBf2Hts",
+      "title": "A Space for the Unbound: Vamos superar as adversidades!! - pt.3",
+      "date": "2025-12-10",
+      "seconds": 7999,
+      "games": [
+        "69f611a4ede8ae9dc83568e1"
+      ]
+    },
+    {
+      "videoId": "5zOghM_1hBg",
+      "title": "Dark Souls Remastered: Tentando Não SURTAR Ao Vivo! - pt.5",
+      "date": "2025-12-08",
+      "seconds": 11793,
+      "games": [
+        "69f61075a999aa6c143108dd"
+      ]
+    },
+    {
+      "videoId": "2Cqa77nqZlk",
+      "title": "Dark Souls Remastered: Tentando Não SURTAR Ao Vivo! - pt.4",
+      "date": "2025-12-05",
+      "seconds": 11577,
+      "games": [
+        "69f61075a999aa6c143108dd"
+      ]
+    },
+    {
+      "videoId": "vcqcWU8n53w",
+      "title": "Dark Souls Remastered: Tentando Não SURTAR Ao Vivo! - pt.3",
+      "date": "2025-12-03",
+      "seconds": 12093,
+      "games": [
+        "69f61075a999aa6c143108dd"
+      ]
+    },
+    {
+      "videoId": "5slCsh3gJxM",
+      "title": "Dark Souls Remastered: Tentando Não SURTAR Ao Vivo! - pt.2",
+      "date": "2025-12-01",
+      "seconds": 13123,
+      "games": [
+        "69f61075a999aa6c143108dd"
+      ]
+    },
+    {
+      "videoId": "0-xStmRx_Kg",
+      "title": "Constance: Vamos Explorar esse Mundo de TINTA!! - pt.3",
+      "date": "2025-11-28",
+      "seconds": 14615,
+      "games": []
+    },
+    {
+      "videoId": "xOBwhbtO4Ec",
+      "title": "Constance: Vamos Explorar esse Mundo de TINTA!! - pt.2",
+      "date": "2025-11-26",
+      "seconds": 11533,
+      "games": []
+    },
+    {
+      "videoId": "kXEUy73Pp4k",
+      "title": "Constance: Vamos Explorar esse Mundo de TINTA!! - pt.1",
+      "date": "2025-11-24",
+      "seconds": 11209,
+      "games": []
+    },
+    {
+      "videoId": "VceEPXIyWIY",
+      "title": "Dark Souls Remastered: É Tudo Isso ou apenas Saudosismo?! - pt.1",
+      "date": "2025-11-21",
+      "seconds": 13775,
+      "games": [
+        "69f61075a999aa6c143108dd"
+      ]
+    },
+    {
+      "videoId": "Ykk3cqKptSA",
+      "title": "A Space for the Unbound: Vamos superar as adversidades!! - pt.2",
+      "date": "2025-11-19",
+      "seconds": 11473,
+      "games": [
+        "69f611a4ede8ae9dc83568e1"
+      ]
+    },
+    {
+      "videoId": "UnO6GywE154",
+      "title": "A Space for the Unbound: Vamos superar as adversidades!! - pt.1",
+      "date": "2025-11-17",
+      "seconds": 11671,
+      "games": [
+        "69f611a4ede8ae9dc83568e1"
+      ]
+    },
+    {
+      "videoId": "Aj2sRV9dQ9Q",
+      "title": "Cuphead, O Maior Caos em Estilo Cartunesco! - pt.5",
+      "date": "2025-11-14",
+      "seconds": 10809,
+      "games": [
+        "69f61dfa2f0cd4c4dd56054f"
+      ]
+    },
+    {
+      "videoId": "GB-NaDpfy_k",
+      "title": "Dark Souls III: Irmã Friede & Explorando as DLCs - pt.7",
+      "date": "2025-11-12",
+      "seconds": 11107,
+      "games": [
+        "69f61072624b42dcb4de09c3"
+      ]
+    },
+    {
+      "videoId": "A2XfSsGlRMw",
+      "title": "Dark Souls III: Vamos explorar as DLCs - pt.6",
+      "date": "2025-11-10",
+      "seconds": 11281,
+      "games": [
+        "69f61072624b42dcb4de09c3"
+      ]
+    },
+    {
+      "videoId": "hhdF5_Cv8F8",
+      "title": "Bye Sweet Carole, O Que Está Acontecendo Nesse Orfanato? - pt.3",
+      "date": "2025-11-07",
+      "seconds": 15105,
+      "games": []
+    },
+    {
+      "videoId": "VUYKQ0KkPU8",
+      "title": "Dark Souls III: Enfrentando Nameless King - pt.5",
+      "date": "2025-11-05",
+      "seconds": 11983,
+      "games": [
+        "69f61072624b42dcb4de09c3"
+      ]
+    },
+    {
+      "videoId": "5mIidh-aFjs",
+      "title": "(Fear The Spotlight - pt.2) & (Dark Souls III - pt.4)",
+      "date": "2025-11-03",
+      "seconds": 13083,
+      "games": [
+        "69f6106cb82f9644750d9574"
+      ]
+    },
+    {
+      "videoId": "CAIIFfCC_EM",
+      "title": "Fear the Spotlight: Live do Dia das Bruxas🎃 - pt.1",
+      "date": "2025-10-31",
+      "seconds": 10153,
+      "games": [
+        "69f6106cb82f9644750d9574"
+      ]
+    },
+    {
+      "videoId": "PS7Fl-SuW4M",
+      "title": "Dark Souls III: Do Começo Porque Perdi meu Save. - pt.3",
+      "date": "2025-10-29",
+      "seconds": 12811,
+      "games": [
+        "69f61072624b42dcb4de09c3"
+      ]
+    },
+    {
+      "videoId": "pfeyPjL9otg",
+      "title": "Dark Souls III: Do Começo Porque Perdi meu Save. - pt.2",
+      "date": "2025-10-27",
+      "seconds": 11743,
+      "games": [
+        "69f61072624b42dcb4de09c3"
+      ]
+    },
+    {
+      "videoId": "86fsmti2oHc",
+      "title": "Dark Souls III: Do Começo Porque Perdi meu Save. - pt.1",
+      "date": "2025-10-25",
+      "seconds": 16726,
+      "games": [
+        "69f61072624b42dcb4de09c3"
+      ]
+    },
+    {
+      "videoId": "J8KDannrF4w",
+      "title": "Cuphead, O Maior Caos em Estilo Cartunesco! - pt.4",
+      "date": "2025-10-24",
+      "seconds": 13221,
+      "games": [
+        "69f61dfa2f0cd4c4dd56054f"
+      ]
+    },
+    {
+      "videoId": "6zw5GETKdhc",
+      "title": "Cuphead, O Maior Caos em Estilo Cartunesco! - pt.3",
+      "date": "2025-10-22",
+      "seconds": 10935,
+      "games": [
+        "69f61dfa2f0cd4c4dd56054f"
+      ]
+    },
+    {
+      "videoId": "RJiVfP6ljbM",
+      "title": "Dark Souls III, Jogando Pela Primeira Vez! - pt.5",
+      "date": "2025-10-20",
+      "seconds": 13956,
+      "games": [
+        "69f61072624b42dcb4de09c3"
+      ]
+    },
+    {
+      "videoId": "s2o8S13QJ4w",
+      "title": "Dark Souls III, Jogando Pela Primeira Vez! - pt.4",
+      "date": "2025-10-18",
+      "seconds": 17252,
+      "games": [
+        "69f61072624b42dcb4de09c3"
+      ]
+    },
+    {
+      "videoId": "MYwBVsJ5ZXg",
+      "title": "Bye Sweet Carole, O Que Está Acontecendo Nesse Orfanato? - pt.2",
+      "date": "2025-10-17",
+      "seconds": 7772,
+      "games": []
+    },
+    {
+      "videoId": "X-UZnYv_pa0",
+      "title": "Cuphead, O Maior Caos em Estilo Cartunesco! - pt.2",
+      "date": "2025-10-15",
+      "seconds": 10543,
+      "games": [
+        "69f61dfa2f0cd4c4dd56054f"
+      ]
+    },
+    {
+      "videoId": "rK-W_NsAS3g",
+      "title": "Dark Souls III, Jogando Pela Primeira Vez! - pt.3",
+      "date": "2025-10-13",
+      "seconds": 13146,
+      "games": [
+        "69f61072624b42dcb4de09c3"
+      ]
+    },
+    {
+      "videoId": "H1giAkgOgdU",
+      "title": "Bye Sweet Carole, O Que Está Acontecendo Nesse Orfanato? - pt.1",
+      "date": "2025-10-11",
+      "seconds": 10731,
+      "games": []
+    },
+    {
+      "videoId": "a8WrsYLPYfg",
+      "title": "Dark Souls III, Jogando Pela Primeira Vez! - pt.2",
+      "date": "2025-10-10",
+      "seconds": 13156,
+      "games": [
+        "69f61072624b42dcb4de09c3"
+      ]
+    },
+    {
+      "videoId": "R8C6RZf2kvw",
+      "title": "Cuphead, O Maior Caos Em Estilo Cartunesco! - pt.1",
+      "date": "2025-10-08",
+      "seconds": 13097,
+      "games": [
+        "69f61dfa2f0cd4c4dd56054f"
+      ]
+    },
+    {
+      "videoId": "k022bSzxzpI",
+      "title": "Dark Souls III, Jogando Pela Primeira Vez! - pt.1",
+      "date": "2025-10-06",
+      "seconds": 12062,
+      "games": [
+        "69f61072624b42dcb4de09c3"
+      ]
+    },
+    {
+      "videoId": "MAPx8EpJ3RU",
+      "title": "To The Moon, Vamos Realizar Um Sonho! - pt.2 [FINAL]",
+      "date": "2025-10-04",
+      "seconds": 7502,
+      "games": [
+        "69f6106579fa3546c8c66277"
+      ]
+    },
+    {
+      "videoId": "g9w_d-v3kxc",
+      "title": "Hollow Knight: Silksong, Em Busca Do Terceiro Ato! - pt.16 [FINAL]",
+      "date": "2025-10-03",
+      "seconds": 18373,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "sld0LnaXkAY",
+      "title": "Hollow Knight: Silksong, Em Busca Do Terceiro Ato! - pt.15",
+      "date": "2025-10-01",
+      "seconds": 11659,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "28BzxVW5g7g",
+      "title": "Hollow Knight: Silksong, em Busca Do Terceiro Ato! - pt.14",
+      "date": "2025-09-29",
+      "seconds": 10985,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "yCNOmDy1Gko",
+      "title": "To The Moon, Vamos Realizar Um Sonho! - pt.1",
+      "date": "2025-09-27",
+      "seconds": 8991,
+      "games": [
+        "69f6106579fa3546c8c66277"
+      ]
+    },
+    {
+      "videoId": "DtoxJgHdBho",
+      "title": "Hollow Knight: Silksong, Em Busca do Terceiro Ato! - pt.13",
+      "date": "2025-09-26",
+      "seconds": 15602,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "KzQwP8_RWHg",
+      "title": "Hollow Knight: Silksong, em Busca do Terceiro Ato! - pt.12",
+      "date": "2025-09-24",
+      "seconds": 13987,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "dGVe7YSTouo",
+      "title": "Hollow Knight: Silksong, Não Foi Um Delírio Coletivo! - pt.11",
+      "date": "2025-09-22",
+      "seconds": 14883,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "8bRHn_jztuA",
+      "title": "Hollow Knight: Silksong, Não Foi Um Delírio Coletivo! - pt.10",
+      "date": "2025-09-19",
+      "seconds": 15834,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "EZ9KUC962-A",
+      "title": "Hollow Knight: Silksong, Não Foi Um Delírio Coletivo! - pt.9",
+      "date": "2025-09-17",
+      "seconds": 11892,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "JpSqbsgtAoY",
+      "title": "Hollow Knight: Silksong, Não Foi Um Delírio Coletivo! - pt.8",
+      "date": "2025-09-15",
+      "seconds": 12811,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "EN4ir1bO8lA",
+      "title": "Hollow Knight: Silksong, Não Foi Um Delírio Coletivo! - pt.7",
+      "date": "2025-09-13",
+      "seconds": 18461,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "4Ft5IXQC-S0",
+      "title": "Hollow Knight: Silksong, Não Foi Um Delírio Coletivo! - pt.6",
+      "date": "2025-09-12",
+      "seconds": 13256,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "YM2_hhTG620",
+      "title": "Hollow Knight: Silksong, Não Foi Um Delírio Coletivo! - pt.5",
+      "date": "2025-09-10",
+      "seconds": 14248,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "RkYyvv2F-BU",
+      "title": "Outer Wilds: Echoes Of The Eye, O Que se Esconde No Sol? - pt.8 (FINAL)",
+      "date": "2025-09-09",
+      "seconds": 12915,
+      "games": [
+        "69f610600be58e8895e11249"
+      ]
+    },
+    {
+      "videoId": "V8IU4j4KTh4",
+      "title": "HOLLOW KNIGHT: SILKSONG, NÃO FOI UM DELÍRIO COLETIVO! - pt.4",
+      "date": "2025-09-08",
+      "seconds": 11955,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "ccmbn9fvphk",
+      "title": "HOLLOW KNIGHT: SILKSONG, NÃO FOI UM DELÍRIO COLETIVO! - pt.3",
+      "date": "2025-09-06",
+      "seconds": 18459,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "TZFnb63WI_I",
+      "title": "HOLLOW KNIGHT: SILKSONG, NÃO FOI UM DELÍRIO COLETIVO! - pt.2",
+      "date": "2025-09-05",
+      "seconds": 28959,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "TM6e6T51G-M",
+      "title": "HOLLOW KNIGHT: SILKSONG, NÃO FOI UM DELÍRIO COLETIVO! - pt.1",
+      "date": "2025-09-04",
+      "seconds": 16608,
+      "games": [
+        "69f6106814793469b172c233"
+      ]
+    },
+    {
+      "videoId": "eQN4WLS921w",
+      "title": "OUTER WILDS: ECHOES OF THE EYE, O QUE SE ESCONDE NO SOL? - pt.7",
+      "date": "2025-09-03",
+      "seconds": 18506,
+      "games": [
+        "69f610600be58e8895e11249"
+      ]
+    },
+    {
+      "videoId": "ucVD9Tz9GUk",
+      "title": "OUTER WILDS: ECHOES OF THE EYE, O QUE SE ESCONDE NO SOL? - pt.6",
+      "date": "2025-09-01",
+      "seconds": 12013,
+      "games": [
+        "69f610600be58e8895e11249"
+      ]
+    },
+    {
+      "videoId": "G9Gz6QXSyyI",
+      "title": "HOLLOW KNIGHT, VAMOS ENCARAR O PANTEAO DOS DEUSES - pt.16",
+      "date": "2025-08-30",
+      "seconds": 15095,
+      "games": [
+        "69f6103eccdb3cb5b2918eb6"
+      ]
+    },
+    {
+      "videoId": "vaWJYf6LhXE",
+      "title": "OUTER WILDS: ECHOES OF THE EYE, O QUE SE ESCONDE NO SOL? - pt.5",
+      "date": "2025-08-29",
+      "seconds": 8669,
+      "games": [
+        "69f610600be58e8895e11249"
+      ]
+    },
+    {
+      "videoId": "irERnsOVPRM",
+      "title": "OUTER WILDS, O QUE ESTÁ ACONTECENDO? - pt.4",
+      "date": "2025-08-27",
+      "seconds": 16701,
+      "games": [
+        "69f610600be58e8895e11249"
+      ]
+    },
+    {
+      "videoId": "zzPTmDypUms",
+      "title": "OUTER WILDS, O QUE ESTÁ ACONTECENDO? - pt.3",
+      "date": "2025-08-25",
+      "seconds": 11566,
+      "games": [
+        "69f610600be58e8895e11249"
+      ]
+    },
+    {
+      "videoId": "qDMzclIoa8k",
+      "title": "HOLLOW KNIGHT, VAMOS ENCARAR O PANTEAO DOS DEUSES - pt.15",
+      "date": "2025-08-23",
+      "seconds": 14784,
+      "games": [
+        "69f6103eccdb3cb5b2918eb6"
+      ]
+    },
+    {
+      "videoId": "RhJyMl4_Tvc",
+      "title": "OUTER WILDS, O QUE ESTÁ ACONTECENDO? - pt.2",
+      "date": "2025-08-22",
+      "seconds": 27021,
+      "games": [
+        "69f610600be58e8895e11249"
+      ]
+    },
+    {
+      "videoId": "6RCUjmYmtvw",
+      "title": "OUTER WILDS, O QUE ESTÁ ACONTECENDO? - pt.1",
+      "date": "2025-08-20",
+      "seconds": 13646,
+      "games": [
+        "69f610600be58e8895e11249"
+      ]
+    },
+    {
+      "videoId": "qQF6eYi51OU",
+      "title": "ANOTHER CRAB'S TREASURE, 3 HORAS DE PURA FRUSTRAÇÃO - pt.3",
+      "date": "2025-08-18",
+      "seconds": 11111,
+      "games": [
+        "69f611eb96238d90a302baeb"
+      ]
+    },
+    {
+      "videoId": "FDIPsyOwtJg",
+      "title": "HOLLOW KNIGHT, VAMOS ENCARAR O PANTEAO DOS DEUSES - pt.14",
+      "date": "2025-08-15",
+      "seconds": 13195,
+      "games": [
+        "69f6103eccdb3cb5b2918eb6"
+      ]
+    },
+    {
+      "videoId": "EEH-klCPWX8",
+      "title": "HOLLOW KNIGHT, VAMOS ENCARAR O PANTEAO DOS DEUSES - pt.13",
+      "date": "2025-08-14",
+      "seconds": 14294,
+      "games": [
+        "69f6103eccdb3cb5b2918eb6"
+      ]
+    },
+    {
+      "videoId": "YujMhywQXcM",
+      "title": "ANOTHER CRAB'S TREASURE, LEVARAM MINHA CONCHA - pt.2",
+      "date": "2025-08-13",
+      "seconds": 11815,
+      "games": [
+        "69f611eb96238d90a302baeb"
+      ]
+    },
+    {
+      "videoId": "VAMT05TWmVE",
+      "title": "ANOTHER CRAB'S TREASURE, LEVARAM MINHA CONCHA - pt.1",
+      "date": "2025-08-11",
+      "seconds": 10650,
+      "games": [
+        "69f611eb96238d90a302baeb"
+      ]
+    },
+    {
+      "videoId": "9vl-SuUw-9Y",
+      "title": "HOLLOW KNIGHT, VAMOS ENCARAR O PANTEAO DOS DEUSES - pt.12",
+      "date": "2025-08-09",
+      "seconds": 15014,
+      "games": [
+        "69f6103eccdb3cb5b2918eb6"
+      ]
+    },
+    {
+      "videoId": "44fVnNbNP5g",
+      "title": "HOLLOW KNIGHT, CAMINHO DA DOR E EXPLORANDO HALLOWNEST - pt.11",
+      "date": "2025-08-08",
+      "seconds": 15050,
+      "games": [
+        "69f6103eccdb3cb5b2918eb6"
+      ]
+    },
+    {
+      "videoId": "9pDxPWivypY",
+      "title": "HOLLOW KNIGHT, CAMINHO DA DOR E EXPLORANDO HALLOWNEST - pt.10",
+      "date": "2025-08-06",
+      "seconds": 16266,
+      "games": [
+        "69f6103eccdb3cb5b2918eb6"
+      ]
+    },
+    {
+      "videoId": "YY2Kak8wWmI",
+      "title": "HOLLOW KNIGHT, EM BUSCA DA RADIANCE - pt.9",
+      "date": "2025-08-04",
+      "seconds": 12082,
+      "games": [
+        "69f6103eccdb3cb5b2918eb6"
+      ]
+    },
+    {
+      "videoId": "hktMrGzs4UQ",
+      "title": "KILLER FREQUENCY, O QUE ESTA ACONTENDO?! - pt.1 (FINAL)",
+      "date": "2025-08-02",
+      "seconds": 20784,
+      "games": [
+        "69f61062b3231d814a21d863"
+      ]
+    },
+    {
+      "videoId": "0e3vivjaS7k",
+      "title": "HOLLOW KNIGHT, VAMOS EM BUSCA DE MAIS FINAIS - pt.8",
+      "date": "2025-08-01",
+      "seconds": 18342,
+      "games": [
+        "69f6103eccdb3cb5b2918eb6"
+      ]
+    },
+    {
+      "videoId": "ihSQLQSbydQ",
+      "title": "HOLLOW KNIGHT, VAMOS EM BUSCA DE MAIS FINAIS - pt.7",
+      "date": "2025-07-30",
+      "seconds": 13117,
+      "games": [
+        "69f6103eccdb3cb5b2918eb6"
+      ]
+    },
+    {
+      "videoId": "bBMpUbC-amM",
+      "title": "HOLLOW KNIGHT, VAMOS TENTAR DERROTAR O GRIMM NIGHTMARE - pt.6",
+      "date": "2025-07-28",
+      "seconds": 12243,
+      "games": [
+        "69f6103eccdb3cb5b2918eb6"
+      ]
+    },
+    {
+      "videoId": "yL5tU5YCiGU",
+      "title": "HOLLOW KNIGHT, ENQUANTO NÃO SAI SILKSONG - pt.5",
+      "date": "2025-07-26",
+      "seconds": 15645,
+      "games": [
+        "69f6103eccdb3cb5b2918eb6"
+      ]
+    },
+    {
+      "videoId": "noxJZH3BPwM",
+      "title": "HOLLOW KNIGHT, ENQUANTO NÃO SAI SILKSONG - pt.4",
+      "date": "2025-07-25",
+      "seconds": 14590,
+      "games": [
+        "69f6103eccdb3cb5b2918eb6"
+      ]
+    },
+    {
+      "videoId": "kk77b4xNtwk",
+      "title": "HOLLOW KNIGHT, ENQUANTO NÃO SAI SILKSONG - pt.3",
+      "date": "2025-07-23",
+      "seconds": 12944,
+      "games": [
+        "69f6103eccdb3cb5b2918eb6"
+      ]
+    },
+    {
+      "videoId": "qmx9D5ZI2ko",
+      "title": "HOLLOW KNIGHT, ENQUANTO NÃO SAI SILKSONG - pt.2",
+      "date": "2025-07-21",
+      "seconds": 11812,
+      "games": [
+        "69f6103eccdb3cb5b2918eb6"
+      ]
+    },
+    {
+      "videoId": "7PPfHiXza-M",
+      "title": "HOLLOW KNIGHT, ENQUANTO NÃO SAI SILKSONG - pt.1",
+      "date": "2025-07-18",
+      "seconds": 13973,
+      "games": [
+        "69f6103eccdb3cb5b2918eb6"
+      ]
+    },
+    {
+      "videoId": "3Ppl0NNqPH0",
+      "title": "ORI AND THE WILL OF THE WISPS, VAMOS JOGAR ESSE JOGO BONITINHO - pt.4 [FINAL]",
+      "date": "2025-07-16",
+      "seconds": 12851,
+      "games": [
+        "69f61057c8bb97409420c4d4"
+      ]
+    },
+    {
+      "videoId": "4R1XjD94kFg",
+      "title": "ORI AND THE WILL OF THE WISPS, VAMOS JOGAR ESSE JOGO BONITINHO - pt.3",
+      "date": "2025-07-14",
+      "seconds": 11805,
+      "games": [
+        "69f61057c8bb97409420c4d4"
+      ]
+    },
+    {
+      "videoId": "ni_3nuMNODA",
+      "title": "ORI AND THE WILL OF THE WISPS, VAMOS JOGAR ESSE JOGO BONITINHO - pt.2",
+      "date": "2025-07-11",
+      "seconds": 14918,
+      "games": [
+        "69f61057c8bb97409420c4d4"
+      ]
+    },
+    {
+      "videoId": "8TA7NIY97Qw",
+      "title": "ORI AND THE WILL OF THE WISPS, VAMOS JOGAR ESSE JOGO BONITINHO - pt.1",
+      "date": "2025-07-09",
+      "seconds": 10971,
+      "games": [
+        "69f61057c8bb97409420c4d4"
+      ]
+    },
+    {
+      "videoId": "MYQoSwAdd9g",
+      "title": "ORI AND THE BLIND FOREST, VAMOS JOGAR ESSE JOGO BONITINHO - pt.3 (FINAL)",
+      "date": "2025-07-07",
+      "seconds": 14769,
+      "games": [
+        "69f610544e75b88a5fc7edc2"
+      ]
+    },
+    {
+      "videoId": "3xRPpyWMOk0",
+      "title": "SLAY THE PRINCESS, PRECISAMOS MESMO FAZER ISSO?",
+      "date": "2025-07-04",
+      "seconds": 18633,
+      "games": [
+        "69f6105c61af12baa459745d"
+      ]
+    },
+    {
+      "videoId": "gMv7W67DOpw",
+      "title": "ORI AND THE BLIND FOREST, VAMOS JOGAR ESSE JOGO BONITINHO - pt.2",
+      "date": "2025-07-02",
+      "seconds": 10997,
+      "games": [
+        "69f610544e75b88a5fc7edc2"
+      ]
+    },
+    {
+      "videoId": "9b8BriCplsQ",
+      "title": "ORI AND THE BLIND FOREST, VAMOS JOGAR ESSE JOGO BONITINHO - pt.1",
+      "date": "2025-06-30",
+      "seconds": 10627,
+      "games": [
+        "69f610544e75b88a5fc7edc2"
+      ]
+    },
+    {
+      "videoId": "1P6WIVAwm1w",
+      "title": "RESIDENT EVIL 8: VILLAGE, VAMOS TOMAR ALTOS SUSTOS - pt.3 (FINAL)",
+      "date": "2025-06-27",
+      "seconds": 15335,
+      "games": []
+    },
+    {
+      "videoId": "IgfFGpxIB8k",
+      "title": "RESIDENT EVIL 8: VILLAGE, VAMOS TOMAR ALTOS SUSTOS - pt.2",
+      "date": "2025-06-25",
+      "seconds": 11735,
+      "games": []
+    },
+    {
+      "videoId": "GkA4NldDnNs",
+      "title": "RESIDENT EVIL 8: VILLAGE, VAMOS TOMAR ALTOS SUSTOS - pt.1",
+      "date": "2025-06-23",
+      "seconds": 12205,
+      "games": []
+    },
+    {
+      "videoId": "SHvO4N7obIc",
+      "title": "NINE SOLS, A VOLTA DO GATO - pt. 4",
+      "date": "2025-06-20",
+      "seconds": 13485,
+      "games": [
+        "69f611a8665f67d524616ed6"
+      ]
+    },
+    {
+      "videoId": "yD7oOybNKuw",
+      "title": "SEKIRO, JOGANDO PELA PRIMEIRA VEZ! - pt. 8 (FINAL)",
+      "date": "2025-06-18",
+      "seconds": 18448,
+      "games": [
+        "69f610465bf55bcb7a7bee91"
+      ]
+    },
+    {
+      "videoId": "swBDM1svYYg",
+      "title": "SEKIRO, JOGANDO PELA PRIMEIRA VEZ! - pt. 7",
+      "date": "2025-06-16",
+      "seconds": 14209,
+      "games": [
+        "69f610465bf55bcb7a7bee91"
+      ]
+    },
+    {
+      "videoId": "6qpLf07ph1Q",
+      "title": "JOGANDO NEVA, DOS MESMOS CRIADORES DE GRIS!",
+      "date": "2025-06-14",
+      "seconds": 16023,
+      "games": [
+        "69f61049a724ad4de6d28f19"
+      ]
+    },
+    {
+      "videoId": "YV0Cvo19azE",
+      "title": "SEKIRO, JOGANDO PELA PRIMEIRA VEZ! - pt. 6 / (ATERRORIZANTE SERÁ A MINHA GAMEPLAY 🎃)",
+      "date": "2025-06-13",
+      "seconds": 15319,
+      "games": [
+        "69f610465bf55bcb7a7bee91"
+      ]
+    },
+    {
+      "videoId": "7zoxEoTK2Y8",
+      "title": "SEKIRO, JOGANDO PELA PRIMEIRA VEZ! - pt. 5",
+      "date": "2025-06-11",
+      "seconds": 13655,
+      "games": [
+        "69f610465bf55bcb7a7bee91"
+      ]
+    },
+    {
+      "videoId": "gnNc6G8Gjyw",
+      "title": "SEKIRO, JOGANDO PELA PRIMEIRA VEZ! - pt. 4",
+      "date": "2025-06-09",
+      "seconds": 13329,
+      "games": [
+        "69f610465bf55bcb7a7bee91"
+      ]
+    },
+    {
+      "videoId": "d5ybP-Yhxjw",
+      "title": "SEKIRO, JOGANDO PELA PRIMEIRA VEZ! - pt. 3",
+      "date": "2025-06-07",
+      "seconds": 23625,
+      "games": [
+        "69f610465bf55bcb7a7bee91"
+      ]
+    },
+    {
+      "videoId": "cHpL7PdAKhQ",
+      "title": "SEKIRO, JOGANDO PELA PRIMEIRA VEZ! - pt. 2",
+      "date": "2025-06-06",
+      "seconds": 18115,
+      "games": [
+        "69f610465bf55bcb7a7bee91"
+      ]
+    },
+    {
+      "videoId": "rmUlCwvboEw",
+      "title": "SEKIRO, JOGANDO PELA PRIMEIRA VEZ! - pt. 1",
+      "date": "2025-06-04",
+      "seconds": 10804,
+      "games": [
+        "69f610465bf55bcb7a7bee91"
+      ]
+    },
+    {
+      "videoId": "5E5K1sEKqVU",
+      "title": "ELDEN RING, JOGANDO COMO DANÇARINA DE RANAH (NG+) - pt. 6",
+      "date": "2025-06-02",
+      "seconds": 9477,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "ZrUHd-pY-no",
+      "title": "ELDEN RING, JOGANDO COMO DANÇARINA DE RANAH (NG+) - pt. 5",
+      "date": "2025-05-30",
+      "seconds": 13141,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "5Xel-BkH_CU",
+      "title": "ELDEN RING, JOGANDO COMO DANÇARINA DE RANAH (NG+) - pt. 4",
+      "date": "2025-05-28",
+      "seconds": 13007,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "UUAULAUVHks",
+      "title": "ELDEN RING, JOGANDO COMO DANÇARINA DE RANAH (NG+) - pt. 3",
+      "date": "2025-05-26",
+      "seconds": 10269,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "5bKd-6H809Q",
+      "title": "ELDEN RING, JOGANDO COMO DANÇARINA DE RANAH (NG+) - pt. 2",
+      "date": "2025-05-24",
+      "seconds": 20185,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "a797nHpUOwg",
+      "title": "ELDEN RING, JOGANDO COMO DANÇARINA DE RANAH (NG+) - pt. 1",
+      "date": "2025-05-23",
+      "seconds": 17956,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "kH8jHBBeIv8",
+      "title": "NINE SOLS, JOGUINHO DO GATO SOULSLIKE - pt. 3",
+      "date": "2025-05-21",
+      "seconds": 12455,
+      "games": [
+        "69f611a8665f67d524616ed6"
+      ]
+    },
+    {
+      "videoId": "VgCaDjiOBZM",
+      "title": "HELLDIVERS 2 - VAMOS DEFENDER A SUPER TERRA",
+      "date": "2025-05-20",
+      "seconds": 11737,
+      "games": []
+    },
+    {
+      "videoId": "nF__bO6JPP4",
+      "title": "ELDEN RING, ME PREPARANDO PARA O NG+ - pt. 19 (FINAL)",
+      "date": "2025-05-19",
+      "seconds": 10392,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "gg_QFlL1tpk",
+      "title": "NINE SOLS, JOGUINHO DO GATO SOULSLIKE - pt. 2",
+      "date": "2025-05-17",
+      "seconds": 15855,
+      "games": [
+        "69f611a8665f67d524616ed6"
+      ]
+    },
+    {
+      "videoId": "f38plymE2Kc",
+      "title": "ELDEN RING, JOGANDO A DLC PELA PRIMEIRA VEZ - pt. 18",
+      "date": "2025-05-16",
+      "seconds": 20207,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "b6S56glnLjE",
+      "title": "ELDEN RING, JOGANDO A DLC PELA PRIMEIRA VEZ - pt. 17",
+      "date": "2025-05-14",
+      "seconds": 12583,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "35qhDsuEL2A",
+      "title": "ELDEN RING, JOGANDO A DLC PELA PRIMEIRA VEZ - pt. 16",
+      "date": "2025-05-12",
+      "seconds": 11723,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "Iv6d2oIQGvs",
+      "title": "NINE SOLS, JOGUINHO DO GATO SOULSLIKE - pt. 1",
+      "date": "2025-05-10",
+      "seconds": 15220,
+      "games": [
+        "69f611a8665f67d524616ed6"
+      ]
+    },
+    {
+      "videoId": "Y3CxodXOH6Q",
+      "title": "ELDEN RING, JOGANDO A DLC PELA PRIMEIRA VEZ - pt. 15",
+      "date": "2025-05-09",
+      "seconds": 16836,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "No35s04vNek",
+      "title": "ELDEN RING, JOGANDO A DLC PELA PRIMEIRA VEZ - pt. 14 (COMPLETANDO UM MÊS DE LIVES 🎉🎉🎉)",
+      "date": "2025-05-07",
+      "seconds": 12936,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "blal1vkcULg",
+      "title": "ELDEN RING, JOGANDO A DLC PELA PRIMEIRA VEZ - pt. 13",
+      "date": "2025-05-05",
+      "seconds": 11648,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "im7iBPsiWo8",
+      "title": "ELDEN RING, ME PREPARANDO PARA A DLC - pt.12.1",
+      "date": "2025-05-03",
+      "seconds": 15951,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "SkKlCdm2U6U",
+      "title": "ELDEN RING, MAS EU ESTOU 100% PERDIDA - pt.12",
+      "date": "2025-05-02",
+      "seconds": 18638,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "WQu4yP7HyYA",
+      "title": "ELDEN RING, MAS EU ESTOU 100% PERDIDA - pt.11",
+      "date": "2025-04-30",
+      "seconds": 17359,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "apshZ1wdis4",
+      "title": "ELDEN RING, MAS EU ESTOU 100% PERDIDA - pt.10",
+      "date": "2025-04-28",
+      "seconds": 10710,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "5vFJI_bYllg",
+      "title": "ELDEN RING, MAS EU ESTOU 100% PERDIDA - pt.9",
+      "date": "2025-04-25",
+      "seconds": 21863,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "TckEYhAiOXM",
+      "title": "ELDEN RING, MAS EU ESTOU 100% PERDIDA - pt.8",
+      "date": "2025-04-23",
+      "seconds": 11552,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "3yEDpbZiJpI",
+      "title": "ELDEN RING, MAS EU ESTOU 100% PERDIDA - pt.7",
+      "date": "2025-04-21",
+      "seconds": 9993,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "pYxnRArLctI",
+      "title": "ELDEN RING, MAS EU ESTOU 100% PERDIDA - pt.6",
+      "date": "2025-04-18",
+      "seconds": 9351,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "AAms3rZAXGE",
+      "title": "ELDEN RING, MAS EU ESTOU 100% PERDIDA - pt.5",
+      "date": "2025-04-16",
+      "seconds": 13671,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "5nyl_y_6lms",
+      "title": "ELDEN RING, MAS EU ESTOU 100% PERDIDA - pt.4",
+      "date": "2025-04-14",
+      "seconds": 9015,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "sdtDMb26r-w",
+      "title": "ELDEN RING, MAS EU ESTOU 100% PERDIDA - pt.3",
+      "date": "2025-04-11",
+      "seconds": 12627,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "4OP5bUBXoUo",
+      "title": "ELDEN RING, MAS EU ESTOU 100% PERDIDA - pt.2",
+      "date": "2025-04-09",
+      "seconds": 10349,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    },
+    {
+      "videoId": "AjfErOueHJk",
+      "title": "ELDEN RING, MAS EU ESTOU 100% PERDIDA - pt.1",
+      "date": "2025-04-07",
+      "seconds": 8401,
+      "games": [
+        "69f61042fcdfa31f8baf4458"
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "id": "PLGdKjS_coMIv-YgbaXaIbSNMcQ0q2F0W0",
+      "title": "A Investigação Póstuma",
+      "videoIds": [
+        "YPXXJIKmQsI",
+        "HZqg7APuJL0"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMItkR4NDh9RaUYOtaLMTpGSe",
+      "title": "Ai Limit",
+      "videoIds": [
+        "9woIHVVWruM",
+        "drhdyCq8vdA",
+        "L6XpDyHabc0",
+        "C4ZxQKmEsiU",
+        "0_UzhZ7W2OM",
+        "DbO3sbsNDOU",
+        "7QW-N13btms",
+        "vmn7enQ2QfU"
+      ]
+    },
+    {
+      "id": "PLZUsPo27p4MQ",
+      "title": "Alien: isolation",
+      "videoIds": [
+        "372IkP7e-b4",
+        "g7QcOOx5TN0",
+        "YaySUh5zPq4"
+      ]
+    },
+    {
+      "id": "PLHZO3QBRcK9s",
+      "title": "Amnesia: Rebirth",
+      "videoIds": [
+        "7YBKBjJjA5g",
+        "RxN_AEcDpKE",
+        "Jy4C57HIEBw"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIt5j37HzDSw8grYfp6T53WA",
+      "title": "Animal Well",
+      "videoIds": [
+        "uRycPFGida0",
+        "6IQZHWP4Ft0"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIu4Egch6fntYRKFc1fdVzy5",
+      "title": "ANOTHER CRAB'S TREASURE",
+      "videoIds": [
+        "qQF6eYi51OU",
+        "YujMhywQXcM",
+        "VAMT05TWmVE"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIuYPhTWLBWKd6GnE7ig3v9w",
+      "title": "Arknights Endfield",
+      "videoIds": [
+        "FYetvGpeHiU"
+      ]
+    },
+    {
+      "id": "PLDUCSi7b6VE8",
+      "title": "Baldur's Gate III",
+      "videoIds": [
+        "7XQXnF1irAI",
+        "dg4hBomVRnU",
+        "tIjbDB5C5yI",
+        "BO8vvtFZ-GE",
+        "MK6tZ1rY8Tk",
+        "zeN3KMEMWn0",
+        "cyZYjW_YhQA",
+        "5gTp4gbg2kA",
+        "Wwr3TAXMt8Y",
+        "kzTcfoMYyvo",
+        "vlcaF4TtEss",
+        "PSBYEToSYuA",
+        "d6qk1h5_qD4",
+        "aldOKR0Cct4"
+      ]
+    },
+    {
+      "id": "PLZMiO6RWS69s",
+      "title": "Beyond: Two Souls",
+      "videoIds": [
+        "IHC3VTTIwfk",
+        "HEPx4MdlqKU",
+        "TtKRjYsft3g",
+        "VZAYKsFL0L4"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIs_gKdQjjp61sfLEfU5vgS3",
+      "title": "Black Mesa",
+      "videoIds": [
+        "mW5s9OelIcA",
+        "AcAxpxtXrBI",
+        "DTM38dag4gc",
+        "yEAIDcBdKBk",
+        "LwW2r0kcqA0"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIuab9PDQEo1EwCNN18L71n-",
+      "title": "BOKURA",
+      "videoIds": [
+        "vHKNPqC_qgM",
+        "u4wG1Gv1B5o"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIu_GCMkkoHlJD4NMeHF9ocS",
+      "title": "BYE SWEET CAROLE",
+      "videoIds": [
+        "hhdF5_Cv8F8",
+        "MYwBVsJ5ZXg",
+        "H1giAkgOgdU"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIs51iIffA0m7TtT9ULqCF3l",
+      "title": "Celeste",
+      "videoIds": [
+        "-3C7jf-lZ1Q"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMItaSf020Fwg3Z3x5bj5Fl3Y",
+      "title": "Clair Obscur: Expedition 33",
+      "videoIds": [
+        "hQtZV5IbGkc",
+        "nSlmMiueASU",
+        "Ys5Syoqda4w",
+        "8bIxDRjpMdc",
+        "qqhntA6Ov30",
+        "o9EMdD1wDUc",
+        "Cbwzyw6nQKA"
+      ]
+    },
+    {
+      "id": "PLGIomEydgZTQ",
+      "title": "Clock Tower: Rewind",
+      "videoIds": [
+        "ztS3XLmOeb0"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIvnJby9phA61P_XUOKBC212",
+      "title": "Constance",
+      "videoIds": [
+        "0-xStmRx_Kg",
+        "xOBwhbtO4Ec",
+        "kXEUy73Pp4k"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIt0c1J8jnPZsfJ5DWpDc_Ng",
+      "title": "Cuphead",
+      "videoIds": [
+        "Aj2sRV9dQ9Q",
+        "J8KDannrF4w",
+        "6zw5GETKdhc",
+        "X-UZnYv_pa0",
+        "R8C6RZf2kvw"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIufNiw1QXO5oPVL1hxL03b9",
+      "title": "DARK SOULS II",
+      "videoIds": [
+        "WbtXaMK3FD0",
+        "C3ZHhrjsIkk",
+        "mFSHjUZHUjQ",
+        "kzGQOTruCCI",
+        "e-tagkM5CHE",
+        "_WlA77COQHs",
+        "lBxc3p6nc7E",
+        "_6WGHCNjDrA",
+        "hPWHANtUIW0",
+        "XpVLSPp8eT8",
+        "BKz1WVhZAjk",
+        "I_fywKB40T0",
+        "cg-bdBbD1qs"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIsbivV4-jDPMLH8h3VMcu0k",
+      "title": "Dark Souls III, Pela Primeira Vez!",
+      "videoIds": [
+        "ybY6RiaFWMg",
+        "3x3H7CHp3RE",
+        "GB-NaDpfy_k",
+        "A2XfSsGlRMw",
+        "VUYKQ0KkPU8",
+        "PS7Fl-SuW4M",
+        "pfeyPjL9otg",
+        "86fsmti2oHc",
+        "RJiVfP6ljbM",
+        "s2o8S13QJ4w",
+        "rK-W_NsAS3g",
+        "a8WrsYLPYfg",
+        "k022bSzxzpI"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIuX-h-g4l9eKF1wJag6ZVSQ",
+      "title": "Dark Souls Remastered",
+      "videoIds": [
+        "j51ZrgeoV-Y",
+        "Y5btlmM1sUk",
+        "CYCVv_6NvCc",
+        "5zOghM_1hBg",
+        "2Cqa77nqZlk",
+        "vcqcWU8n53w",
+        "5slCsh3gJxM",
+        "VceEPXIyWIY"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIsT8ysxtWz7nIkSr2QevBOd",
+      "title": "Devil May Cry 5",
+      "videoIds": [
+        "4oEXGfQ4BAY",
+        "JW_iR5ZiPgo",
+        "_BlQD7dlbAU",
+        "Rd2g0v7rJMM"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIt2bUzD1-wkUxogFDytYdF4",
+      "title": "ELDEN RING",
+      "videoIds": [
+        "SkKlCdm2U6U",
+        "WQu4yP7HyYA",
+        "apshZ1wdis4",
+        "5vFJI_bYllg",
+        "TckEYhAiOXM",
+        "3yEDpbZiJpI",
+        "pYxnRArLctI",
+        "AAms3rZAXGE",
+        "5nyl_y_6lms",
+        "sdtDMb26r-w",
+        "4OP5bUBXoUo",
+        "AjfErOueHJk"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIvy7ehWNpsv30hm8Ai_VWYJ",
+      "title": "ELDEN RING, JOGANDO COMO DANÇARINA DE RANAH",
+      "videoIds": [
+        "5E5K1sEKqVU",
+        "ZrUHd-pY-no",
+        "5Xel-BkH_CU",
+        "UUAULAUVHks",
+        "5bKd-6H809Q",
+        "a797nHpUOwg"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIvHFKscvlxKMEYf3rqHTD7-",
+      "title": "ELDEN RING: SHADOW OF ERDTREE",
+      "videoIds": [
+        "nF__bO6JPP4",
+        "f38plymE2Kc",
+        "b6S56glnLjE",
+        "35qhDsuEL2A",
+        "Y3CxodXOH6Q",
+        "No35s04vNek",
+        "blal1vkcULg",
+        "im7iBPsiWo8"
+      ]
+    },
+    {
+      "id": "PLFLRIPpTd_wI",
+      "title": "Endling - Extinction is Forever",
+      "videoIds": [
+        "PKI5YbHUbuA",
+        "8jpQkRvUnB4"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIuox1IASaqKCk1ICmCUwhui",
+      "title": "Finding Paradise",
+      "videoIds": [
+        "XRTW-ROhzI0",
+        "xbKKeC40JNw"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIsB2gxujimgQgcyABzmE3kk",
+      "title": "GRIS",
+      "videoIds": [
+        "0DziPSU-5ug"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIsgFRQd0JHIPUD4gUWqC1nA",
+      "title": "Half Life 2",
+      "videoIds": [
+        "8kzqqIM7CNQ",
+        "_03dy7kiu_I",
+        "zCh_wDeiQAc",
+        "meXEeVyxxsY",
+        "Ir0oJYgiBj4",
+        "F6FEs3HPgZc"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIvfG_sqSULmBwqZnpeDH4Ef",
+      "title": "HELLDIVERS 2",
+      "videoIds": [
+        "VgCaDjiOBZM"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMItKU-HbopXkOQ2E0Kfn1-9k",
+      "title": "Hollow Knight",
+      "videoIds": [
+        "G9Gz6QXSyyI",
+        "qDMzclIoa8k",
+        "FDIPsyOwtJg",
+        "EEH-klCPWX8",
+        "9vl-SuUw-9Y",
+        "44fVnNbNP5g",
+        "9pDxPWivypY",
+        "YY2Kak8wWmI",
+        "0e3vivjaS7k",
+        "ihSQLQSbydQ",
+        "bBMpUbC-amM",
+        "yL5tU5YCiGU",
+        "noxJZH3BPwM",
+        "kk77b4xNtwk",
+        "qmx9D5ZI2ko",
+        "7PPfHiXza-M"
+      ]
+    },
+    {
+      "id": "PLNMzQKf7MiWo",
+      "title": "Hollow Knight Silksong Sea of Sorrow",
+      "videoIds": [
+        "yQ7ESlEZNeo",
+        "sLntr6EqnHk"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIsUaY-Ns4tNdtSUcF0CS7k0",
+      "title": "Hollow Knight: Silksong",
+      "videoIds": [
+        "g9w_d-v3kxc",
+        "sld0LnaXkAY",
+        "28BzxVW5g7g",
+        "DtoxJgHdBho",
+        "KzQwP8_RWHg",
+        "dGVe7YSTouo",
+        "8bRHn_jztuA",
+        "EZ9KUC962-A",
+        "JpSqbsgtAoY",
+        "EN4ir1bO8lA",
+        "4Ft5IXQC-S0",
+        "YM2_hhTG620",
+        "V8IU4j4KTh4",
+        "ccmbn9fvphk",
+        "TZFnb63WI_I",
+        "TM6e6T51G-M"
+      ]
+    },
+    {
+      "id": "PLAmINK77cU98",
+      "title": "Impostor Factory",
+      "videoIds": [
+        "C9-TPxCreWU",
+        "vipYTUzwRCg"
+      ]
+    },
+    {
+      "id": "PLQkmlrfXfSsA",
+      "title": "INDIKA",
+      "videoIds": [
+        "3krOYzofltw",
+        "-xgFA4Dsyos"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIsha7h470OoFD9eFQV6l3-W",
+      "title": "It Takes Two",
+      "videoIds": [
+        "J-870XFqc5k",
+        "Tkj7sJp9PbA",
+        "u3XxIN2Rp0A",
+        "FciDebs8KF8"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIsUOTycRhs8fnAIQOhA2PP0",
+      "title": "Jedi: Fallen Order",
+      "videoIds": [
+        "dtsZ2ln11T8",
+        "akGbQKgrDI8",
+        "1ob1SzzX-84",
+        "MzJglQFkaWg",
+        "4uhTJSU_2qw",
+        "0SD7PqsQBT0"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIvlRqgRxfP_4QGkTr3m8gIb",
+      "title": "JOGANDO SEKIRO PELA PRIMEIRA VEZ!",
+      "videoIds": [
+        "yD7oOybNKuw",
+        "swBDM1svYYg",
+        "YV0Cvo19azE",
+        "7zoxEoTK2Y8",
+        "gnNc6G8Gjyw",
+        "d5ybP-Yhxjw",
+        "cHpL7PdAKhQ",
+        "rmUlCwvboEw"
+      ]
+    },
+    {
+      "id": "PLKRkidSrp1os",
+      "title": "Journey",
+      "videoIds": [
+        "nwwuHizOEUM"
+      ]
+    },
+    {
+      "id": "PLWOYlmQMwkkA",
+      "title": "Kena: Bridge of Spirits",
+      "videoIds": [
+        "XAKwyKpQTsQ",
+        "QidJmuOTtmw",
+        "vEnckpJPxqw",
+        "Amu3Xx0gITM",
+        "ycVHtPI7rgk",
+        "OVNUyvImdiY"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMItnyxBNMO965n65kPdjl0gi",
+      "title": "Killer Frequency",
+      "videoIds": [
+        "hktMrGzs4UQ"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIuOGIc-npGgEhcLdHdhgC-X",
+      "title": "Layers of Fear",
+      "videoIds": [
+        "rxyZM5x2utQ"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIuM3VpYDpi6L1gk0Fwr9h97",
+      "title": "Lies of P",
+      "videoIds": [
+        "Mc7pRloEQzk",
+        "yvejWtxy3Co",
+        "m-HoQhIlEDs",
+        "iIp6eql65UE",
+        "eUP8D-CGVxY",
+        "lZwtnb8-x6w",
+        "DlBjN_v-LLo",
+        "9HK_tTLDfsc",
+        "7RuNP8PxhFs",
+        "wZXUTCIItTc",
+        "3nDu4ef67Pg",
+        "oeaU5UCXDFw"
+      ]
+    },
+    {
+      "id": "PLXscgDx2E2kI",
+      "title": "Life Is Strange",
+      "videoIds": [
+        "hnhFXpYMlk8",
+        "NmNbkvtIarM",
+        "CuzFPOw0US0",
+        "UGHNkOUguh4",
+        "rCQ4oPhPbuE"
+      ]
+    },
+    {
+      "id": "PLbT0HFlNfx3Y",
+      "title": "Little Witch in The Woods",
+      "videoIds": [
+        "QPu76rxKwU0",
+        "lqQ43_ft-uk",
+        "4TIGJ5GFiDg",
+        "7yzeHzOnKkg"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIsNQDYZ6dlHx7tVPYdOKa1y",
+      "title": "Momodora: Moonlit Farewell",
+      "videoIds": [
+        "gy0kN_QHtjc",
+        "TlVrOkEQEFs",
+        "kiuhy_KnSwY",
+        "eMeZBETJsAg",
+        "dT27CS9EqT4",
+        "RFrMbublAyE"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIsD14LoC5yBK_c6D0dVcxD6",
+      "title": "Momodora: Reverie Under The Moonlight",
+      "videoIds": [
+        "KzPq6uCCeXQ",
+        "1Qs3rcShILg"
+      ]
+    },
+    {
+      "id": "PLdOBad4CWei0",
+      "title": "Monster Hunter Wilds",
+      "videoIds": [
+        "KeI6SNz7Jy4",
+        "vp7zzzb3S3I",
+        "nfLQHRjCpn0",
+        "xH0o5D4UEFk",
+        "GFKw3VJgUR4"
+      ]
+    },
+    {
+      "id": "PLBC9itojbkNY",
+      "title": "NieR:Automata",
+      "videoIds": [
+        "QTyJbv-5Xzg",
+        "-YmEv7-U0MM",
+        "vJ-4IPM5xuc",
+        "fT5m15kwoo4"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIvtgxGln1IcQrd-2aD_4QpG",
+      "title": "NINE SOLS",
+      "videoIds": [
+        "SHvO4N7obIc",
+        "kH8jHBBeIv8",
+        "gg_QFlL1tpk",
+        "Iv6d2oIQGvs"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIsnYRW6i-35ZDA2khrCqzNT",
+      "title": "No, I'm not a Human",
+      "videoIds": [
+        "GCzTl2o6NEs"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIu5MHBZMlUw0uvHquLZe2vH",
+      "title": "NTE: Neverness to Everness",
+      "videoIds": [
+        "Ls4Y6wAsYAM"
+      ]
+    },
+    {
+      "id": "PLFikMz5w4Cx4",
+      "title": "OKAMI HD",
+      "videoIds": [
+        "OIEwQH5RjKw",
+        "IwLxMw0vn14",
+        "kFO2WApsK0s",
+        "OSDdfmsllWI",
+        "u89cclW34sI",
+        "Xwjj_jm0U28",
+        "6-qe7QnClko",
+        "6MxP5mS_AqA",
+        "RgIErjHzD8E",
+        "Ik258f96kp4",
+        "DryTNOU57WI",
+        "DT-DyJFlJ1U",
+        "MY2O5zzL7V4",
+        "_mThlbaIA_w",
+        "3fbsXb0txzs"
+      ]
+    },
+    {
+      "id": "PLAgOjq7BB0nM",
+      "title": "OneShot: World Machine Edition",
+      "videoIds": [
+        "mK2WXTDuV9o",
+        "eD2ISEvgU2E"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIuie7JUdOmQmxiiTD23jfrs",
+      "title": "Onirism",
+      "videoIds": [
+        "wxiAZxUghzE",
+        "UInz8O8xB1I"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIucktemwOFTsHZvM-_0_7Fp",
+      "title": "Ori and the Blind Forest",
+      "videoIds": [
+        "MYQoSwAdd9g",
+        "gMv7W67DOpw",
+        "9b8BriCplsQ"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIumGTX1ZXmqwFHUaKF191ZA",
+      "title": "Ori and the Will of the Wisps",
+      "videoIds": [
+        "3Ppl0NNqPH0",
+        "4R1XjD94kFg",
+        "ni_3nuMNODA",
+        "8TA7NIY97Qw"
+      ]
+    },
+    {
+      "id": "PLNqOJ9hn-dRs",
+      "title": "Otherside Tapes: Favela",
+      "videoIds": [
+        "gR5tQKE-5n0",
+        "fk2KLaDBfec"
+      ]
+    },
+    {
+      "id": "PLASFaBIdjWlg",
+      "title": "Out of Sight",
+      "videoIds": [
+        "Lcs7h1Sj9dY"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIsmwIO5f7Bsq0P7ZpL9cASl",
+      "title": "Outer Wilds",
+      "videoIds": [
+        "RkYyvv2F-BU",
+        "eQN4WLS921w",
+        "ucVD9Tz9GUk",
+        "vaWJYf6LhXE",
+        "irERnsOVPRM",
+        "zzPTmDypUms",
+        "RhJyMl4_Tvc",
+        "6RCUjmYmtvw"
+      ]
+    },
+    {
+      "id": "PLCfZq4nj7AOI",
+      "title": "Phantom Blade Zero",
+      "videoIds": [
+        "jOpfuNW78ug",
+        "G6OfP6zN9ts",
+        "eSmAMfXMT5U",
+        "IHYbG2qwRSA",
+        "fEDgxCaj61M",
+        "UUUklEepDJA",
+        "Ey1oLQ9-uGM",
+        "-T46SShzfNM",
+        "bbeWbaIJ9rU",
+        "GrpAROqws9k"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMItIjPp-Y2npZBIETX-hRtA_",
+      "title": "Portal",
+      "videoIds": [
+        "DckmaLdjF90",
+        "kLD0Q3XhcGw",
+        "dKnpQhev_QE"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIvhOKnog4Gve2AOMiLn9k7F",
+      "title": "PRAGMATA",
+      "videoIds": [
+        "1BRUPz7L8q8",
+        "K5wZW7WaqgA",
+        "Sw52F1-H-X0",
+        "rMwD9WtZfOQ"
+      ]
+    },
+    {
+      "id": "PLOnqmwNC6iNA",
+      "title": "Queen's Domain",
+      "videoIds": [
+        "s8VqJR1a7u4"
+      ]
+    },
+    {
+      "id": "PLLeYPlexqUq4",
+      "title": "Red Dead Redemption 2",
+      "videoIds": [
+        "qaakaeLRJ_g"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIuZM2rBSvVfjVxBpahFoLbT",
+      "title": "Resident Evil 4 Remake",
+      "videoIds": [
+        "-P0a2SO_8wk",
+        "CTr867U3dc8",
+        "DO64DxFz5oQ",
+        "D8PttoPzE-w",
+        "AEQ5JQUoO7U"
+      ]
+    },
+    {
+      "id": "PLRm1OrNRzT9k",
+      "title": "Resident Evil 7: Biohazard",
+      "videoIds": [
+        "1M48nmve3Mw",
+        "_9UmeN495hA"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIvMe_YCBY-idMFo0VBWTpJS",
+      "title": "RESIDENT EVIL 8: VILLAGE",
+      "videoIds": [
+        "1P6WIVAwm1w",
+        "IgfFGpxIB8k",
+        "GkA4NldDnNs"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIt75EqpdezyDeQ9Hi6dJYnF",
+      "title": "Resident Evil Requiem",
+      "videoIds": [
+        "j8EXZoeGAeY",
+        "WKXCJpOW6io"
+      ]
+    },
+    {
+      "id": "PLJID8O8Qd8yI",
+      "title": "ReStory: Chill Electronics Repairs",
+      "videoIds": [
+        "48dzRnHesyo",
+        "s8baLnJtnFA",
+        "lTzh5Da-iYU",
+        "d7HYOGgI_F8",
+        "y7aIfZdWJrA",
+        "eUgCBEECqqc",
+        "Vq1L4675XsM",
+        "ktydhO1pLPI",
+        "9DRmQBlp4qI",
+        "nOequnjHuEg",
+        "DlAeK2d_RSY",
+        "XBy3bGjG58g"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIunGFerkeyLWmkUHoyLImbV",
+      "title": "Retro Rewind - Video Store Simulator",
+      "videoIds": [
+        "vBNsZJS20MY"
+      ]
+    },
+    {
+      "id": "PLQfDGLxhWKt0",
+      "title": "Road 96",
+      "videoIds": [
+        "8wS-3GxreME",
+        "QNfmE-3A6BE",
+        "FaAPklr2-H0"
+      ]
+    },
+    {
+      "id": "PLOi9rJDY0Agc",
+      "title": "Satisfactory",
+      "videoIds": [
+        "TL17ih9zDk4"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIt78NYn7XnnmjA51RdVyoPx",
+      "title": "Sea of Stars",
+      "videoIds": [
+        "gaqIJrtFosE",
+        "gfthNOGvPQI",
+        "jJ3s6puj2S4",
+        "4F2cYE_JG1U",
+        "TBU4xtxtoE4",
+        "Kj4Aqrtkvp0",
+        "wk_BdUoIaFI",
+        "h4JAfRnLsh0",
+        "0cGKd1h9tCQ",
+        "KIQTnmtmmeg",
+        "aqkcJenERzM",
+        "lwmlXRS8Pqo",
+        "DU8NPSt2B_g",
+        "K3JayVCeyQM",
+        "Go-k6sI3DwM"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIv0pSgyI4Aa0vN8C3jRMJmp",
+      "title": "Slay The Princess",
+      "videoIds": [
+        "3xRPpyWMOk0"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIus7-VDwPVeH-9ztbi6EVFG",
+      "title": "Soma",
+      "videoIds": [
+        "9h7Bf9yLXOM"
+      ]
+    },
+    {
+      "id": "PLRH9sVN8xS90",
+      "title": "Steelrising",
+      "videoIds": [
+        "y7aIfZdWJrA",
+        "Vq1L4675XsM"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMItOp6kAFxeodOgNOWnXt2M3",
+      "title": "Stellar Blade",
+      "videoIds": [
+        "nw-BCIQALls",
+        "6Wsg6vcmSHc",
+        "4LNy98vtoa0",
+        "rFYBBL1FbL4",
+        "o_X7Mib_sRY",
+        "PVbmsE2vQf8"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMItb0S2RWxOk9lDcZM4exMrV",
+      "title": "The Elder Scrolls V: Skyrim",
+      "videoIds": [
+        "wHevV8xe22w",
+        "3IWDoIWLG5E",
+        "TOIgPqC8Q28",
+        "j5GdJPNy4MY",
+        "oURLBenGBRk"
+      ]
+    },
+    {
+      "id": "PLZwH36W71zyg",
+      "title": "The First Berserker: Khazan",
+      "videoIds": [
+        "ISDdM6by2xI",
+        "ZmlKd0fLy0I",
+        "FX4RVm8KQL8",
+        "TyxKUVnMfXo",
+        "4fdc11K516M"
+      ]
+    },
+    {
+      "id": "PLb0MToBQUiuA",
+      "title": "The Witch's Bakery",
+      "videoIds": [
+        "WvKtn_4I-1U",
+        "j3u4GBfBaf4",
+        "fnB71vqanWA",
+        "ZPB1kE3zfoU",
+        "b1wwmo_cN6s",
+        "3EZgH3ayEPE",
+        "TY4lrGs11kI",
+        "Z35ClwZE8Vs",
+        "7OzEjWzNolQ",
+        "POe49dkZ0ds"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIu6LlwwdTZ_w5F69h8VVEBC",
+      "title": "TO THE MOON",
+      "videoIds": [
+        "MAPx8EpJ3RU",
+        "yCNOmDy1Gko"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMItnwF_f9p9lyS7SOttjzO7S",
+      "title": "VAMOS DE JOGUINHOS 🩷",
+      "videoIds": [
+        "XNqdQqtGuNw",
+        "iap_VbPqyuI",
+        "9DRmQBlp4qI",
+        "OVNUyvImdiY",
+        "TL17ih9zDk4",
+        "OIEwQH5RjKw",
+        "NmNbkvtIarM",
+        "QPu76rxKwU0",
+        "IwLxMw0vn14",
+        "nwwuHizOEUM",
+        "nOequnjHuEg",
+        "kFO2WApsK0s",
+        "CuzFPOw0US0",
+        "lqQ43_ft-uk",
+        "DlAeK2d_RSY",
+        "9pP5o4miOJk",
+        "OSDdfmsllWI",
+        "cyZYjW_YhQA",
+        "UGHNkOUguh4",
+        "u89cclW34sI",
+        "l8nuT1cw3mU",
+        "C9-TPxCreWU",
+        "XBy3bGjG58g",
+        "5gTp4gbg2kA",
+        "vipYTUzwRCg",
+        "rCQ4oPhPbuE",
+        "Xwjj_jm0U28",
+        "ip60m10BjoQ",
+        "-uwblCCi3p8",
+        "Wwr3TAXMt8Y",
+        "4TIGJ5GFiDg",
+        "6-qe7QnClko",
+        "1M48nmve3Mw",
+        "FYi6D-aae34",
+        "6MxP5mS_AqA",
+        "yljoppC-64A",
+        "7yzeHzOnKkg",
+        "_9UmeN495hA",
+        "ISDdM6by2xI",
+        "7YBKBjJjA5g",
+        "RgIErjHzD8E",
+        "kzTcfoMYyvo",
+        "RxN_AEcDpKE",
+        "ZmlKd0fLy0I",
+        "Ik258f96kp4",
+        "Jy4C57HIEBw",
+        "FX4RVm8KQL8",
+        "TyxKUVnMfXo",
+        "8wS-3GxreME",
+        "DryTNOU57WI",
+        "4fdc11K516M",
+        "vlcaF4TtEss",
+        "DT-DyJFlJ1U",
+        "QNfmE-3A6BE",
+        "MY2O5zzL7V4",
+        "FaAPklr2-H0",
+        "PSBYEToSYuA",
+        "_mThlbaIA_w",
+        "372IkP7e-b4",
+        "3fbsXb0txzs",
+        "d6qk1h5_qD4",
+        "gy0kN_QHtjc",
+        "g7QcOOx5TN0",
+        "TlVrOkEQEFs",
+        "aldOKR0Cct4",
+        "YaySUh5zPq4",
+        "Mc7pRloEQzk",
+        "yvejWtxy3Co",
+        "kiuhy_KnSwY",
+        "m-HoQhIlEDs",
+        "eMeZBETJsAg",
+        "iIp6eql65UE",
+        "eUP8D-CGVxY",
+        "dT27CS9EqT4",
+        "lZwtnb8-x6w",
+        "RFrMbublAyE",
+        "DlBjN_v-LLo",
+        "KzPq6uCCeXQ",
+        "9HK_tTLDfsc",
+        "1Qs3rcShILg",
+        "7RuNP8PxhFs",
+        "cBFxoQ8Htq8",
+        "wZXUTCIItTc",
+        "uRycPFGida0",
+        "3nDu4ef67Pg",
+        "9woIHVVWruM",
+        "oeaU5UCXDFw",
+        "drhdyCq8vdA",
+        "6IQZHWP4Ft0",
+        "hPWHANtUIW0",
+        "L6XpDyHabc0",
+        "XpVLSPp8eT8",
+        "C4ZxQKmEsiU",
+        "BKz1WVhZAjk",
+        "2uTnWeItFIg",
+        "I_fywKB40T0",
+        "gaqIJrtFosE",
+        "cg-bdBbD1qs",
+        "0_UzhZ7W2OM",
+        "gfthNOGvPQI",
+        "DbO3sbsNDOU",
+        "vHKNPqC_qgM",
+        "jJ3s6puj2S4",
+        "7QW-N13btms",
+        "4F2cYE_JG1U",
+        "vmn7enQ2QfU",
+        "1BRUPz7L8q8",
+        "TBU4xtxtoE4",
+        "Kj4Aqrtkvp0",
+        "Ls4Y6wAsYAM",
+        "K5wZW7WaqgA",
+        "u4wG1Gv1B5o",
+        "8kzqqIM7CNQ",
+        "DckmaLdjF90",
+        "dtsZ2ln11T8",
+        "Sw52F1-H-X0",
+        "kLD0Q3XhcGw",
+        "rMwD9WtZfOQ",
+        "akGbQKgrDI8",
+        "wk_BdUoIaFI",
+        "dKnpQhev_QE",
+        "1ob1SzzX-84",
+        "YPXXJIKmQsI",
+        "-3C7jf-lZ1Q",
+        "h4JAfRnLsh0",
+        "J-870XFqc5k",
+        "MzJglQFkaWg",
+        "HZqg7APuJL0",
+        "0cGKd1h9tCQ",
+        "vBNsZJS20MY",
+        "Tkj7sJp9PbA",
+        "0DziPSU-5ug",
+        "4uhTJSU_2qw",
+        "KIQTnmtmmeg",
+        "u3XxIN2Rp0A",
+        "XUnSooHiCtw",
+        "0SD7PqsQBT0",
+        "4oEXGfQ4BAY",
+        "aqkcJenERzM",
+        "FciDebs8KF8",
+        "9h7Bf9yLXOM",
+        "JW_iR5ZiPgo",
+        "lwmlXRS8Pqo",
+        "rxyZM5x2utQ",
+        "_03dy7kiu_I",
+        "wxiAZxUghzE",
+        "DU8NPSt2B_g",
+        "j8EXZoeGAeY",
+        "WKXCJpOW6io",
+        "_BlQD7dlbAU",
+        "K3JayVCeyQM",
+        "gQHggjk4xuc",
+        "zCh_wDeiQAc",
+        "Rd2g0v7rJMM",
+        "Go-k6sI3DwM",
+        "meXEeVyxxsY",
+        "VyNfW2wx4N8",
+        "XRTW-ROhzI0",
+        "-P0a2SO_8wk",
+        "Ir0oJYgiBj4",
+        "UInz8O8xB1I",
+        "xbKKeC40JNw",
+        "CTr867U3dc8",
+        "F6FEs3HPgZc",
+        "mW5s9OelIcA",
+        "j6f18gRO9CQ",
+        "AcAxpxtXrBI",
+        "DTM38dag4gc",
+        "DO64DxFz5oQ",
+        "D8PttoPzE-w",
+        "GCzTl2o6NEs",
+        "yEAIDcBdKBk",
+        "FYetvGpeHiU",
+        "LwW2r0kcqA0",
+        "AEQ5JQUoO7U",
+        "wHevV8xe22w",
+        "nw-BCIQALls",
+        "6Wsg6vcmSHc",
+        "4LNy98vtoa0",
+        "3IWDoIWLG5E",
+        "TOIgPqC8Q28",
+        "rFYBBL1FbL4",
+        "o_X7Mib_sRY",
+        "j5GdJPNy4MY",
+        "oURLBenGBRk",
+        "PVbmsE2vQf8",
+        "hQtZV5IbGkc",
+        "nSlmMiueASU",
+        "Ys5Syoqda4w",
+        "8bIxDRjpMdc",
+        "obww_7LXjjM",
+        "hnhFXpYMlk8",
+        "-xgFA4Dsyos",
+        "ycVHtPI7rgk",
+        "ktydhO1pLPI",
+        "3krOYzofltw",
+        "_6WGHCNjDrA",
+        "Amu3Xx0gITM",
+        "eUgCBEECqqc",
+        "lBxc3p6nc7E",
+        "d7HYOGgI_F8",
+        "UnPlj7bnCIA",
+        "VZAYKsFL0L4",
+        "Lcs7h1Sj9dY",
+        "_WlA77COQHs",
+        "lTzh5Da-iYU",
+        "vEnckpJPxqw",
+        "POe49dkZ0ds",
+        "QidJmuOTtmw",
+        "e-tagkM5CHE",
+        "7OzEjWzNolQ",
+        "XAKwyKpQTsQ",
+        "kzGQOTruCCI",
+        "zeN3KMEMWn0",
+        "Z35ClwZE8Vs",
+        "fk2KLaDBfec",
+        "mFSHjUZHUjQ",
+        "C3ZHhrjsIkk",
+        "GrpAROqws9k",
+        "gR5tQKE-5n0",
+        "s8baLnJtnFA",
+        "WbtXaMK3FD0",
+        "bbeWbaIJ9rU",
+        "MK6tZ1rY8Tk",
+        "TY4lrGs11kI",
+        "TtKRjYsft3g",
+        "fT5m15kwoo4",
+        "1dMAUBnHRdU",
+        "BO8vvtFZ-GE",
+        "-T46SShzfNM",
+        "HEPx4MdlqKU",
+        "3EZgH3ayEPE",
+        "vJ-4IPM5xuc",
+        "tIjbDB5C5yI",
+        "IHC3VTTIwfk",
+        "b1wwmo_cN6s",
+        "Ey1oLQ9-uGM",
+        "-YmEv7-U0MM",
+        "8jpQkRvUnB4",
+        "PKI5YbHUbuA",
+        "ZPB1kE3zfoU",
+        "UUUklEepDJA",
+        "fnB71vqanWA",
+        "fEDgxCaj61M",
+        "IHYbG2qwRSA",
+        "eD2ISEvgU2E",
+        "mK2WXTDuV9o",
+        "j3u4GBfBaf4",
+        "evgQRvaW4v8",
+        "eSmAMfXMT5U",
+        "GFKw3VJgUR4",
+        "sLntr6EqnHk",
+        "yQ7ESlEZNeo",
+        "dg4hBomVRnU",
+        "QTyJbv-5Xzg",
+        "WvKtn_4I-1U",
+        "xH0o5D4UEFk",
+        "G6OfP6zN9ts",
+        "s8VqJR1a7u4",
+        "nfLQHRjCpn0",
+        "7XQXnF1irAI",
+        "ztS3XLmOeb0",
+        "jOpfuNW78ug",
+        "qaakaeLRJ_g",
+        "vp7zzzb3S3I",
+        "48dzRnHesyo",
+        "KeI6SNz7Jy4"
+      ]
+    },
+    {
+      "id": "PLGdKjS_coMIsu5esdNIQLKjgyOO33iVzu",
+      "title": "Viewfinder",
+      "videoIds": [
+        "XUnSooHiCtw"
+      ]
+    },
+    {
+      "id": "PLTo6ifcb3feM",
+      "title": "Warhammer: Vermintide 2",
+      "videoIds": [
+        "UnPlj7bnCIA",
+        "iap_VbPqyuI",
+        "9pP5o4miOJk",
+        "l8nuT1cw3mU",
+        "ip60m10BjoQ",
+        "yljoppC-64A"
+      ]
+    },
+    {
+      "id": "PLG59vPdzvbpI",
+      "title": "Witchspire",
+      "videoIds": [
+        "-uwblCCi3p8",
+        "FYi6D-aae34"
+      ]
+    }
+  ]
 }
