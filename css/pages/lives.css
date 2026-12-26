@@ -11,21 +11,17 @@
 .lives-panel { padding: 22px; display: grid; gap: 16px; min-width: 0; }
 .lives-panel-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
 .lives-panel-head h2 { margin: 0; color: var(--text-color); font-size: 1.25rem; font-weight: 900; overflow-wrap: anywhere; }
-.lives-tabs { min-width: min(100%, 260px); }
 
 .lives-toolbar { display: grid; grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr)) auto; gap: 10px; align-items: end; min-height: 74px; }
 .lives-field { display: grid; gap: 5px; min-width: 0; }
 .lives-label { color: var(--subtitle-color); font-size: .74rem; font-weight: 800; letter-spacing: .02em; text-transform: uppercase; }
 .lives-input { width: 100%; min-width: 0; min-height: 44px; padding: 0 12px; color: var(--text-color); background: var(--nav-bg); border: 1px solid var(--card-border); border-radius: 14px; font: inherit; font-size: 1rem; font-weight: 700; text-overflow: ellipsis; }
 .lives-input:focus { border-color: var(--primary-color); box-shadow: 0 0 0 3px var(--primary-soft); outline: none; }
-.lives-button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; color: var(--button-text); background: var(--button-bg); border: 0; border-radius: var(--radius-button, 999px); font: inherit; font-size: .9rem; font-weight: 800; text-align: center; text-decoration: none; cursor: pointer; }
-.lives-button:disabled { opacity: .55; cursor: default; }
-.lives-button:focus-visible, .lives-chip:focus-visible, .lives-card-title a:focus-visible { outline: 3px solid var(--primary-color); outline-offset: 2px; }
-.lives-button-quiet { color: var(--primary-text); background: var(--primary-soft); }
+/* Botões de texto e chips são os componentes compartilhados (.button em global.css, .chip em controls.css); aqui só tamanho e quebra. */
+.lives-action { min-height: 44px; padding: 8px 18px; font-size: .9rem; }
+.lives-action:disabled { opacity: .45; cursor: default; pointer-events: none; }
+.lives-card-title a:focus-visible { outline: 3px solid var(--primary-color); outline-offset: 2px; }
 @media (hover: hover) and (pointer: fine) {
-    .lives-button:not(:disabled):hover { background: var(--button-bg-hover); }
-    .lives-button-quiet:hover { background: var(--primary-soft); border-color: var(--primary-color); }
-    .lives-chip:not(.lives-chip-muted):hover { border-color: var(--primary-color); }
     .lives-card:hover { transform: translateY(-2px); border-color: var(--primary-color); }
     .lives-card-title a:hover { color: var(--primary-color); }
 }
@@ -33,7 +29,7 @@
 .lives-count { margin: 0; min-height: 1.3em; color: var(--subtitle-color); font-size: .86rem; font-weight: 700; }
 .lives-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
 .lives-card { position: relative; min-width: 0; display: grid; grid-template-rows: auto 1fr; overflow: hidden; border: 2px solid var(--card-border); border-radius: 20px; background: var(--card-bg); box-shadow: var(--shadow-card); transition: transform .2s ease, border-color .2s ease; }
-.lives-card-media { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--primary-soft); }
+.lives-card-media { position: relative; display: block; width: 100%; padding: 0; border: 0; cursor: pointer; aspect-ratio: 16 / 9; overflow: hidden; background: var(--primary-soft); }
 .lives-card-media img { width: 100%; height: 100%; display: block; object-fit: cover; }
 .lives-duration { position: absolute; right: 8px; bottom: 8px; padding: 2px 8px; color: #fff; background: rgba(0, 0, 0, .78); border-radius: 8px; font-size: .74rem; font-weight: 800; }
 .lives-card-body { min-width: 0; display: grid; align-content: start; gap: 8px; padding: 14px; }
@@ -41,10 +37,9 @@
 .lives-card-title a { color: inherit; text-decoration: none; }
 .lives-card-meta { margin: 0; color: var(--subtitle-color); font-size: .8rem; font-weight: 700; }
 .lives-chips { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
-.lives-chip { max-width: 100%; min-height: 32px; padding: 4px 11px; color: var(--primary-text); background: var(--primary-soft); border: 1px solid var(--card-border); border-radius: 999px; font: inherit; font-size: .76rem; font-weight: 800; line-height: 1.2; text-align: left; overflow-wrap: anywhere; cursor: pointer; }
-.lives-chip-muted { color: var(--subtitle-color); background: transparent; cursor: default; }
-.lives-grid-playlists { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
-.lives-card-playlist { grid-template-rows: 1fr; }
+.lives-chip { max-width: 100%; min-height: 32px; padding: 4px 12px; font-size: .78rem; line-height: 1.2; text-align: left; white-space: normal; overflow-wrap: anywhere; }
+.lives-chip-muted { display: inline-flex; align-items: center; min-height: 32px; padding: 4px 12px; color: var(--subtitle-color); border: 1px dashed var(--card-border); border-radius: 999px; font-size: .78rem; font-weight: 800; }
+.lives-grid-playlists { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
 .lives-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
 .lives-empty { margin: 0; padding: 24px 8px; color: var(--subtitle-color); font-weight: 700; text-align: center; }
 .lives-more { display: grid; justify-items: center; }
@@ -52,7 +47,7 @@
 .lives-legal h2 { margin: 0 0 6px; color: var(--text-color); font-size: 1rem; font-weight: 900; }
 .lives-legal p { margin: 0; color: var(--subtitle-color); font-size: .84rem; font-weight: 600; line-height: 1.6; }
 
-@media (max-width: 900px) { .lives-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lives-field-search, .lives-toolbar .lives-button { grid-column: 1 / -1; } }
+@media (max-width: 900px) { .lives-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lives-field-search, .lives-toolbar .lives-action { grid-column: 1 / -1; } }
 @media (max-width: 760px) { .lives-shell { width: min(100% - 24px, 1120px); margin-top: 20px; margin-bottom: 40px; } .lives-intro { padding: 24px; } .lives-intro h1 { font-size: 2.15rem; } .lives-panel { padding: 16px; } }
 @media (max-width: 480px) { .lives-field-wide { grid-column: 1 / -1; } .lives-grid, .lives-grid-playlists { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .lives-card { transition-duration: .01ms !important; } }

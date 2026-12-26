@@ -7,6 +7,15 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.7.1 — /lives/ no padrão visual do site
+
+- Botões de texto (**Ver as lives**, **Abrir no YouTube**, **Limpar filtros**, **Mostrar mais**) e os jogos de cada card passam a usar
+  os componentes compartilhados (`.button-primary`, `.button-outline`, `.chip`), o que corrige o contraste do botão "Abrir no
+  YouTube" nos dois temas. O alternador Lives/Playlists volta a ser o `.segmented` padrão (antes estava esticado e desalinhado).
+- Cada playlist ganha **capa**: a miniatura da live mais antiga dela (normalmente o "pt.1"), com o número de lives sobre a imagem;
+  clicar na capa abre a lista de lives da playlist.
+- `lives-page.test.mjs` cobre a capa e o uso dos componentes compartilhados. Cache-busters dos três arquivos da página: `?v=48.7.1`.
+
 ## V48.7.0 — Página /lives/ (catálogo de lives)
 
 - Nova página `/lives/`: todas as lives do canal (`lives-catalogo.json`), aba de **playlists** e filtros por jogo, playlist, ano e

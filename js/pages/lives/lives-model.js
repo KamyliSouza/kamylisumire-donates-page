@@ -103,7 +103,9 @@
                     for (const live of members) for (const id of live.games) counts.set(id, (counts.get(id) || 0) + 1);
                     ids = [...counts.entries()].sort((a, b) => b[1] - a[1]).map(([id]) => id);
                 }
-                return { id: playlist.id, title: playlist.title, search: normalizeText(playlist.title), videoIds: members.map(live => live.videoId), count: members.length, games: ids };
+                /* Capa: a live mais antiga da playlist (o "pt.1" costuma ser a melhor apresentação). */
+                const cover = members.reduce((oldest, live) => (!oldest || live.date < oldest.date ? live : oldest), null);
+                return { id: playlist.id, title: playlist.title, search: normalizeText(playlist.title), videoIds: members.map(live => live.videoId), count: members.length, games: ids, cover: cover ? cover.videoId : "" };
             })
             .filter(playlist => playlist.count > 0);
 

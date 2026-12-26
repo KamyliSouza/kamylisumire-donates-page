@@ -106,13 +106,13 @@
     function gameChips(ids) {
         const wrap = element("div", "lives-chips");
         if (!ids.length) {
-            wrap.append(element("span", "lives-chip lives-chip-muted", "Sem jogo definido"));
+            wrap.append(element("span", "lives-chip-muted", "Sem jogo definido"));
             return wrap;
         }
         for (const id of ids) {
             const game = state.data.games.get(id);
             if (!game) continue;
-            const button = element("button", "lives-chip", game.name);
+            const button = element("button", "chip lives-chip", game.name);
             button.type = "button";
             button.dataset.gameId = id;
             button.setAttribute("aria-label", `Filtrar por ${game.name}`);
@@ -160,21 +160,36 @@
 
     function playlistCard(playlist) {
         const item = element("li", "lives-card lives-card-playlist");
+        const cover = element("button", "lives-card-media");
+        cover.type = "button";
+        cover.dataset.playlistId = playlist.id;
+        cover.tabIndex = -1;
+        cover.setAttribute("aria-hidden", "true");
+        if (playlist.cover) {
+            const image = element("img");
+            image.src = `https://i.ytimg.com/vi/${encodeURIComponent(playlist.cover)}/mqdefault.jpg`;
+            image.alt = "";
+            image.width = 320;
+            image.height = 180;
+            image.loading = "lazy";
+            image.decoding = "async";
+            cover.append(image);
+        }
+        cover.append(element("span", "lives-duration", plural(playlist.count, "live", "lives")));
         const body = element("div", "lives-card-body");
         body.append(element("h3", "lives-card-title", playlist.title));
-        body.append(element("p", "lives-card-meta", plural(playlist.count, "live", "lives")));
         body.append(gameChips(playlist.games));
         const actions = element("div", "lives-actions");
-        const open = element("button", "lives-button", "Ver as lives");
+        const open = element("button", "button button-primary lives-action", "Ver as lives");
         open.type = "button";
         open.dataset.playlistId = playlist.id;
-        const youtube = element("a", "lives-button lives-button-quiet", "Abrir no YouTube");
+        const youtube = element("a", "button button-outline lives-action", "Abrir no YouTube");
         youtube.href = `https://www.youtube.com/playlist?list=${encodeURIComponent(playlist.id)}`;
         youtube.target = "_blank";
         youtube.rel = "noopener noreferrer";
         actions.append(open, youtube);
         body.append(actions);
-        item.append(body);
+        item.append(cover, body);
         return item;
     }
 

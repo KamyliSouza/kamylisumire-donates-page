@@ -75,6 +75,13 @@ test("modelo: playlist sem entrada manual herda os jogos das suas lives", () => 
   assert.deepEqual([...almas.games].sort(), [id("a1"), id("a2"), id("a3")].sort());
 });
 
+test("playlist: a capa é a live mais antiga da playlist", () => {
+  const data = model.build(catalog, null, jogos);
+  const byTitle = Object.fromEntries(data.playlists.map(p => [p.title, p.cover]));
+  assert.equal(byTitle.Hades, "DDDDDDDDDDD", "2025-03-01 é anterior a 2026-12-05");
+  assert.equal(byTitle.Almas, "BBBBBBBBBBB");
+});
+
 test("filtros: busca sem acento, jogo, playlist, ano e 'sem jogo'", () => {
   const data = model.build(catalog, null, jogos);
   const ids = filters => model.filterLives(data, filters).map(l => l.videoId);
@@ -145,4 +152,9 @@ test("CSS da página: sem :hover solto, campos com 1rem e nenhuma largura fixa q
   assert.match(/\.lives-input\s*\{[^}]*\}/.exec(css)[0], /font-size:\s*1rem/);
   assert.match(/\.lives-card-title\s*\{[^}]*\}/.exec(css)[0], /overflow-wrap:\s*anywhere/);
   assert.match(/\.lives-chip\s*\{[^}]*\}/.exec(css)[0], /max-width:\s*100%/);
+  assert.doesNotMatch(css, /\.lives-button/, "botões vêm do componente compartilhado .button");
+  assert.match(js, /"button button-primary lives-action"/);
+  assert.match(js, /"button button-outline lives-action"/);
+  assert.match(js, /"chip lives-chip"/);
+  assert.match(html, /class="segmented segmented-fill"/);
 });

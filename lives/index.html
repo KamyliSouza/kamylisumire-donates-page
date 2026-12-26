@@ -62,8 +62,8 @@
     <link rel="preload" as="script" href="../js/core/page-transitions.js?v=46.3">
     <link rel="preload" as="script" href="../js/core/sanitize.js?v=48.3.60">
     <link rel="preload" as="script" href="../js/core/footer.js?v=48.6.3">
-    <link rel="preload" as="script" href="../js/pages/lives/lives-model.js?v=48.7.0">
-    <link rel="preload" as="script" href="../js/pages/lives/lives.js?v=48.7.0">
+    <link rel="preload" as="script" href="../js/pages/lives/lives-model.js?v=48.7.1">
+    <link rel="preload" as="script" href="../js/pages/lives/lives.js?v=48.7.1">
     <link rel="preload" as="script" href="../js/core/loader.js?v=48.3.57">
     <link rel="preload" as="script" href="../js/core/favicon.js?v=48.3.77">
     <script>
@@ -319,7 +319,7 @@
     <link rel="stylesheet" href="../css/core/navbar.css?v=48.6.8">
     <link rel="stylesheet" href="../css/core/controls.css?v=48.6.7">
     <link rel="stylesheet" href="../css/core/socials.css?v=48.6.7">
-    <link rel="stylesheet" href="../css/pages/lives.css?v=48.7.0">
+    <link rel="stylesheet" href="../css/pages/lives.css?v=48.7.1">
     <link rel="stylesheet" href="../css/core/reading.css?v=48.6.7">
 
     <!-- Dados estruturados para mecanismos de busca -->
@@ -402,7 +402,7 @@
         <section class="glass-panel lives-panel" id="livesPanel" aria-labelledby="livesPanelTitle" hidden>
             <div class="lives-panel-head">
                 <h2 id="livesPanelTitle">Catálogo de lives</h2>
-                <div class="segmented segmented-fill lives-tabs" role="group" aria-label="Escolher a lista">
+                <div class="segmented segmented-fill" role="group" aria-label="Escolher a lista">
                     <button class="segmented-button" id="livesTabLives" type="button" aria-pressed="true">Lives</button>
                     <button class="segmented-button" id="livesTabPlaylists" type="button" aria-pressed="false">Playlists</button>
                 </div>
@@ -425,7 +425,7 @@
                     <span class="lives-label">Ano</span>
                     <select class="lives-input" id="livesYear"></select>
                 </label>
-                <button class="lives-button" id="livesClear" type="button">Limpar filtros</button>
+                <button class="button button-outline lives-action" id="livesClear" type="button">Limpar filtros</button>
             </form>
 
             <p class="lives-count" id="livesCount" role="status" aria-live="polite"></p>
@@ -433,7 +433,7 @@
             <ul class="lives-grid" id="livesGrid"></ul>
             <ul class="lives-grid lives-grid-playlists" id="livesPlaylists" hidden></ul>
             <p class="lives-empty" id="livesEmpty" hidden>Nada encontrado com esses filtros.</p>
-            <div class="lives-more"><button class="lives-button" id="livesMore" type="button" hidden>Mostrar mais</button></div>
+            <div class="lives-more"><button class="button button-outline lives-action" id="livesMore" type="button" hidden>Mostrar mais</button></div>
         </section>
 
         <aside class="glass-panel lives-legal" aria-labelledby="livesLegalTitle">
@@ -461,8 +461,8 @@
     <script src="../js/core/page-transitions.js?v=46.3"></script>
     <script src="../js/core/sanitize.js?v=48.3.60"></script>
     <script src="../js/core/footer.js?v=48.6.3"></script>
-    <script src="../js/pages/lives/lives-model.js?v=48.7.0"></script>
-    <script src="../js/pages/lives/lives.js?v=48.7.0"></script>
+    <script src="../js/pages/lives/lives-model.js?v=48.7.1"></script>
+    <script src="../js/pages/lives/lives.js?v=48.7.1"></script>
     <script src="../js/core/loader.js?v=48.3.57"></script>
     <script src="../js/core/favicon.js?v=48.3.77"></script>
 </body>

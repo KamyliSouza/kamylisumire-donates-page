@@ -334,7 +334,8 @@ da navbar abre `/lives/` (`navbar.json` → `lives.url: "/lives/"`, espelhado no
   (lista vazia = "sem jogo"), senão a sugestão do catálogo; IDs que saíram do Trello são descartados. Playlist sem entrada manual
   herda os jogos das suas lives; um jogo pode estar em várias playlists. `lives.js` só desenha (textContent, sem innerHTML).
 - Duas listas: **Lives** (busca por título sem acento, filtros de jogo, playlist e ano, "Mostrar mais" de 24 em 24) e **Playlists**
-  (jogos de cada playlist; "Ver as lives" abre a lista filtrada). Os filtros ficam na URL (`?jogo=`, `?playlist=`, `?ano=`, `?q=`,
+  (jogos de cada playlist; "Ver as lives" abre a lista filtrada; a capa é a miniatura da live mais antiga da playlist). Botões e chips usam
+  os componentes compartilhados (`.button-primary`, `.button-outline`, `.chip`, `.segmented`). Os filtros ficam na URL (`?jogo=`, `?playlist=`, `?ano=`, `?q=`,
   `?aba=playlists`), então um link pode apontar para um jogo.
 - Vídeos abrem no YouTube em outra aba (`rel="noopener noreferrer"`); sem player, iframe ou chamada à API no navegador. Miniaturas:
   `https://i.ytimg.com/vi/<id>/mqdefault.jpg`.
