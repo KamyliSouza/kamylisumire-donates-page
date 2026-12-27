@@ -89,6 +89,21 @@
         fillSelect(els.year, [["", "Todos os anos"]].concat(data.years.map(year => [year, year])), state.year);
         state.year = els.year.value;
         els.search.value = state.query;
+        syncDropdowns();
+    }
+
+    /* Seletores no padrão do site (js/core/dropdown.js); sem o script, os <select> nativos continuam funcionando. */
+    const dropdowns = [];
+    function setupDropdowns() {
+        const dropdownApi = window.KamyliDropdown;
+        if (!dropdownApi) return;
+        for (const select of [els.game, els.playlist, els.year]) {
+            const handle = dropdownApi.enhance(select, { labelId: select.getAttribute("aria-labelledby") || "" });
+            if (handle) dropdowns.push(handle);
+        }
+    }
+    function syncDropdowns() {
+        for (const handle of dropdowns) handle.refresh();
     }
 
     function setTab(tab) {
@@ -252,6 +267,7 @@
             if (chip) {
                 state.gameId = chip.dataset.gameId;
                 els.game.value = state.gameId;
+                syncDropdowns();
                 setTab("lives");
                 resetPaging();
                 render();
@@ -262,6 +278,7 @@
             if (open) {
                 state.playlistId = open.dataset.playlistId;
                 els.playlist.value = state.playlistId;
+                syncDropdowns();
                 setTab("lives");
                 resetPaging();
                 render();
@@ -286,6 +303,7 @@
             }
             readUrl();
             fillControls();
+            setupDropdowns();
             bind();
             setTab(state.tab);
             render();

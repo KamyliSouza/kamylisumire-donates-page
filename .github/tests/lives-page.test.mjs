@@ -114,10 +114,11 @@ test("página: todo id usado pelo lives.js existe no HTML e a ordem dos scripts 
   const used = [...js.matchAll(/\$\("([A-Za-z]+)"\)/g)].map(m => m[1]);
   assert.ok(used.length >= 15);
   for (const name of used) assert.match(html, new RegExp(`id="${name}"`), `#${name} ausente em lives/index.html`);
-  const model = html.indexOf("lives/lives-model.js?v=");
+  const dropdown = html.indexOf("core/dropdown.js?v=", html.indexOf('<script src="../js/core/footer.js'));
+  const model = html.indexOf("lives/lives-model.js?v=", dropdown);
   const page = html.indexOf("lives/lives.js?v=", model);
   const loader = html.indexOf('<script src="../js/core/loader.js');
-  assert.ok(model > 0 && page > model && loader > page, "modelo, página e depois o loader");
+  assert.ok(dropdown > 0 && model > dropdown && page > model && loader > page, "seletor, modelo, página e depois o loader");
   assert.match(html, /<a class="skip-link" href="#livesPage">/);
   assert.match(html, /<link rel="canonical" href="https:\/\/kamylisumire\.com\/lives\/">/);
   assert.match(html, /id="livesStatus"[^>]*data-state="loading"/, "aviso de carregando reserva a altura da tela (sem pulo)");
@@ -157,4 +158,25 @@ test("CSS da página: sem :hover solto, campos com 1rem e nenhuma largura fixa q
   assert.match(js, /"button button-outline lives-action"/);
   assert.match(js, /"chip lives-chip"/);
   assert.match(html, /class="segmented segmented-fill"/);
+});
+
+test("seletor padrão: Jogo/Playlist/Ano usam KamyliDropdown e atualizam após mudar valor por código", () => {
+  const dropdownJs = read("js/core/dropdown.js");
+  const controls = read("css/core/controls.css");
+  for (const id of ["livesGame", "livesPlaylist", "livesYear"]) {
+    assert.match(html, new RegExp(`<select class="lives-input" id="${id}" aria-labelledby="${id}Label">`));
+    assert.match(html, new RegExp(`id="${id}Label"`));
+  }
+  assert.match(js, /KamyliDropdown/);
+  assert.ok((js.match(/syncDropdowns\(\)/g) || []).length >= 4, "refresh após preencher e após definir valor por código");
+  for (const token of ['aria-haspopup", "listbox"', 'role", "listbox"', 'role", "option"', "aria-selected", "ArrowDown", "Escape", "Home", "End", "is-portaled", 'new Event("change", { bubbles: true })']) {
+    assert.ok(dropdownJs.includes(token), `dropdown.js sem ${token}`);
+  }
+  assert.doesNotMatch(dropdownJs, /innerHTML|insertAdjacentHTML|outerHTML/);
+  for (const selector of [".dropdown-toggle", ".dropdown-menu", ".dropdown-menu.is-portaled", ".dropdown-option", '.dropdown-option[aria-selected="true"]']) {
+    assert.ok(controls.includes(selector), `controls.css sem ${selector}`);
+  }
+  assert.match(controls, /\.dropdown-menu \{[^}]*overflow-y: auto/);
+  assert.match(controls, /\.dropdown-toggle \{[^}]*font-size: 1rem/);
+  assert.match(controls, /\.dropdown-menu\.is-portaled \{[^}]*font-size: 1rem/);
 });

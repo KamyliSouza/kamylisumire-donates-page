@@ -7,6 +7,14 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.7.2 — Seletor padrão (.dropdown)
+
+- Novo componente compartilhado `js/core/dropdown.js` + `.dropdown*` em `css/core/controls.css`, com o visual do "Buscar em" de Artes e Blog
+  (menu em vidro levado ao `<body>`, opção atual em pílula com ✓, teclado, busca por digitação, abre para cima se faltar espaço).
+- Melhoria progressiva: o `<select>` continua no HTML como fonte do valor (oculto quando o script roda) e recebe `change`.
+- `/lives/`: Jogo, Playlist e Ano usam o seletor padrão. Artes e Blog seguem com a versão própria.
+- `controls.css` passa a `?v=48.7.2` em todas as páginas.
+
 ## V48.7.1 — /lives/ no padrão visual do site
 
 - Botões de texto (**Ver as lives**, **Abrir no YouTube**, **Limpar filtros**, **Mostrar mais**) e os jogos de cada card passam a usar

@@ -106,6 +106,7 @@ layout; aparência, estados e tamanho ficam no componente. Não crie classes de 
 | Componente | Uso | Medidas | Estado ativo |
 | --- | --- | --- | --- |
 | `.chip` (`.chip-compact` para números) | filtros, abas, paginação | 40 px, cápsula, peso 800 | `aria-pressed`, `aria-selected`, `aria-current="page"`, `.is-active` ou `.active`: preenchido com `--button-bg` |
+| `.dropdown` (`KamyliDropdown.enhance(select)`, `js/core/dropdown.js`) | escolher um valor em uma lista (Jogo, Playlist, Ano) | 44 px, cápsula de 14 px; menu portado ao `<body>` | `aria-expanded`, opção atual com `aria-selected` (pílula + ✓) |
 | `.segmented` + `.segmented-button` (`.segmented-fill` ocupa a largura no celular) | alternar modo ou plataforma (Padrão/Compacto, Twitch/YouTube) | contêiner de 40 px; opções de 40 px no celular | `aria-pressed` ou `aria-selected` |
 | `.icon-button` | setas de carrossel, filtros e paginação | 40 px (44 px no celular ou com toque), círculo | só hover/foco com `--primary-soft`; `disabled` a 40% |
 | `.button-donate` (`-sm`, `-lg`, `-outline`) | apoio, sempre | `-sm` 40 px (Navbar), padrão 48 px (Home, menu mobile), `-lg` 66 px (Doações), raio 16 px | hover/foco com `--button-bg-hover` |
