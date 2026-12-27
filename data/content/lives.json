@@ -8,6 +8,11 @@
   "maxItems": 10,
   "videos": [
     {
+      "videoId": "bw86R8vyxwI",
+      "title": "Chegando no TERCEIRO ATO! 🎲 - Baldur's Gate III - pt.15 【Kamyli Sumire】",
+      "date": "2026-12-26"
+    },
+    {
       "videoId": "KeI6SNz7Jy4",
       "title": "OLHA O RATO! Mas Esse Não é Borrachudo...🐭 - Tails of Iron - pt.1【Kamyli Sumire】",
       "date": "2026-12-25"
@@ -76,11 +81,6 @@
       "videoId": "dg4hBomVRnU",
       "title": "O Retorno dos Que Não Se Foram! - Baldur's Gate III - pt.13 【Kamyli Sumire】",
       "date": "2026-12-12"
-    },
-    {
-      "videoId": "yQ7ESlEZNeo",
-      "title": "Não Virou Outro JOGO?! 🍪 -  Hollow Knight: Silksong – Sea of Sorrow - pt.2 【Kamyli Sumire】",
-      "date": "2026-12-11"
     }
   ]
 }
