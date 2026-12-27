@@ -1,8 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T18:08:13.572Z",
+  "updatedAt": "2026-12-27T06:32:38.938Z",
   "channelId": "UCkhjq3nJqlv5GrBgNRwIBFw",
   "lives": [
+    {
+      "videoId": "bw86R8vyxwI",
+      "title": "Chegando no TERCEIRO ATO! 🎲 - Baldur's Gate III - pt.15 【Kamyli Sumire】",
+      "date": "2026-12-26",
+      "seconds": 14439,
+      "games": [
+        "6a45076724ceaca4cb34ad3a"
+      ]
+    },
     {
       "videoId": "KeI6SNz7Jy4",
       "title": "OLHA O RATO! Mas Esse Não é Borrachudo...🐭 - Tails of Iron - pt.1【Kamyli Sumire】",
@@ -3646,6 +3655,7 @@
       "id": "PLDUCSi7b6VE8",
       "title": "Baldur's Gate III",
       "videoIds": [
+        "bw86R8vyxwI",
         "7XQXnF1irAI",
         "dg4hBomVRnU",
         "tIjbDB5C5yI",
@@ -4718,7 +4728,8 @@
         "qaakaeLRJ_g",
         "vp7zzzb3S3I",
         "48dzRnHesyo",
-        "KeI6SNz7Jy4"
+        "KeI6SNz7Jy4",
+        "bw86R8vyxwI"
       ]
     },
     {
