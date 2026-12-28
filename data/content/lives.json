@@ -8,6 +8,11 @@
   "maxItems": 10,
   "videos": [
     {
+      "videoId": "lOa2ATB80b0",
+      "title": "Aquele Que a Epic Nunca Vai Dar de Graça 🐎 - Red Dead Redemption 2 - pt.2 【Kamyli Sumire】",
+      "date": "2026-12-27"
+    },
+    {
       "videoId": "bw86R8vyxwI",
       "title": "Chegando no TERCEIRO ATO! 🎲 - Baldur's Gate III - pt.15 【Kamyli Sumire】",
       "date": "2026-12-26"
@@ -76,11 +81,6 @@
       "videoId": "QTyJbv-5Xzg",
       "title": "Androides Também CHORAM? - NieR:Automata - pt.4 【Kamyli Sumire】",
       "date": "2026-12-13"
-    },
-    {
-      "videoId": "dg4hBomVRnU",
-      "title": "O Retorno dos Que Não Se Foram! - Baldur's Gate III - pt.13 【Kamyli Sumire】",
-      "date": "2026-12-12"
     }
   ]
 }
