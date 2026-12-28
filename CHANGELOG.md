@@ -7,6 +7,11 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.7.4 — /lives/: cards em vidro e contador junto aos filtros
+
+- Os cards de lives e playlists usam `--card-bg` com blur (`--blur-card`), como o `.glass-panel`, e seguem a opção de blur do site.
+- O contador ("406 lives, mostrando 24.") passou para dentro do bloco de busca e filtros, onde há contraste.
+
 ## V48.7.3 — /lives/ no layout de Artes e Blog; menu translúcido
 
 - `/lives/`: bloco de vidro separado com abas, busca e filtros (Jogo, Playlist, Ano em campos de cápsula com rótulo ao lado, **Limpar filtros**), e os resultados abaixo, sem moldura; mesmo desenho de Artes e Blog, com o blur seguindo a opção do site.

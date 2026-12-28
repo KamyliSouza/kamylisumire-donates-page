@@ -3134,7 +3134,7 @@ def validate_architecture() -> None:
         "artes/index.html": ("css/core/variables.css?v=48.3.58",),
         "jogos/index.html": ("css/core/variables.css?v=48.3.58",),
         "agenda/index.html": ("css/core/variables.css?v=48.3.58",),
-        "lives/index.html": ("css/core/variables.css?v=48.3.58", "css/pages/lives.css?v=48.7.3"),
+        "lives/index.html": ("css/core/variables.css?v=48.3.58", "css/pages/lives.css?v=48.7.4"),
         "privacidade/index.html": (
             "css/core/variables.css?v=48.3.58",
             "css/pages/privacidade.css?v=48.3.7",
