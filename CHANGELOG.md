@@ -7,6 +7,10 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.7.5 — /lives/: "Mostrar mais" preenchido
+
+- O botão **Mostrar mais** passa de `.button-outline` (transparente, sem contraste sobre o fundo da página) para `.button-primary`, o botão preenchido do site.
+
 ## V48.7.4 — /lives/: cards em vidro e contador junto aos filtros
 
 - Os cards de lives e playlists usam `--card-bg` com blur (`--blur-card`), como o `.glass-panel`, e seguem a opção de blur do site.

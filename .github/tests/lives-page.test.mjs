@@ -158,6 +158,7 @@ test("CSS da página: sem :hover solto, campos com 1rem e nenhuma largura fixa q
   assert.match(js, /"button button-outline lives-action"/);
   assert.match(js, /"chip lives-chip"/);
   assert.match(html, /class="segmented segmented-fill"/);
+  assert.match(html, /class="button button-primary lives-action" id="livesMore"/, "Mostrar mais é o botão preenchido, não o transparente");
 });
 
 test("seletor padrão: Jogo/Playlist/Ano usam KamyliDropdown e atualizam após mudar valor por código", () => {
