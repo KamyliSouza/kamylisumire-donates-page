@@ -2548,8 +2548,8 @@ def validate_architecture() -> None:
     for rel in ("index.html", "404.html", "agenda/index.html", "lives/index.html", "artes/index.html", "blog/index.html",
                 "doacoes/index.html", "jogos/index.html", "privacidade/index.html", "uso-de-ia/index.html"):
         html = read_text(rel)
-        if "css/core/controls.css?v=48.7.2" not in html:
-            error(f"{rel}: css/core/controls.css?v=48.7.2 ausente.")
+        if "css/core/controls.css?v=48.7.3" not in html:
+            error(f"{rel}: css/core/controls.css?v=48.7.3 ausente.")
         elif html.index("css/core/controls.css") > html.index("css/pages/") if "css/pages/" in html else False:
             error(f"{rel}: controls.css deve carregar antes do CSS da página.")
 
@@ -3134,7 +3134,7 @@ def validate_architecture() -> None:
         "artes/index.html": ("css/core/variables.css?v=48.3.58",),
         "jogos/index.html": ("css/core/variables.css?v=48.3.58",),
         "agenda/index.html": ("css/core/variables.css?v=48.3.58",),
-        "lives/index.html": ("css/core/variables.css?v=48.3.58", "css/pages/lives.css?v=48.7.1"),
+        "lives/index.html": ("css/core/variables.css?v=48.3.58", "css/pages/lives.css?v=48.7.3"),
         "privacidade/index.html": (
             "css/core/variables.css?v=48.3.58",
             "css/pages/privacidade.css?v=48.3.7",

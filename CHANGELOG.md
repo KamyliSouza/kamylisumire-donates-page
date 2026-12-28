@@ -7,6 +7,11 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.7.3 — /lives/ no layout de Artes e Blog; menu translúcido
+
+- `/lives/`: bloco de vidro separado com abas, busca e filtros (Jogo, Playlist, Ano em campos de cápsula com rótulo ao lado, **Limpar filtros**), e os resultados abaixo, sem moldura; mesmo desenho de Artes e Blog, com o blur seguindo a opção do site.
+- Seletor padrão: novo `.dropdown-field` em `controls.css`; o menu volta a ser translúcido com blur (`:root[data-blur="off"]` usa `--card-bg`, sem blur) e se alinha à largura do campo.
+
 ## V48.7.2 — Seletor padrão (.dropdown)
 
 - Novo componente compartilhado `js/core/dropdown.js` + `.dropdown*` em `css/core/controls.css`, com o visual do "Buscar em" de Artes e Blog

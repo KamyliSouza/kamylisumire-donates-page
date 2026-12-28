@@ -60,7 +60,7 @@
 
         function position() {
             if (!isOpen()) return;
-            const rect = toggle.getBoundingClientRect();
+            const rect = (root.closest(".dropdown-field") || toggle).getBoundingClientRect();
             const viewportWidth = document.documentElement.clientWidth || window.innerWidth;
             const viewportHeight = document.documentElement.clientHeight || window.innerHeight;
             const width = Math.min(Math.max(rect.width, 260), Math.max(160, viewportWidth - MARGIN * 2));

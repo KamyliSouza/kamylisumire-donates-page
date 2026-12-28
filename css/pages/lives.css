@@ -8,15 +8,18 @@
 /* Enquanto carrega, o aviso ocupa a altura de uma tela: o painel e o rodapé não pulam depois (mesma regra da Agenda e de Jogos). */
 .lives-state[data-state="loading"]:not([hidden]) { display: grid; place-items: center; min-height: 100vh; min-height: 100svh; }
 
-.lives-panel { padding: 22px; display: grid; gap: 16px; min-width: 0; }
-.lives-panel-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
-.lives-panel-head h2 { margin: 0; color: var(--text-color); font-size: 1.25rem; font-weight: 900; overflow-wrap: anywhere; }
-
-.lives-toolbar { display: grid; grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr)) auto; gap: 10px; align-items: end; min-height: 74px; }
-.lives-field { display: grid; gap: 5px; min-width: 0; }
-.lives-label { color: var(--subtitle-color); font-size: .74rem; font-weight: 800; letter-spacing: .02em; text-transform: uppercase; }
-.lives-input { width: 100%; min-width: 0; min-height: 44px; padding: 0 12px; color: var(--text-color); background: var(--nav-bg); border: 1px solid var(--card-border); border-radius: 14px; font: inherit; font-size: 1rem; font-weight: 700; text-overflow: ellipsis; }
-.lives-input:focus { border-color: var(--primary-color); box-shadow: 0 0 0 3px var(--primary-soft); outline: none; }
+/* Bloco de busca e filtros: mesmo desenho de Artes e Blog (vidro separado dos resultados, campos em cápsula). */
+.lives-panel { display: grid; gap: 16px; min-width: 0; }
+.lives-tools { position: relative; z-index: 40; isolation: isolate; display: grid; gap: 12px; min-width: 0; max-width: 100%; padding: 14px; overflow: visible; background-color: transparent; border-color: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.lives-tools::before { content: ""; position: absolute; inset: -2px; z-index: -1; border: 2px solid var(--card-border); border-radius: var(--radius-card); background: var(--card-bg); background: color-mix(in srgb, var(--card-bg) 72%, transparent); backdrop-filter: blur(var(--blur-card)); -webkit-backdrop-filter: blur(var(--blur-card)); pointer-events: none; }
+:root[data-blur="off"] .lives-tools::before { background: var(--card-bg); backdrop-filter: none; -webkit-backdrop-filter: none; }
+.lives-tools-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; min-width: 0; }
+.lives-tools-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; min-width: 0; }
+.lives-tools-filters .lives-field { flex: 1 1 200px; min-width: 0; }
+.lives-tools-filters .lives-field-wide { flex: 2 1 280px; }
+.lives-input { width: 100%; min-width: 0; min-height: 44px; padding: 10px 14px; color: var(--text-color); background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 14px; font: inherit; font-size: 1rem; font-weight: 700; outline: none; }
+.lives-input:focus { border-color: var(--primary-color); box-shadow: 0 0 0 3px var(--primary-soft); }
+.lives-search { flex: 1 1 280px; width: min(360px, 100%); max-width: 360px; margin-left: auto; }
 /* Botões de texto e chips são os componentes compartilhados (.button em global.css, .chip em controls.css); aqui só tamanho e quebra. */
 .lives-action { min-height: 44px; padding: 8px 18px; font-size: .9rem; }
 .lives-action:disabled { opacity: .45; cursor: default; pointer-events: none; }
@@ -41,13 +44,12 @@
 .lives-chip-muted { display: inline-flex; align-items: center; min-height: 32px; padding: 4px 12px; color: var(--subtitle-color); border: 1px dashed var(--card-border); border-radius: 999px; font-size: .78rem; font-weight: 800; }
 .lives-grid-playlists { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
 .lives-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
-.lives-empty { margin: 0; padding: 24px 8px; color: var(--subtitle-color); font-weight: 700; text-align: center; }
+.lives-empty { margin: 0; padding: 24px; color: var(--subtitle-color); font-weight: 700; text-align: center; }
 .lives-more { display: grid; justify-items: center; }
 .lives-legal { padding: 22px 24px; }
 .lives-legal h2 { margin: 0 0 6px; color: var(--text-color); font-size: 1rem; font-weight: 900; }
 .lives-legal p { margin: 0; color: var(--subtitle-color); font-size: .84rem; font-weight: 600; line-height: 1.6; }
 
-@media (max-width: 900px) { .lives-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lives-field-search, .lives-toolbar .lives-action { grid-column: 1 / -1; } }
-@media (max-width: 760px) { .lives-shell { width: min(100% - 24px, 1120px); margin-top: 20px; margin-bottom: 40px; } .lives-intro { padding: 24px; } .lives-intro h1 { font-size: 2.15rem; } .lives-panel { padding: 16px; } }
-@media (max-width: 480px) { .lives-field-wide { grid-column: 1 / -1; } .lives-grid, .lives-grid-playlists { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 760px) { .lives-shell { width: min(100% - 24px, 1120px); margin-top: 20px; margin-bottom: 40px; } .lives-intro { padding: 24px; } .lives-intro h1 { font-size: 2.15rem; } .lives-tools { padding: 12px; } .lives-tools-top { align-items: stretch; } .lives-tools-top .segmented { width: 100%; } .lives-search { flex: 1 1 100%; width: 100%; max-width: none; margin-left: 0; } .lives-tools-filters .lives-field, .lives-tools-filters .lives-field-wide { flex: 1 1 100%; } .lives-tools-filters .lives-action { flex: 1 1 100%; } }
+@media (max-width: 480px) { .lives-grid, .lives-grid-playlists { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .lives-card { transition-duration: .01ms !important; } }

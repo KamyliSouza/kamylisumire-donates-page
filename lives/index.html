@@ -62,9 +62,9 @@
     <link rel="preload" as="script" href="../js/core/page-transitions.js?v=46.3">
     <link rel="preload" as="script" href="../js/core/sanitize.js?v=48.3.60">
     <link rel="preload" as="script" href="../js/core/footer.js?v=48.6.3">
-    <link rel="preload" as="script" href="../js/core/dropdown.js?v=48.7.2">
+    <link rel="preload" as="script" href="../js/core/dropdown.js?v=48.7.3">
     <link rel="preload" as="script" href="../js/pages/lives/lives-model.js?v=48.7.1">
-    <link rel="preload" as="script" href="../js/pages/lives/lives.js?v=48.7.2">
+    <link rel="preload" as="script" href="../js/pages/lives/lives.js?v=48.7.3">
     <link rel="preload" as="script" href="../js/core/loader.js?v=48.3.57">
     <link rel="preload" as="script" href="../js/core/favicon.js?v=48.3.77">
     <script>
@@ -318,9 +318,9 @@
     <link rel="stylesheet" href="../css/core/variables.css?v=48.3.58">
     <link rel="stylesheet" href="../css/core/global.css?v=48.6.8">
     <link rel="stylesheet" href="../css/core/navbar.css?v=48.6.8">
-    <link rel="stylesheet" href="../css/core/controls.css?v=48.7.2">
+    <link rel="stylesheet" href="../css/core/controls.css?v=48.7.3">
     <link rel="stylesheet" href="../css/core/socials.css?v=48.6.7">
-    <link rel="stylesheet" href="../css/pages/lives.css?v=48.7.1">
+    <link rel="stylesheet" href="../css/pages/lives.css?v=48.7.3">
     <link rel="stylesheet" href="../css/core/reading.css?v=48.6.7">
 
     <!-- Dados estruturados para mecanismos de busca -->
@@ -400,42 +400,39 @@
 
         <p class="glass-panel lives-state" id="livesStatus" role="status" data-state="loading">Carregando lives...</p>
 
-        <section class="glass-panel lives-panel" id="livesPanel" aria-labelledby="livesPanelTitle" hidden>
-            <div class="lives-panel-head">
-                <h2 id="livesPanelTitle">Catálogo de lives</h2>
-                <div class="segmented segmented-fill" role="group" aria-label="Escolher a lista">
-                    <button class="segmented-button" id="livesTabLives" type="button" aria-pressed="true">Lives</button>
-                    <button class="segmented-button" id="livesTabPlaylists" type="button" aria-pressed="false">Playlists</button>
+        <div class="lives-panel" id="livesPanel" hidden>
+            <form class="glass-panel lives-tools" id="livesToolbar" role="search" aria-label="Busca e filtros das lives" novalidate>
+                <div class="lives-tools-top">
+                    <div class="segmented segmented-fill" role="group" aria-label="Escolher a lista">
+                        <button class="segmented-button" id="livesTabLives" type="button" aria-pressed="true">Lives</button>
+                        <button class="segmented-button" id="livesTabPlaylists" type="button" aria-pressed="false">Playlists</button>
+                    </div>
+                    <input class="lives-input lives-search" id="livesSearch" type="search" placeholder="Buscar lives ou playlists..." aria-label="Buscar por título da live ou da playlist" autocomplete="off" enterkeyhint="search" spellcheck="false">
                 </div>
-            </div>
-
-            <form class="lives-toolbar" id="livesToolbar" role="search" aria-label="Filtrar lives" novalidate>
-                <label class="lives-field lives-field-search">
-                    <span class="lives-label">Buscar</span>
-                    <input class="lives-input" id="livesSearch" type="search" placeholder="Título da live ou da playlist" autocomplete="off" enterkeyhint="search" spellcheck="false">
-                </label>
-                <div class="lives-field lives-field-wide">
-                    <span class="lives-label" id="livesGameLabel">Jogo</span>
-                    <select class="lives-input" id="livesGame" aria-labelledby="livesGameLabel"></select>
+                <div class="lives-tools-filters">
+                    <div class="dropdown-field lives-field lives-field-wide">
+                        <span class="dropdown-field-label" id="livesGameLabel">Jogo</span>
+                        <select class="lives-input" id="livesGame" aria-labelledby="livesGameLabel"></select>
+                    </div>
+                    <div class="dropdown-field lives-field" id="livesPlaylistField">
+                        <span class="dropdown-field-label" id="livesPlaylistLabel">Playlist</span>
+                        <select class="lives-input" id="livesPlaylist" aria-labelledby="livesPlaylistLabel"></select>
+                    </div>
+                    <div class="dropdown-field lives-field" id="livesYearField">
+                        <span class="dropdown-field-label" id="livesYearLabel">Ano</span>
+                        <select class="lives-input" id="livesYear" aria-labelledby="livesYearLabel"></select>
+                    </div>
+                    <button class="button button-outline lives-action" id="livesClear" type="button">Limpar filtros</button>
                 </div>
-                <div class="lives-field" id="livesPlaylistField">
-                    <span class="lives-label" id="livesPlaylistLabel">Playlist</span>
-                    <select class="lives-input" id="livesPlaylist" aria-labelledby="livesPlaylistLabel"></select>
-                </div>
-                <div class="lives-field" id="livesYearField">
-                    <span class="lives-label" id="livesYearLabel">Ano</span>
-                    <select class="lives-input" id="livesYear" aria-labelledby="livesYearLabel"></select>
-                </div>
-                <button class="button button-outline lives-action" id="livesClear" type="button">Limpar filtros</button>
             </form>
 
             <p class="lives-count" id="livesCount" role="status" aria-live="polite"></p>
 
             <ul class="lives-grid" id="livesGrid"></ul>
             <ul class="lives-grid lives-grid-playlists" id="livesPlaylists" hidden></ul>
-            <p class="lives-empty" id="livesEmpty" hidden>Nada encontrado com esses filtros.</p>
+            <p class="glass-panel lives-empty" id="livesEmpty" hidden>Nada encontrado com esses filtros.</p>
             <div class="lives-more"><button class="button button-outline lives-action" id="livesMore" type="button" hidden>Mostrar mais</button></div>
-        </section>
+        </div>
 
         <aside class="glass-panel lives-legal" aria-labelledby="livesLegalTitle">
             <h2 id="livesLegalTitle">Sobre este catálogo</h2>
@@ -462,9 +459,9 @@
     <script src="../js/core/page-transitions.js?v=46.3"></script>
     <script src="../js/core/sanitize.js?v=48.3.60"></script>
     <script src="../js/core/footer.js?v=48.6.3"></script>
-    <script src="../js/core/dropdown.js?v=48.7.2"></script>
+    <script src="../js/core/dropdown.js?v=48.7.3"></script>
     <script src="../js/pages/lives/lives-model.js?v=48.7.1"></script>
-    <script src="../js/pages/lives/lives.js?v=48.7.2"></script>
+    <script src="../js/pages/lives/lives.js?v=48.7.3"></script>
     <script src="../js/core/loader.js?v=48.3.57"></script>
     <script src="../js/core/favicon.js?v=48.3.77"></script>
 </body>
