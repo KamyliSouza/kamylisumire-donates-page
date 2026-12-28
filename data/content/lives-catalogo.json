@@ -1,8 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T06:32:38.938Z",
+  "updatedAt": "2026-12-28T07:22:36.322Z",
   "channelId": "UCkhjq3nJqlv5GrBgNRwIBFw",
   "lives": [
+    {
+      "videoId": "lOa2ATB80b0",
+      "title": "Aquele Que a Epic Nunca Vai Dar de Graça 🐎 - Red Dead Redemption 2 - pt.2 【Kamyli Sumire】",
+      "date": "2026-12-27",
+      "seconds": 13190,
+      "games": [
+        "69f61cb0d980238b4ceb5d8d"
+      ]
+    },
     {
       "videoId": "bw86R8vyxwI",
       "title": "Chegando no TERCEIRO ATO! 🎲 - Baldur's Gate III - pt.15 【Kamyli Sumire】",
@@ -4277,6 +4286,7 @@
       "id": "PLLeYPlexqUq4",
       "title": "Red Dead Redemption 2",
       "videoIds": [
+        "lOa2ATB80b0",
         "qaakaeLRJ_g"
       ]
     },
@@ -4729,7 +4739,8 @@
         "vp7zzzb3S3I",
         "48dzRnHesyo",
         "KeI6SNz7Jy4",
-        "bw86R8vyxwI"
+        "bw86R8vyxwI",
+        "lOa2ATB80b0"
       ]
     },
     {
