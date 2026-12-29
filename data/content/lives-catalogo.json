@@ -1,8 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T22:58:24.807Z",
+  "updatedAt": "2026-12-29T07:39:34.020Z",
   "channelId": "UCkhjq3nJqlv5GrBgNRwIBFw",
   "lives": [
+    {
+      "videoId": "BXIFf3FVyWU",
+      "title": "Tentando Não Surtar Com os BOSSES 🔥- Phantom Blade Zero - pt.11 【Kamyli Sumire】",
+      "date": "2026-12-28",
+      "seconds": 11642,
+      "games": [
+        "6af443d3cb30e05d851e3c45"
+      ]
+    },
     {
       "videoId": "lOa2ATB80b0",
       "title": "Aquele Que a Epic Nunca Vai Dar de Graça 🐎 - Red Dead Redemption 2 - pt.2 【Kamyli Sumire】",
@@ -4244,6 +4253,7 @@
       "id": "PLCfZq4nj7AOI",
       "title": "Phantom Blade Zero",
       "videoIds": [
+        "BXIFf3FVyWU",
         "jOpfuNW78ug",
         "G6OfP6zN9ts",
         "eSmAMfXMT5U",
@@ -4740,7 +4750,8 @@
         "48dzRnHesyo",
         "KeI6SNz7Jy4",
         "bw86R8vyxwI",
-        "lOa2ATB80b0"
+        "lOa2ATB80b0",
+        "BXIFf3FVyWU"
       ]
     },
     {
