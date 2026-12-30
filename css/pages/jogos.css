@@ -41,8 +41,7 @@
 .jogos-filters.is-click-dragging, .jogos-filters.is-click-dragging * { user-select: none; -webkit-user-select: none; }
 .jogos-filters.is-click-dragging { scroll-behavior: auto; }
 @media (hover: hover) and (pointer: fine) { .jogos-filters.horizontal-click-drag { cursor: grab; } .jogos-filters.is-click-dragging { cursor: grabbing; } }
-.jogos-search { flex: 1 1 250px; min-height: 44px; min-width: 0; padding: 0 14px; color: var(--text-color); background: var(--nav-bg); border: 1px solid var(--card-border); border-radius: 14px; font: inherit; font-size: 1rem; font-weight: 700; }
-.jogos-search:focus { border-color: var(--primary-color); box-shadow: 0 0 0 3px var(--primary-soft); outline: none; }
+.jogos-search { flex: 1 1 250px; font-size: 1rem; }
 .jogos-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px; }
 .jogo-card { position: relative; min-width: 0; overflow: hidden; isolation: isolate; border: 2px solid var(--card-border); border-radius: 20px; box-shadow: var(--shadow-card); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
 .jogo-card:focus-within { transform: translateY(-3px); border-color: var(--primary-color); box-shadow: 0 14px 34px rgba(0, 0, 0, .20); }

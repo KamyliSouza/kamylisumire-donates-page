@@ -17,6 +17,8 @@
     const liveGame = document.getElementById("heroLiveGame");
     const liveViewers = document.getElementById("heroLiveViewers");
     const liveWatchButton = document.getElementById("heroLiveWatchButton");
+    const liveWatchAltButton = document.getElementById("heroLiveWatchAltButton");
+    const liveEyebrow = document.getElementById("heroLiveEyebrow");
     const heroLiveAnchor = document.getElementById("heroLiveAnchor");
 
     if (
@@ -32,9 +34,16 @@
         return;
     }
 
+    /* V48.8.0 — Um só pedido traz Twitch e YouTube; `/twitch/live` fica de reserva (Worker ainda sem a rota). */
+    const LIVE_STATUS_ENDPOINT = "/live/status";
     const TWITCH_LIVE_ENDPOINT = "/twitch/live";
+    const PLATFORMS = {
+        twitch: { name: "Twitch", at: "na Twitch", hosts: ["www.twitch.tv", "twitch.tv"] },
+        youtube: { name: "YouTube", at: "no YouTube", hosts: ["www.youtube.com", "youtube.com", "m.youtube.com", "youtu.be"] }
+    };
     /* V48.5.4 — O canal padrão vem de `lives.json` (`twitchCanalUrl`); o endereço abaixo é só o último recurso. */
     let defaultTwitchUrl = "https://www.twitch.tv/kamyli";
+    let defaultYoutubeUrl = "https://www.youtube.com/channel/UCkhjq3nJqlv5GrBgNRwIBFw";
     const defaultHeroLiveUrl = heroLiveAnchor?.href || "";
 
     api.getJSON("/data/content/lives.json").then(data => {
@@ -44,6 +53,10 @@
                 allowedHosts: ["www.twitch.tv", "twitch.tv"]
             })
             : "";
+        const youtubeUrl = typeof safeHttpUrl === "function"
+            ? safeHttpUrl(data?.canalUrl, { httpsOnly: true, allowedHosts: PLATFORMS.youtube.hosts })
+            : "";
+        if (youtubeUrl) defaultYoutubeUrl = youtubeUrl;
         if (!url) return;
         defaultTwitchUrl = url;
         if (hero.classList.contains("is-twitch-live")) return;
@@ -92,6 +105,7 @@
         hero.classList.remove("is-twitch-live");
         avatarFrame.classList.remove("is-live");
         avatarFrame.removeAttribute("aria-label");
+        if (liveWatchAltButton) liveWatchAltButton.hidden = true;
 
         tabs.hidden = true;
         setSelectedView("about");
@@ -103,13 +117,19 @@
         }
     }
 
-    function setLiveState(data) {
-        const twitchUrl = typeof safeHttpUrl === "function"
-            ? safeHttpUrl(data?.url || defaultTwitchUrl, {
-                httpsOnly: true,
-                allowedHosts: ["www.twitch.tv", "twitch.tv"]
-            }) || defaultTwitchUrl
-            : defaultTwitchUrl;
+    function platformUrl(data, platform) {
+        const fallback = platform === "youtube" ? defaultYoutubeUrl : defaultTwitchUrl;
+        return typeof safeHttpUrl === "function"
+            ? safeHttpUrl(data?.url || fallback, { httpsOnly: true, allowedHosts: PLATFORMS[platform].hosts }) || fallback
+            : fallback;
+    }
+
+    /* `lives` traz as plataformas ao vivo; a primeira (Twitch, depois YouTube) é a destacada e a outra vira o segundo botão. */
+    function setLiveState(lives) {
+        const [data, other] = lives;
+        const platform = data.platform === "youtube" ? "youtube" : "twitch";
+        const info = PLATFORMS[platform];
+        const url = platformUrl(data, platform);
         const checkedAt = String(data?.checkedAt || "").trim();
         const rawThumbnail = typeof safeHttpUrl === "function"
             ? safeHttpUrl(data?.thumbnail, { httpsOnly: true })
@@ -117,32 +137,48 @@
         const thumbnail = withCacheRevision(rawThumbnail, checkedAt);
         const title = String(data?.title || "Kamyli está ao vivo!").trim();
         const gameName = String(data?.gameName || "").trim();
+        const both = lives.length > 1;
+        const where = both ? "na Twitch e no YouTube" : info.at;
 
         hero.classList.add("is-twitch-live");
         avatarFrame.classList.add("is-live");
-        avatarFrame.setAttribute("aria-label", "Kamyli está ao vivo na Twitch");
+        avatarFrame.setAttribute("aria-label", `Kamyli está ao vivo ${where}`);
 
         tabs.hidden = false;
 
+        if (liveEyebrow) {
+            liveEyebrow.textContent = `Ao vivo ${where}`;
+        }
+
         if (livePreview) {
-            livePreview.href = twitchUrl;
-            livePreview.setAttribute(
-                "aria-label",
-                `Assistir ${title} ao vivo na Twitch`
-            );
+            livePreview.href = url;
+            livePreview.setAttribute("aria-label", `Assistir ${title} ao vivo ${info.at}`);
         }
 
         if (liveWatchButton) {
-            liveWatchButton.href = twitchUrl;
+            liveWatchButton.href = url;
+            liveWatchButton.textContent = `Assistir ${info.at}`;
+        }
+
+        if (liveWatchAltButton) {
+            if (other) {
+                const otherPlatform = other.platform === "youtube" ? "youtube" : "twitch";
+                liveWatchAltButton.href = platformUrl(other, otherPlatform);
+                liveWatchAltButton.textContent = `Assistir ${PLATFORMS[otherPlatform].at}`;
+                liveWatchAltButton.hidden = false;
+            } else {
+                liveWatchAltButton.hidden = true;
+            }
         }
 
         if (heroLiveAnchor) {
             heroLiveAnchor.dataset.liveOverride = "true";
-            heroLiveAnchor.href = twitchUrl;
+            heroLiveAnchor.href = url;
         }
 
         if (liveThumbnail && thumbnail) {
             liveThumbnail.src = thumbnail;
+            liveThumbnail.alt = `Preview da transmissão ao vivo ${info.at}`;
         }
 
         if (liveTitle) {
@@ -188,18 +224,42 @@
         });
     }
 
-    async function loadLiveStatus() {
-        try {
-            const data = await api.getJSON(TWITCH_LIVE_ENDPOINT, {
-                timeoutMs: 5000
-            });
+    function liveList(platforms) {
+        return ["twitch", "youtube"]
+            .map(key => ({ ...platforms?.[key], platform: key }))
+            .filter(item => item.available === true && item.live === true);
+    }
 
-            if (data?.available === true && data?.live === true) {
-                setLiveState(data);
-                return;
+    async function loadLiveStatus() {
+        let answered = false;
+
+        try {
+            const data = await api.getJSON(LIVE_STATUS_ENDPOINT, { timeoutMs: 5000 });
+
+            if (data?.available === true && data?.platforms) {
+                answered = true;
+                const lives = liveList(data.platforms);
+
+                if (lives.length) {
+                    setLiveState(lives);
+                    return;
+                }
             }
         } catch (error) {
-            console.warn("Status ao vivo da Twitch indisponível:", error);
+            console.warn("Status ao vivo indisponível, tentando a Twitch:", error);
+        }
+
+        if (!answered) {
+            try {
+                const data = await api.getJSON(TWITCH_LIVE_ENDPOINT, { timeoutMs: 5000 });
+
+                if (data?.available === true && data?.live === true) {
+                    setLiveState([{ ...data, platform: "twitch" }]);
+                    return;
+                }
+            } catch (error) {
+                console.warn("Status ao vivo da Twitch indisponível:", error);
+            }
         }
 
         setOfflineState();

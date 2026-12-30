@@ -7,6 +7,34 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.8.2 — Consistência das barras de busca e filtros
+
+- Novos componentes compartilhados em `css/core/controls.css`: `.search-input` (busca: 44 px, cantos de 14 px, Nunito 1rem/700, placeholder padrão, foco igual) e `.tool-button` (ação da barra, como "Limpar filtros").
+  Jogos, Artes, Blog e Lives passam a usar `.search-input`; antes a busca de Artes e Blog usava a fonte padrão do navegador (13 px, peso 400).
+- Blog e Artes: o campo "Buscar em" e a busca ficam lado a lado no desktop (no Blog empilhavam) e a busca tem 360 px nas três páginas (Lives, Artes e Blog).
+- Lives: "Limpar filtros" usa `.tool-button` (mesma altura e cantos dos campos) em vez do botão de contorno.
+- Seletor padrão: o menu usa a mesma tipografia do menu de Artes e Blog (0,86 rem / 800; opções 0,88 rem).
+- Pins `?v=48.8.2`: `controls.css` (todas as páginas), `artes.css`, `blog.css`, `jogos.css` (+ `jogos.js`), `lives.css`.
+
+## V48.8.1 — Aviso de live no Discord
+
+- O Worker avisa por **webhook do Discord** (sem bot) quando uma live começa na Twitch ou no YouTube, depois das duas sincronizações do Cron. Segredo `DISCORD_LIVE_WEBHOOK_URL`
+  (só aceita `https://discord.com/api/webhooks/...`); opcionais `LIVE_NOTIFY_MENTION` (padrão `@everyone`; vazio = sem marcação; cargo `<@&id>`) e `LIVE_NOTIFY_YOUTUBE_URL`
+  (padrão `https://www.youtube.com/@Kamyli/live`). Sem o segredo, nada é enviado.
+- Formato: título da live, `@everyone`, link da Twitch, link do YouTube. Uma mensagem por sessão (termina após 25 min sem nenhuma plataforma ao vivo), mesmo que as duas comecem em momentos diferentes.
+  Se o Discord falhar, nada é marcado e a próxima rodada tenta de novo; o URL do webhook nunca aparece em logs.
+- `GET /debug/live-notify-test` (Bearer) manda uma mensagem de teste sem marcação.
+
+## V48.8.0 — Live do YouTube na Home (Worker + Hero)
+
+- **Worker (`workers.js`):** status ao vivo do YouTube a cada ~8 min dentro do Cron já existente (`playlistItems` + `videos.list`, 1 unidade de cota cada;
+  nunca `search.list`). Segredo `YOUTUBE_API_KEY` (opcional `YOUTUBE_CHANNEL_ID`); sem a chave a rotina é ignorada. Snapshot em `youtube:live` (TTL 2 h),
+  gravado só quando algo muda ou como sinal de vida (10 min ao vivo, 30 min fora). Rotas novas: `GET /live/status` (Twitch + YouTube, cache de 60 s) e
+  `GET /debug/youtube-live-sync` (Bearer, `?force=1`). `/twitch/live` não mudou.
+- **Hero da Home:** pede `/live/status` (reserva: `/twitch/live`). Com as duas plataformas ao vivo mostra a Twitch em destaque e o botão **Assistir no YouTube**; só YouTube: destaca o YouTube.
+- **Privacidade:** seção 5 declara o uso dos serviços de API do YouTube e linka os Termos de Serviço do YouTube e a Política de Privacidade do Google.
+- Testes: `worker-youtube-live.test.mjs`. Requer publicar o `workers.js` e criar o segredo no Worker (ver `docs/ARQUITETURA.md`).
+
 ## V48.7.5 — /lives/: "Mostrar mais" preenchido
 
 - O botão **Mostrar mais** passa de `.button-outline` (transparente, sem contraste sobre o fundo da página) para `.button-primary`, o botão preenchido do site.

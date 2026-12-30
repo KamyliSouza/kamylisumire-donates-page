@@ -179,5 +179,5 @@ test("seletor padrão: Jogo/Playlist/Ano usam KamyliDropdown e atualizam após m
   }
   assert.match(controls, /\.dropdown-menu \{[^}]*overflow-y: auto/);
   assert.match(controls, /\.dropdown-toggle \{[^}]*font-size: 1rem/);
-  assert.match(controls, /\.dropdown-menu\.is-portaled \{[^}]*font-size: 1rem/);
+  assert.match(controls, /\.dropdown-menu\.is-portaled \{[^}]*font-size: \.86rem/);
 });

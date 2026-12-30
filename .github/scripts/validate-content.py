@@ -1187,7 +1187,7 @@ def validate_view_mode() -> None:
 
     for rel, page, script, stylesheet, buttons, version in (
         ("agenda/index.html", "agenda", "js/pages/agenda/agenda.js", "css/pages/agenda.css", ("agendaViewStandard", "agendaViewCompact"), "48.6.8"),
-        ("jogos/index.html", "jogos", "js/pages/jogos/jogos.js", "css/pages/jogos.css", ("jogosViewPoster", "jogosViewCompact"), "48.6.8"),
+        ("jogos/index.html", "jogos", "js/pages/jogos/jogos.js", "css/pages/jogos.css", ("jogosViewPoster", "jogosViewCompact"), "48.8.2"),
     ):
         html = read_text(rel)
         for asset, asset_version in (("js/core/view-mode.js", "48.5.2"), (script, version), (stylesheet, version)):
@@ -1999,7 +1999,7 @@ def validate_architecture() -> None:
     if "css/components/blog.css" not in index:
         error("index.html: blog.css compartilhado não está carregado.")
 
-    if "css/pages/home.css?v=48.6.7" not in index:
+    if "css/pages/home.css?v=48.8.0" not in index:
         error("index.html: cache-buster V48.3.58 ausente para css/pages/home.css.")
     if "js/pages/home/content.js?v=48.3.60" not in index:
         error("index.html: cache-buster V48.3.60 ausente para js/pages/home/content.js.")
@@ -2378,7 +2378,7 @@ def validate_architecture() -> None:
     for asset in (
         "js/pages/home/content.js?v=48.3.60",
         "js/pages/home/lives.js?v=48.3.60",
-        "js/pages/home/twitch-live.js?v=48.5.4",
+        "js/pages/home/twitch-live.js?v=48.8.0",
         "js/pages/home/home-interactions.js?v=47",
         "css/components/home-interactions.css?v=47",
     ):
@@ -2399,16 +2399,16 @@ def validate_architecture() -> None:
 
     if "js/pages/blog/blog.js?v=48.6.0" not in blog_index:
         error("blog/index.html: cache-buster V48.3.19 ausente para js/pages/blog/blog.js.")
-    if "css/pages/blog.css?v=48.6.8" not in blog_index:
+    if "css/pages/blog.css?v=48.8.2" not in blog_index:
         error("blog/index.html: cache-buster V48.3.58 ausente para css/pages/blog.css.")
     if "js/pages/artes/artes.js?v=48.6.0" not in artes_index:
         error("artes/index.html: cache-buster V48.3.52 ausente para js/pages/artes/artes.js.")
-    if "css/pages/artes.css?v=48.6.7" not in artes_index:
+    if "css/pages/artes.css?v=48.8.2" not in artes_index:
         error("artes/index.html: cache-buster V48.3.58 ausente para css/pages/artes.css.")
 
-    if "css/pages/jogos.css?v=48.6.8" not in jogos_index:
+    if "css/pages/jogos.css?v=48.8.2" not in jogos_index:
         error("jogos/index.html: cache-buster V48.6.8 ausente para css/pages/jogos.css.")
-    if "js/pages/jogos/jogos.js?v=48.6.8" not in jogos_index:
+    if "js/pages/jogos/jogos.js?v=48.8.2" not in jogos_index:
         error("jogos/index.html: cache-buster V48.6.8 ausente para js/pages/jogos/jogos.js.")
 
     # V48.3.18: filtros de Jogos, Blog e Galeria permanecem em uma única linha
@@ -2548,8 +2548,8 @@ def validate_architecture() -> None:
     for rel in ("index.html", "404.html", "agenda/index.html", "lives/index.html", "artes/index.html", "blog/index.html",
                 "doacoes/index.html", "jogos/index.html", "privacidade/index.html", "uso-de-ia/index.html"):
         html = read_text(rel)
-        if "css/core/controls.css?v=48.7.3" not in html:
-            error(f"{rel}: css/core/controls.css?v=48.7.3 ausente.")
+        if "css/core/controls.css?v=48.8.2" not in html:
+            error(f"{rel}: css/core/controls.css?v=48.8.2 ausente.")
         elif html.index("css/core/controls.css") > html.index("css/pages/") if "css/pages/" in html else False:
             error(f"{rel}: controls.css deve carregar antes do CSS da página.")
 
@@ -2727,8 +2727,11 @@ def validate_architecture() -> None:
         error(".github/workflows/sync-jogos.yml: steam-client.mjs precisa passar por node --check")
 
     for token in (
-        'datetime="2026-11-22"',
-        "Última atualização: 22 de novembro de 2026 · V48.5.0",
+        'datetime="2026-12-28"',
+        "Última atualização: 28 de dezembro de 2026 · V48.8.0",
+        "serviços de API do YouTube",
+        "https://www.youtube.com/t/terms",
+        "https://policies.google.com/privacy",
         "No momento, o site não incorpora player nem chat oficiais",
         "A página inicial apresenta listas de transmissões recentes",
         "links externos",
@@ -3115,11 +3118,11 @@ def validate_architecture() -> None:
     v4837_assets = {
         "index.html": (
             "css/core/variables.css?v=48.3.58",
-            "css/pages/home.css?v=48.6.7",
+            "css/pages/home.css?v=48.8.0",
             "css/components/carousels.css?v=48.6.7",
             "css/components/lives.css?v=48.6.7",
             "css/components/blog.css?v=48.6.8",
-            "js/pages/home/twitch-live.js?v=48.5.4",
+            "js/pages/home/twitch-live.js?v=48.8.0",
         ),
         "doacoes/index.html": (
             "css/core/variables.css?v=48.3.58",
@@ -3134,7 +3137,7 @@ def validate_architecture() -> None:
         "artes/index.html": ("css/core/variables.css?v=48.3.58",),
         "jogos/index.html": ("css/core/variables.css?v=48.3.58",),
         "agenda/index.html": ("css/core/variables.css?v=48.3.58",),
-        "lives/index.html": ("css/core/variables.css?v=48.3.58", "css/pages/lives.css?v=48.7.4"),
+        "lives/index.html": ("css/core/variables.css?v=48.3.58", "css/pages/lives.css?v=48.8.2"),
         "privacidade/index.html": (
             "css/core/variables.css?v=48.3.58",
             "css/pages/privacidade.css?v=48.3.7",
@@ -3660,6 +3663,30 @@ def validate_architecture() -> None:
     ):
         if element_id not in index:
             error(f"index.html: Hero ao vivo V47.4.3 ausente: {element_id}")
+
+    # V48.8.0: Home mostra Twitch e YouTube; `/live/status` com reserva em `/twitch/live`.
+    for needle in ('"/live/status"', "heroLiveWatchAltButton", "heroLiveEyebrow", "youtube.com"):
+        if needle not in twitch_live_js:
+            error(f"js/pages/home/twitch-live.js: contrato V48.8.0 ausente: {needle}")
+    for element_id in ('id="heroLiveWatchAltButton"', 'id="heroLiveEyebrow"'):
+        if element_id not in index:
+            error(f"index.html: Hero ao vivo V48.8.0 ausente: {element_id}")
+    for needle in (
+        "YOUTUBE_LIVE_THROTTLE_SECONDS",
+        "'/live/status'",
+        "'/debug/youtube-live-sync'",
+        "syncYoutubeLiveIfDue(env)",
+        "x-goog-api-key",
+        "env.YOUTUBE_API_KEY",
+        "notifyLiveStartIfNeeded(env)",
+        "DISCORD_WEBHOOK_PATTERN",
+        "'/debug/live-notify-test'",
+        "allowed_mentions",
+    ):
+        if needle not in worker_js:
+            error(f"workers.js: contrato YouTube ao vivo V48.8.0 ausente: {needle}")
+    if "/search" in worker_js and "youtube" in worker_js.lower() and "YOUTUBE_API}/search" in worker_js:
+        error("workers.js: search.list custa 100 unidades de cota; use playlistItems + videos.list.")
 
     for needle in (
         '"/twitch/live"',

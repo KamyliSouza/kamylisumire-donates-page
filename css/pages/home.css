@@ -1171,6 +1171,10 @@
     margin-top: 18px;
 }
 
+.hero-live-actions .button[hidden] {
+    display: none;
+}
+
 .hero-avatar-frame.is-live {
     border-color: var(--hero-live-color);
 

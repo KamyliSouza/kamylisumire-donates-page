@@ -76,7 +76,7 @@
     <link rel="preload" as="script" href="js/pages/home/content.js?v=48.3.60">
     <link rel="preload" as="script" href="js/core/api.js?v=48.3.61">
     <link rel="preload" as="script" href="js/pages/home/lives.js?v=48.3.60">
-    <link rel="preload" as="script" href="js/pages/home/twitch-live.js?v=48.5.4">
+    <link rel="preload" as="script" href="js/pages/home/twitch-live.js?v=48.8.0">
     <link rel="preload" as="script" href="js/pages/home/home-interactions.js?v=47">
     <link rel="preload" as="script" href="js/core/loader.js?v=48.3.57">
     <link rel="preload" as="script" href="js/core/favicon.js?v=48.3.77">
@@ -331,9 +331,9 @@
     <link rel="stylesheet" href="css/core/variables.css?v=48.3.58">
     <link rel="stylesheet" href="css/core/global.css?v=48.6.8">
     <link rel="stylesheet" href="css/core/navbar.css?v=48.6.8">
-    <link rel="stylesheet" href="css/core/controls.css?v=48.7.3">
+    <link rel="stylesheet" href="css/core/controls.css?v=48.8.2">
     <link rel="stylesheet" href="css/core/socials.css?v=48.6.7">
-    <link rel="stylesheet" href="css/pages/home.css?v=48.6.7">
+    <link rel="stylesheet" href="css/pages/home.css?v=48.8.0">
     <link rel="stylesheet" href="css/components/lives.css?v=48.6.7">
     <link rel="stylesheet" href="css/components/home-interactions.css?v=47">
     <link rel="stylesheet" href="css/components/carousels.css?v=48.6.7">
@@ -508,7 +508,7 @@
                     aria-labelledby="heroTabLive"
                     hidden
                 >
-                    <span class="eyebrow hero-live-eyebrow">Ao vivo na Twitch</span>
+                    <span class="eyebrow hero-live-eyebrow" id="heroLiveEyebrow">Ao vivo na Twitch</span>
 
                     <a
                         class="hero-live-preview"
@@ -549,6 +549,17 @@
                             rel="noopener noreferrer"
                         >
                             Assistir na Twitch
+                        </a>
+
+                        <a
+                            class="button button-outline"
+                            id="heroLiveWatchAltButton"
+                            href="https://www.youtube.com/channel/UCkhjq3nJqlv5GrBgNRwIBFw"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            hidden
+                        >
+                            Assistir no YouTube
                         </a>
                     </div>
                 </div>
@@ -865,7 +876,7 @@
     <script src="js/pages/home/content.js?v=48.3.60"></script>
     <script src="js/core/api.js?v=48.3.61"></script>
     <script src="js/pages/home/lives.js?v=48.3.60"></script>
-    <script src="js/pages/home/twitch-live.js?v=48.5.4"></script>
+    <script src="js/pages/home/twitch-live.js?v=48.8.0"></script>
     <script src="js/pages/home/home-interactions.js?v=47"></script>
     <script src="js/core/loader.js?v=48.3.57"></script>
     <script src="js/core/favicon.js?v=48.3.77"></script>

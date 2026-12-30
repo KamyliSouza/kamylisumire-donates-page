@@ -23,6 +23,24 @@ const STREAMLABS_OAUTH_STATE_TTL_SECONDS = 10 * 60;
 const STREAMLABS_OAUTH_NONCE_PREFIX = 'oauth:state:nonce:';
 const ADMIN_TOKEN_MIN_LENGTH = 32;
 const OAUTH_STATE_SECRET_MIN_LENGTH = 32;
+const YOUTUBE_API = 'https://www.googleapis.com/youtube/v3';
+const YOUTUBE_DEFAULT_CHANNEL_ID = 'UCkhjq3nJqlv5GrBgNRwIBFw';
+const YOUTUBE_LIVE_KEY = 'youtube:live';
+const YOUTUBE_LIVE_ERROR_KEY = 'youtube:live_last_error';
+const YOUTUBE_LIVE_THROTTLE_SECONDS = 8 * 60;
+const YOUTUBE_LIVE_HEARTBEAT_LIVE_MS = 10 * 60 * 1000;
+const YOUTUBE_LIVE_HEARTBEAT_IDLE_MS = 30 * 60 * 1000;
+const YOUTUBE_LIVE_STALE_LIVE_MS = 25 * 60 * 1000;
+const YOUTUBE_LIVE_STALE_IDLE_MS = 75 * 60 * 1000;
+const YOUTUBE_LIVE_CACHE_TTL_SECONDS = 2 * 60 * 60;
+const LIVE_STATUS_EDGE_CACHE_SECONDS = 60;
+const LIVE_NOTIFY_SESSION_KEY = 'live:notify_session';
+const LIVE_NOTIFY_ERROR_KEY = 'live:notify_last_error';
+const LIVE_NOTIFY_SESSION_GAP_MS = 25 * 60 * 1000;
+const LIVE_NOTIFY_SESSION_TTL_SECONDS = 24 * 60 * 60;
+const LIVE_NOTIFY_DEFAULT_YOUTUBE_URL = 'https://www.youtube.com/@Kamyli/live';
+const DISCORD_WEBHOOK_PATTERN = /^https:\/\/(?:discord|discordapp)\.com\/api\/webhooks\/\d+\/[\w-]+$/;
+const YOUTUBE_VIDEO_ID_PATTERN = /^[A-Za-z0-9_-]{11}$/;
 const DEFAULT_ALLOWED_ORIGINS = [
   'https://kamylisumire.com',
   'https://www.kamylisumire.com'
@@ -65,8 +83,23 @@ export default {
     // O status ao vivo possui janela própria de 10 minutos. Mesmo que o
     // Cron rode com frequência maior, a Twitch só é consultada quando o
     // snapshot estiver vencido. Uma execução a cada 10 minutos é recomendada.
+    //
+    // YouTube: a chave só existe aqui (segredo do Worker). Sem YOUTUBE_API_KEY a
+    // rotina é ignorada em silêncio; com ela, no máximo 1 consulta a cada ~8 min.
+    //
+    // O aviso no Discord roda depois das duas sincronizações, sobre os snapshots
+    // já gravados, e só quando DISCORD_LIVE_WEBHOOK_URL existe.
     ctx.waitUntil(
-      syncTwitchLiveIfDue(env).catch(() => {})
+      Promise.allSettled([
+        syncTwitchLiveIfDue(env).catch(() => {}),
+        syncYoutubeLiveIfDue(env).catch((err) =>
+          putKVIfChanged(env, YOUTUBE_LIVE_ERROR_KEY, String(err.message))
+        )
+      ])
+        .then(() => notifyLiveStartIfNeeded(env))
+        .catch((err) =>
+          putKVIfChanged(env, LIVE_NOTIFY_ERROR_KEY, String(err.message))
+        )
     );
   }
 };
@@ -91,6 +124,9 @@ async function routeRequest(request, env, ctx) {
   if (url.pathname === '/debug/twitch-live-sync') return handleDebugTwitchLiveSync(request, url, env);
   if (url.pathname === '/twitch/videos') return handleTwitchVideos(request, env, ctx);
   if (url.pathname === '/twitch/live') return handleTwitchLive(request, env, ctx);
+  if (url.pathname === '/live/status') return handleLiveStatus(request, env, ctx);
+  if (url.pathname === '/debug/live-notify-test') return handleDebugLiveNotifyTest(request, url, env);
+  if (url.pathname === '/debug/youtube-live-sync') return handleDebugYoutubeLiveSync(request, url, env);
   if (url.pathname === '/') return handleRanking(request, env, ctx);
 
   return notFound(request, env);
@@ -1702,4 +1738,404 @@ async function handleRanking(request, env, ctx) {
   }});
   ctx?.waitUntil(cache.put(cacheKey, edgeResponse));
   return cors(request, env, response);
+}
+
+
+// ---------------------------------------------------------------------
+// YouTube — status ao vivo (V48.8.0)
+//
+// Conformidade (YouTube API Services Terms e Developer Policies):
+// - a chave (YOUTUBE_API_KEY) é segredo do Worker e vai só no header
+//   x-goog-api-key; nunca chega ao navegador nem ao repositório;
+// - só dados públicos do canal; nada de dados de usuários (sem OAuth);
+// - o snapshot guarda título, miniatura, início e espectadores por no máximo
+//   2 h (TTL do KV) e a Home sempre abre o vídeo no próprio YouTube;
+// - cota (10.000/dia): playlistItems (1) + videos.list (1). Nunca search.list
+//   (100 por chamada). Com uma live já conhecida, só videos.list (1).
+//
+// Custo no Worker:
+// - 1 consulta a cada ~8 min no máximo (marcador na Cache API, sem escrita KV);
+// - o KV só é gravado quando algo muda (ao vivo/offline, vídeo, título) ou como
+//   sinal de vida: 10 min durante a live, 30 min fora dela.
+// ---------------------------------------------------------------------
+function youtubeApiKey(env) {
+  return String(env.YOUTUBE_API_KEY || '').trim();
+}
+
+function youtubeChannelId(env) {
+  const configured = String(env.YOUTUBE_CHANNEL_ID || '').trim();
+  return /^UC[A-Za-z0-9_-]{22}$/.test(configured) ? configured : YOUTUBE_DEFAULT_CHANNEL_ID;
+}
+
+function youtubeUploadsPlaylistId(channelId) {
+  return `UU${channelId.slice(2)}`;
+}
+
+async function youtubeApiGet(env, resource, params) {
+  const url = new URL(`${YOUTUBE_API}/${resource}`);
+  for (const [key, value] of Object.entries(params)) {
+    url.searchParams.set(key, value);
+  }
+
+  const response = await fetch(url.toString(), {
+    headers: { 'x-goog-api-key': youtubeApiKey(env) }
+  });
+
+  if (!response.ok) {
+    // Só o código HTTP: o corpo da resposta nunca vai para logs ou KV.
+    throw new Error(`Falha ao consultar a API do YouTube (${response.status}).`);
+  }
+
+  return response.json();
+}
+
+function normalizeYoutubeLiveVideo(video, checkedAt) {
+  const id = String(video?.id || '').trim();
+  const details = video?.liveStreamingDetails || {};
+  const isLive =
+    YOUTUBE_VIDEO_ID_PATTERN.test(id) &&
+    video?.snippet?.liveBroadcastContent === 'live' &&
+    Boolean(details.actualStartTime) &&
+    !details.actualEndTime;
+
+  if (!isLive) return null;
+
+  const thumbs = video.snippet?.thumbnails || {};
+  const thumbnail = String(thumbs.high?.url || thumbs.medium?.url || thumbs.default?.url || '').trim();
+
+  return {
+    live: true,
+    checkedAt,
+    id,
+    title: String(video.snippet?.title || '').trim(),
+    gameName: '',
+    viewerCount: Math.max(0, Number(details.concurrentViewers) || 0),
+    startedAt: String(details.actualStartTime || '').trim(),
+    thumbnail: thumbnail.startsWith('https://') ? thumbnail : '',
+    url: `https://www.youtube.com/watch?v=${id}`
+  };
+}
+
+async function youtubeFindLive(env, ids, checkedAt) {
+  const list = ids.filter((id) => YOUTUBE_VIDEO_ID_PATTERN.test(id));
+  if (!list.length) return null;
+
+  const data = await youtubeApiGet(env, 'videos', {
+    part: 'snippet,liveStreamingDetails',
+    id: list.join(','),
+    fields: 'items(id,snippet(title,thumbnails(default,medium,high),liveBroadcastContent),liveStreamingDetails(actualStartTime,actualEndTime,concurrentViewers))'
+  });
+
+  for (const video of Array.isArray(data?.items) ? data.items : []) {
+    const normalized = normalizeYoutubeLiveVideo(video, checkedAt);
+    if (normalized) return normalized;
+  }
+
+  return null;
+}
+
+async function fetchYoutubeLiveStatus(env, previous) {
+  const checkedAt = Date.now();
+
+  // Caminho barato: a live já conhecida (1 unidade de cota) .
+  if (previous?.live && YOUTUBE_VIDEO_ID_PATTERN.test(String(previous.id || ''))) {
+    const known = await youtubeFindLive(env, [previous.id], checkedAt);
+    if (known) return known;
+  }
+
+  const playlist = await youtubeApiGet(env, 'playlistItems', {
+    part: 'contentDetails',
+    playlistId: youtubeUploadsPlaylistId(youtubeChannelId(env)),
+    maxResults: '5',
+    fields: 'items(contentDetails(videoId))'
+  });
+  const ids = (Array.isArray(playlist?.items) ? playlist.items : [])
+    .map((item) => String(item?.contentDetails?.videoId || ''));
+  const found = await youtubeFindLive(env, ids, checkedAt);
+
+  return found || { live: false, checkedAt };
+}
+
+function youtubeLiveChanged(previous, next) {
+  if (!previous) return true;
+  if (Boolean(previous.live) !== Boolean(next.live)) return true;
+  if (!next.live) return false;
+  return previous.id !== next.id || previous.title !== next.title;
+}
+
+async function syncYoutubeLiveIfDue(env, options = {}) {
+  if (!youtubeApiKey(env)) {
+    return { updated: false, reason: 'not_configured' };
+  }
+
+  const cache = caches.default;
+  const markerKey = new Request('https://cache.kamylisumire.internal/youtube-live-checked', { method: 'GET' });
+  const force = options.force === true;
+
+  if (!force && (await cache.match(markerKey))) {
+    return { updated: false, reason: 'throttled' };
+  }
+
+  const previous = await getJSON(env, YOUTUBE_LIVE_KEY, null);
+  const snapshot = await fetchYoutubeLiveStatus(env, previous);
+
+  await cache.put(
+    markerKey,
+    new Response('1', { headers: { 'Cache-Control': `max-age=${YOUTUBE_LIVE_THROTTLE_SECONDS}` } })
+  );
+
+  const heartbeat = snapshot.live ? YOUTUBE_LIVE_HEARTBEAT_LIVE_MS : YOUTUBE_LIVE_HEARTBEAT_IDLE_MS;
+  const previousAt = Math.max(0, Number(previous?.checkedAt) || 0);
+  const changed = youtubeLiveChanged(previous, snapshot);
+  const due = !previousAt || snapshot.checkedAt - previousAt >= heartbeat - 60 * 1000;
+
+  if (changed || due) {
+    await env.RANKINGS.put(YOUTUBE_LIVE_KEY, JSON.stringify(snapshot), {
+      expirationTtl: YOUTUBE_LIVE_CACHE_TTL_SECONDS
+    });
+    await putKVIfChanged(env, YOUTUBE_LIVE_ERROR_KEY, '');
+  }
+
+  return {
+    updated: changed || due,
+    changed,
+    live: Boolean(snapshot.live),
+    checkedAt: snapshot.checkedAt
+  };
+}
+
+function youtubeLiveIsFresh(snapshot, now = Date.now()) {
+  const checkedAt = Math.max(0, Number(snapshot?.checkedAt) || 0);
+  if (!checkedAt) return false;
+  const limit = snapshot.live ? YOUTUBE_LIVE_STALE_LIVE_MS : YOUTUBE_LIVE_STALE_IDLE_MS;
+  return now - checkedAt < limit;
+}
+
+function buildYoutubeLivePublicState(snapshot, now = Date.now()) {
+  if (!snapshot || !youtubeLiveIsFresh(snapshot, now)) {
+    return { platform: 'youtube', available: false, live: false };
+  }
+
+  const checkedAt = new Date(snapshot.checkedAt).toISOString();
+
+  if (!snapshot.live) {
+    return { platform: 'youtube', available: true, live: false, checkedAt };
+  }
+
+  return {
+    platform: 'youtube',
+    available: true,
+    live: true,
+    checkedAt,
+    title: String(snapshot.title || '').trim(),
+    gameName: '',
+    viewerCount: Math.max(0, Number(snapshot.viewerCount) || 0),
+    startedAt: String(snapshot.startedAt || '').trim(),
+    thumbnail: String(snapshot.thumbnail || '').trim(),
+    url: String(snapshot.url || '').trim()
+  };
+}
+
+function buildTwitchLivePublicState(snapshot, now = Date.now()) {
+  const checkedAt = twitchLiveSnapshotCheckedAt(snapshot);
+  if (!snapshot || !checkedAt || now - checkedAt >= TWITCH_LIVE_STALE_AFTER_MS) {
+    return { platform: 'twitch', available: false, live: false };
+  }
+  return { ...buildTwitchLivePublicPayload(snapshot), available: true };
+}
+
+// Uma única chamada da Home para as duas plataformas (2 leituras KV, 60 s de
+// cache na borda). Só lê snapshots: nunca consulta Twitch nem YouTube.
+async function handleLiveStatus(request, env, ctx) {
+  const cache = caches.default;
+  const cacheKey = publicCacheKey(request, '/live/status');
+  const cached = await cache.match(cacheKey);
+
+  if (cached) {
+    return cors(request, env, cached);
+  }
+
+  const [twitchSnapshot, youtubeSnapshot] = await Promise.all([
+    getTwitchLiveSnapshot(env),
+    getJSON(env, YOUTUBE_LIVE_KEY, null)
+  ]);
+  const twitch = buildTwitchLivePublicState(twitchSnapshot);
+  const youtube = buildYoutubeLivePublicState(youtubeSnapshot);
+  const available = twitch.available || youtube.available;
+
+  const response = new Response(
+    JSON.stringify({ available, platforms: { twitch, youtube } }),
+    {
+      status: available ? 200 : 503,
+      headers: {
+        'Content-Type': 'application/json; charset=utf-8',
+        'Cache-Control': available
+          ? `public, max-age=${LIVE_STATUS_EDGE_CACHE_SECONDS}`
+          : 'no-store'
+      }
+    }
+  );
+
+  if (available) {
+    ctx?.waitUntil(cache.put(cacheKey, response.clone()));
+  }
+
+  return cors(request, env, response);
+}
+
+async function handleDebugYoutubeLiveSync(request, url, env) {
+  if (!isAdminAuthorized(request, url, env)) {
+    return cors(request, env, new Response('Não autorizado', { status: 403 }));
+  }
+
+  const headers = {
+    'Content-Type': 'application/json; charset=utf-8',
+    'Cache-Control': 'no-store'
+  };
+
+  try {
+    const result = await syncYoutubeLiveIfDue(env, { force: url.searchParams.get('force') === '1' });
+    await caches.default.delete(new Request(new URL('/live/status', request.url).toString(), { method: 'GET' }));
+
+    return cors(request, env, new Response(
+      JSON.stringify({
+        status: 'ok',
+        ...result,
+        checkedAt: result.checkedAt ? new Date(result.checkedAt).toISOString() : null
+      }),
+      { headers }
+    ));
+  } catch (error) {
+    return cors(request, env, new Response(
+      JSON.stringify({ status: 'error', message: error.message }),
+      { status: 500, headers }
+    ));
+  }
+}
+
+
+// ---------------------------------------------------------------------
+// Aviso de live no Discord (V48.8.1)
+//
+// Um webhook do Discord (segredo DISCORD_LIVE_WEBHOOK_URL), sem bot.
+// Uma "sessão" de live vai do primeiro momento em que qualquer plataforma fica
+// ao vivo até 25 min sem nenhuma ao vivo; cada sessão gera UMA mensagem, mesmo
+// que Twitch e YouTube comecem em momentos diferentes. Formato:
+//   <título da live>
+//   @everyone            (LIVE_NOTIFY_MENTION; vazio = sem marcação)
+//   <link da Twitch>
+//   <link do YouTube>    (LIVE_NOTIFY_YOUTUBE_URL)
+// KV: só é gravado enquanto há live (1 escrita por rodada, TTL de 24 h).
+// ---------------------------------------------------------------------
+function discordLiveWebhook(env) {
+  const url = String(env.DISCORD_LIVE_WEBHOOK_URL || '').trim();
+  return DISCORD_WEBHOOK_PATTERN.test(url) ? url : '';
+}
+
+function liveNotifyMention(env) {
+  if (env.LIVE_NOTIFY_MENTION === undefined || env.LIVE_NOTIFY_MENTION === null) return '@everyone';
+  return String(env.LIVE_NOTIFY_MENTION).trim();
+}
+
+function liveNotifyAllowedMentions(mention) {
+  if (mention === '@everyone' || mention === '@here') return { parse: ['everyone'] };
+  const role = /^<@&(\d+)>$/.exec(mention);
+  return role ? { roles: [role[1]] } : { parse: [] };
+}
+
+function liveNotifyLinks(env) {
+  const login = twitchChannelLogin(env);
+  const youtube = String(env.LIVE_NOTIFY_YOUTUBE_URL || '').trim();
+  return {
+    twitch: login ? `https://www.twitch.tv/${login}` : '',
+    youtube: /^https:\/\/(?:www\.)?youtube\.com\//.test(youtube) ? youtube : LIVE_NOTIFY_DEFAULT_YOUTUBE_URL
+  };
+}
+
+function buildLiveNotifyMessage(env, title) {
+  const links = liveNotifyLinks(env);
+  const mention = liveNotifyMention(env);
+  const lines = [
+    String(title || '').replace(/@/g, '@\u200b').trim() || 'Kamyli está ao vivo!',
+    mention,
+    links.twitch,
+    links.youtube
+  ].filter(Boolean);
+
+  return {
+    content: lines.join('\n').slice(0, 1900),
+    allowed_mentions: liveNotifyAllowedMentions(mention)
+  };
+}
+
+async function postDiscordWebhook(env, payload) {
+  const webhook = discordLiveWebhook(env);
+  if (!webhook) throw new Error('DISCORD_LIVE_WEBHOOK_URL ausente ou inválida.');
+
+  const response = await fetch(`${webhook}?wait=false`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ ...payload, username: 'Kamyli ao vivo' })
+  });
+
+  if (!response.ok) {
+    // Só o código HTTP: o corpo e o URL do webhook (segredo) nunca vão para logs.
+    throw new Error(`Falha ao avisar no Discord (${response.status}).`);
+  }
+}
+
+async function notifyLiveStartIfNeeded(env) {
+  if (!discordLiveWebhook(env)) return { notified: false, reason: 'not_configured' };
+
+  const now = Date.now();
+  const [twitchSnapshot, youtubeSnapshot] = await Promise.all([
+    getTwitchLiveSnapshot(env),
+    getJSON(env, YOUTUBE_LIVE_KEY, null)
+  ]);
+  const twitch = buildTwitchLivePublicState(twitchSnapshot, now);
+  const youtube = buildYoutubeLivePublicState(youtubeSnapshot, now);
+  const live = [twitch, youtube].filter((item) => item.available && item.live);
+
+  if (!live.length) return { notified: false, reason: 'offline' };
+
+  const session = await getJSON(env, LIVE_NOTIFY_SESSION_KEY, null);
+  const lastLiveAt = Math.max(0, Number(session?.lastLiveAt) || 0);
+  const sameSession = lastLiveAt && now - lastLiveAt < LIVE_NOTIFY_SESSION_GAP_MS;
+
+  if (!sameSession) {
+    const title = live[0].title || live[1]?.title || '';
+    await postDiscordWebhook(env, buildLiveNotifyMessage(env, title));
+  }
+
+  await env.RANKINGS.put(
+    LIVE_NOTIFY_SESSION_KEY,
+    JSON.stringify({ startedAt: sameSession ? session.startedAt : now, lastLiveAt: now }),
+    { expirationTtl: LIVE_NOTIFY_SESSION_TTL_SECONDS }
+  );
+  await putKVIfChanged(env, LIVE_NOTIFY_ERROR_KEY, '');
+
+  return { notified: !sameSession, reason: sameSession ? 'same_session' : 'sent' };
+}
+
+// Teste do webhook sem marcar ninguém (GET com Bearer).
+async function handleDebugLiveNotifyTest(request, url, env) {
+  if (!isAdminAuthorized(request, url, env)) {
+    return cors(request, env, new Response('Não autorizado', { status: 403 }));
+  }
+
+  const headers = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' };
+
+  try {
+    const message = buildLiveNotifyMessage(
+      { ...env, LIVE_NOTIFY_MENTION: '' },
+      '✅ Teste do aviso de live (mensagem de teste, sem marcação)'
+    );
+    await postDiscordWebhook(env, message);
+    return cors(request, env, new Response(JSON.stringify({ status: 'ok' }), { headers }));
+  } catch (error) {
+    return cors(request, env, new Response(
+      JSON.stringify({ status: 'error', message: error.message }),
+      { status: 500, headers }
+    ));
+  }
 }

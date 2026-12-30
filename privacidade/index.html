@@ -303,7 +303,7 @@
     <link rel="stylesheet" href="../css/core/variables.css?v=48.3.58">
     <link rel="stylesheet" href="../css/core/global.css?v=48.6.8">
     <link rel="stylesheet" href="../css/core/navbar.css?v=48.6.8">
-    <link rel="stylesheet" href="../css/core/controls.css?v=48.7.3">
+    <link rel="stylesheet" href="../css/core/controls.css?v=48.8.2">
     <link rel="stylesheet" href="../css/core/socials.css?v=48.6.7">
     <link rel="stylesheet" href="../css/pages/privacidade.css?v=48.3.7">
     <link rel="stylesheet" href="../css/core/reading.css?v=48.6.7">
@@ -376,8 +376,8 @@
                     para quais finalidades, por quanto tempo, quais serviços participam do
                     funcionamento e como exercer direitos previstos na LGPD.
                 </p>
-                <time class="privacy-updated" datetime="2026-11-22">
-                    Última atualização: 22 de novembro de 2026 · V48.5.0
+                <time class="privacy-updated" datetime="2026-12-28">
+                    Última atualização: 28 de dezembro de 2026 · V48.8.0
                 </time>
             </header>
 
@@ -521,13 +521,28 @@
                 <p>
                     No momento, o site não incorpora player nem chat oficiais da Twitch ou do
                     YouTube. A página inicial apresenta listas de transmissões recentes,
-                    informações públicas sobre o status ao vivo da Twitch e links externos para
+                    informações públicas sobre o status ao vivo da Twitch e do YouTube e links externos para
                     os canais e vídeos oficiais. Ao escolher um desses links, o visitante acessa
                     diretamente o serviço da plataforma, que recebe os dados técnicos necessários
                     à conexão e trata a navegação conforme seus próprios termos e política de
                     privacidade. O número de espectadores, o jogo e o título exibidos na página
-                    inicial vêm de informações públicas da Twitch, consultadas pelo servidor do
-                    site e mantidas temporariamente em cache.
+                    inicial vêm de informações públicas da Twitch ou do YouTube, consultadas pelo
+                    servidor do site e mantidas temporariamente em cache.
+                </p>
+                <p>
+                    Este site usa os <strong>serviços de API do YouTube</strong> (YouTube API
+                    Services) para identificar as transmissões ao vivo e listar as lives e
+                    playlists públicas do canal. As consultas são feitas somente pelo servidor
+                    (Cloudflare Worker e GitHub Actions), com chave protegida fora do navegador,
+                    e usam apenas dados públicos do canal: o visitante não precisa entrar com a
+                    conta Google e o site não coleta dados da conta do visitante pelo YouTube. As
+                    informações obtidas (título, miniatura, data, duração e número de
+                    espectadores) são mantidas temporariamente, até cerca de duas horas no caso do
+                    status ao vivo, e o catálogo de lives é renovado a cada seis horas. Ao usar os
+                    recursos do site que levam ao YouTube, o visitante concorda em obedecer aos
+                    <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termos de Serviço do YouTube</a>.
+                    O tratamento de dados pelo Google é regido pela
+                    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a>.
                 </p>
                 <p>
                     Quando uma obra da Galeria utiliza imagem hospedada fora de

@@ -167,7 +167,9 @@
     display: flex;
     align-items: stretch;
     gap: 8px;
-    flex: 1 1 440px;
+    flex: 1 1 620px;
+    flex-wrap: wrap;
+    min-width: 0;
     justify-content: flex-end;
 }
 

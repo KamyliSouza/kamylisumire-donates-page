@@ -97,7 +97,7 @@ nativos e só então aplica ordem, visibilidade, tamanho e variante. Os nativos 
 2. **YouTube:** lista de `data/content/lives.json`, atualizada de hora em hora pelo `sync-lives.yml` (YouTube Data API só no
    Actions; o navegador não usa API, player nem iframe).
 
-**Hero ao vivo.** O Hero consulta `/twitch/live`. Online, mostra `Sobre | Ao vivo`, anel no avatar e
+**Hero ao vivo.** O Hero consulta `/live/status` (Twitch e YouTube; reserva: `/twitch/live`). Online, mostra `Sobre | Ao vivo`, anel no avatar e
 selo `AO VIVO` acoplado à borda; offline, erro ou snapshot vencido mantêm o Hero padrão.
 
 **Página independente de transmissão.** Não há rota `/live/` nem player/chat incorporados no site. O visitante assiste aos vídeos e às transmissões abrindo os links oficiais da Twitch ou do YouTube apresentados pela Home. A API da Twitch continua sendo usada somente no servidor para os snapshots públicos e, pela Home, para a lista de VODs e o status do Hero.
@@ -176,7 +176,10 @@ documento e descartadas em inicialização, `pagehide` e restauração BFCache.
 | --- | --- | --- |
 | `/` | público | Ranking (mensal e geral) |
 | `/twitch/videos` | público | Snapshot das últimas VODs |
-| `/twitch/live` | público | Status ao vivo |
+| `/twitch/live` | público | Status ao vivo (Twitch) |
+| `/live/status` | público | Status ao vivo de Twitch e YouTube (Hero da Home); só lê snapshots |
+| `/debug/live-notify-test` | Bearer | Envia ao Discord uma mensagem de teste (sem marcação) |
+| `/debug/youtube-live-sync` | Bearer | Sincroniza o status ao vivo do YouTube (`?force=1` opcional) |
 | `/oauth/authorize` | Bearer ou `?key=` | Início do OAuth Streamlabs (cria `state` v2 assinado + nonce no KV) |
 | `/oauth/callback` | Streamlabs | Valida e consome o `state` antes de trocar o `code` |
 | `/debug/status` | Bearer | Diagnóstico |
@@ -221,3 +224,19 @@ Textos editoriais entram por `textContent` e URLs vindas de JSON/API passam por
 | API | Custom Domain do Worker em `api.kamylisumire.com` |
 | Gráficos | `assets.kamylisumire.com` (avatar, favicon, fundo, preview social) |
 | Fonte | Nunito local em `assets/fonts/` |
+
+### YouTube ao vivo no Worker
+
+- Segredos do Worker: `YOUTUBE_API_KEY` (chave restrita à YouTube Data API v3, projeto do Google Cloud próprio do site) e, opcionalmente, `YOUTUBE_CHANNEL_ID`
+  (padrão: o canal da Kamyli). A chave nunca vai ao navegador nem ao repositório; vai no header `x-goog-api-key`.
+- Consumo: no máximo uma rodada a cada ~8 min (marcador na Cache API, sem escrita no KV); `playlistItems` (1) + `videos.list` (1); com live conhecida, só `videos.list`.
+  O KV só é gravado ao mudar o estado ou como sinal de vida. Estado vencido (25 min ao vivo, 75 min fora) vira indisponível e o Hero ignora o YouTube.
+- Conformidade com os termos de serviço e as políticas para desenvolvedores do YouTube API Services: só dados públicos, sem OAuth, retenção curta, link para os Termos do YouTube e para a
+  Política de Privacidade do Google em `privacidade/`. Revise esses documentos do Google quando houver mudança de uso.
+
+### Aviso de live no Discord
+
+- Segredo `DISCORD_LIVE_WEBHOOK_URL` (webhook do canal escolhido; nunca no repositório). Opcionais: `LIVE_NOTIFY_MENTION` (`@everyone` por padrão, `@here`, `<@&idDoCargo>` ou vazio),
+  `LIVE_NOTIFY_YOUTUBE_URL`. O link da Twitch vem de `TWITCH_CHANNEL_LOGIN`.
+- Mensagem: título da live (Twitch tem prioridade), marcação, link da Twitch, link do YouTube. Detecção por mudança de estado nos snapshots (até ~10 min de atraso); uma mensagem por sessão de live.
+- Teste: `/debug/live-notify-test` com Bearer. KV: `live:notify_session` (TTL 24 h, gravado só enquanto há live) e `live:notify_last_error`.

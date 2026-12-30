@@ -51,6 +51,6 @@
 .lives-legal h2 { margin: 0 0 6px; color: var(--text-color); font-size: 1rem; font-weight: 900; }
 .lives-legal p { margin: 0; color: var(--subtitle-color); font-size: .84rem; font-weight: 600; line-height: 1.6; }
 
-@media (max-width: 760px) { .lives-shell { width: min(100% - 24px, 1120px); margin-top: 20px; margin-bottom: 40px; } .lives-intro { padding: 24px; } .lives-intro h1 { font-size: 2.15rem; } .lives-tools { padding: 12px; } .lives-tools-top { align-items: stretch; } .lives-tools-top .segmented { width: 100%; } .lives-search { flex: 1 1 100%; width: 100%; max-width: none; margin-left: 0; } .lives-tools-filters .lives-field, .lives-tools-filters .lives-field-wide { flex: 1 1 100%; } .lives-tools-filters .lives-action { flex: 1 1 100%; } }
+@media (max-width: 760px) { .lives-shell { width: min(100% - 24px, 1120px); margin-top: 20px; margin-bottom: 40px; } .lives-intro { padding: 24px; } .lives-intro h1 { font-size: 2.15rem; } .lives-tools { padding: 12px; } .lives-tools-top { align-items: stretch; } .lives-tools-top .segmented { width: 100%; } .lives-search { flex: 1 1 100%; width: 100%; max-width: none; margin-left: 0; } .lives-tools-filters .lives-field, .lives-tools-filters .lives-field-wide { flex: 1 1 100%; } .lives-tools-filters .lives-clear { flex: 1 1 100%; } }
 @media (max-width: 480px) { .lives-grid, .lives-grid-playlists { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .lives-card { transition-duration: .01ms !important; } }
