@@ -425,8 +425,8 @@
     {
       "id": "6ac786cf44d431a5e8ed0b6a",
       "name": "NieR: Automata",
-      "listId": "6a8c261ebc3d1ca81f06e55b",
-      "listName": "Em Espera",
+      "listId": "69f61020cf0e4ae8a9494226",
+      "listName": "Em Andamento",
       "pos": 140737488200704,
       "artwork": {
         "provider": "steam-original",
@@ -2831,5 +2831,5 @@
       "steamUrl": "https://store.steampowered.com/app/2377280/"
     }
   ],
-  "updatedAt": "2026-12-24T16:32:30.701Z"
+  "updatedAt": "2026-12-30T17:02:45.840Z"
 }
