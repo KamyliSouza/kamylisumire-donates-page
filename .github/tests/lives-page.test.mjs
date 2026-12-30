@@ -173,6 +173,7 @@ test("seletor padrão: Jogo/Playlist/Ano usam KamyliDropdown e atualizam após m
   for (const token of ['aria-haspopup", "listbox"', 'role", "listbox"', 'role", "option"', "aria-selected", "ArrowDown", "Escape", "Home", "End", "is-portaled", 'new Event("change", { bubbles: true })']) {
     assert.ok(dropdownJs.includes(token), `dropdown.js sem ${token}`);
   }
+  assert.match(dropdownJs, /instance\.root\.contains\(target\)/, "clique no próprio botão não fecha no pointerdown (o click alterna)");
   assert.doesNotMatch(dropdownJs, /innerHTML|insertAdjacentHTML|outerHTML/);
   for (const selector of [".dropdown-toggle", ".dropdown-menu", ".dropdown-menu.is-portaled", ".dropdown-option", '.dropdown-option[aria-selected="true"]']) {
     assert.ok(controls.includes(selector), `controls.css sem ${selector}`);

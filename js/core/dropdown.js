@@ -174,23 +174,19 @@
             else if (event.key === "Escape") close();
         });
 
-        const handle = { refresh, close, open, position, menuId: menu.id };
+        const handle = { refresh, close, open, position, root, menu };
         refresh();
         return handle;
     }
 
+    /* Clique fora do seletor (campo ou menu) fecha. Clique no próprio botão não fecha aqui: o `click` dele alterna
+       abrir/fechar; fechar antes faria o botão reabrir o menu. */
     document.addEventListener("pointerdown", event => {
-        if (event.target.closest?.(".dropdown, .dropdown-menu")) {
-            /* Clique dentro de outro seletor fecha os demais; dentro do próprio, não. */
-            const own = event.target.closest(".dropdown, .dropdown-menu");
-            for (const instance of [...instances]) {
-                const menu = document.getElementById(instance.menuId);
-                const mine = own === menu || (own.classList.contains("dropdown") && own.contains(menu)) || own.querySelector?.(`#${instance.menuId}`);
-                if (!mine) instance.close();
-            }
-            return;
+        const target = event.target;
+        if (!(target instanceof Node)) return;
+        for (const instance of [...instances]) {
+            if (!instance.root.contains(target) && !instance.menu.contains(target)) instance.close();
         }
-        for (const instance of [...instances]) instance.close();
     });
     const reposition = () => { for (const instance of instances) instance.position?.(); };
     window.addEventListener("resize", reposition, { passive: true });

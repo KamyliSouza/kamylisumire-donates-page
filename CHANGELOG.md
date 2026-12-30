@@ -7,6 +7,10 @@ Formato de cada entrada: `## Vx.y.z — título curto`, seguido de uma lista do 
 contratos (JSON, Worker/KV, Helpers). Nem toda versão numerada gerou entrada; as ausentes não foram
 publicadas ou não foram registradas aqui.
 
+## V48.8.3 — Seletor: clicar no botão aberto fecha o menu
+
+- Corrigido: com o menu aberto, clicar de novo no botão do seletor fechava e reabria na hora (o `pointerdown` fechava e o `click` abria). Agora o botão alterna abrir/fechar; clique fora, Escape e Tab continuam fechando.
+
 ## V48.8.2 — Consistência das barras de busca e filtros
 
 - Novos componentes compartilhados em `css/core/controls.css`: `.search-input` (busca: 44 px, cantos de 14 px, Nunito 1rem/700, placeholder padrão, foco igual) e `.tool-button` (ação da barra, como "Limpar filtros").
