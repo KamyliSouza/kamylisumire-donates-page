@@ -1,8 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:39:34.020Z",
+  "updatedAt": "2026-12-30T07:14:53.476Z",
   "channelId": "UCkhjq3nJqlv5GrBgNRwIBFw",
   "lives": [
+    {
+      "videoId": "QaWqFoO-yEk",
+      "title": "Androides Também CHORAM?🤖- NieR:Automata - pt.5 【Kamyli Sumire】",
+      "date": "2026-12-29",
+      "seconds": 11358,
+      "games": [
+        "6ac786cf44d431a5e8ed0b6a"
+      ]
+    },
     {
       "videoId": "BXIFf3FVyWU",
       "title": "Tentando Não Surtar Com os BOSSES 🔥- Phantom Blade Zero - pt.11 【Kamyli Sumire】",
@@ -4134,6 +4143,7 @@
       "id": "PLBC9itojbkNY",
       "title": "NieR:Automata",
       "videoIds": [
+        "QaWqFoO-yEk",
         "QTyJbv-5Xzg",
         "-YmEv7-U0MM",
         "vJ-4IPM5xuc",
@@ -4751,7 +4761,8 @@
         "KeI6SNz7Jy4",
         "bw86R8vyxwI",
         "lOa2ATB80b0",
-        "BXIFf3FVyWU"
+        "BXIFf3FVyWU",
+        "QaWqFoO-yEk"
       ]
     },
     {
