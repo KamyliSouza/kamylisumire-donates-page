@@ -336,7 +336,7 @@
       "artwork": {
         "provider": "steam-original",
         "steamAppId": 3812600,
-        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3812600/e5b5c644ea016beccffb56e76cf61ca78b552a14/library_capsule_2x.jpg?t=1795697370"
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3812600/e5b5c644ea016beccffb56e76cf61ca78b552a14/library_capsule_2x.jpg?t=1798045202"
       },
       "icon": {
         "provider": "steam-original",
@@ -1058,7 +1058,7 @@
       "artwork": {
         "provider": "steam-original",
         "steamAppId": 3357650,
-        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/2c65f388cb3ac6631c8a38ff1a59903263fc70e9/library_capsule_2x.jpg?t=1791454600"
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/2c65f388cb3ac6631c8a38ff1a59903263fc70e9/library_capsule_2x.jpg?t=1797909207"
       },
       "icon": {
         "provider": "steam-original",
@@ -2155,7 +2155,7 @@
       "artwork": {
         "provider": "steam-original",
         "steamAppId": 3043580,
-        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule_2x.jpg?t=1797448392"
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3043580/35b34662003d80ae57559db6b654ba220bc8152d/library_capsule_2x.jpg?t=1797962053"
       },
       "icon": {
         "provider": "steam-original",
@@ -2831,5 +2831,5 @@
       "steamUrl": "https://store.steampowered.com/app/2377280/"
     }
   ],
-  "updatedAt": "2026-12-30T17:02:45.840Z"
+  "updatedAt": "2026-12-31T17:15:28.268Z"
 }
