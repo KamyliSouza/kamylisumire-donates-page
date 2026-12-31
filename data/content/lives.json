@@ -8,6 +8,11 @@
   "maxItems": 10,
   "videos": [
     {
+      "videoId": "pi9lkz5KaGo",
+      "title": "Aquele Que a Epic Nunca Vai Dar de Graça 🐎 - Red Dead Redemption 2 - pt.3 【Kamyli Sumire】",
+      "date": "2026-12-30"
+    },
+    {
       "videoId": "QaWqFoO-yEk",
       "title": "Androides Também CHORAM?🤖- NieR:Automata - pt.5 【Kamyli Sumire】",
       "date": "2026-12-29"
@@ -76,11 +81,6 @@
       "videoId": "G6OfP6zN9ts",
       "title": "NOVE Vezes Melhor que DARK SOULS II 🔥- Phantom Blade Zero - pt.9 【Kamyli Sumire】",
       "date": "2026-12-16"
-    },
-    {
-      "videoId": "xH0o5D4UEFk",
-      "title": "\"Gotta Catch 'Em All!\" 🦖 - Monster Hunter Wilds - pt.2 【Kamyli Sumire】",
-      "date": "2026-12-15"
     }
   ]
 }
