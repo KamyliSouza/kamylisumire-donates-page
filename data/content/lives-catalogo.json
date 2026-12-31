@@ -1,8 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T07:14:53.476Z",
+  "updatedAt": "2026-12-31T07:19:25.527Z",
   "channelId": "UCkhjq3nJqlv5GrBgNRwIBFw",
   "lives": [
+    {
+      "videoId": "pi9lkz5KaGo",
+      "title": "Aquele Que a Epic Nunca Vai Dar de Graça 🐎 - Red Dead Redemption 2 - pt.3 【Kamyli Sumire】",
+      "date": "2026-12-30",
+      "seconds": 11683,
+      "games": [
+        "69f61cb0d980238b4ceb5d8d"
+      ]
+    },
     {
       "videoId": "QaWqFoO-yEk",
       "title": "Androides Também CHORAM?🤖- NieR:Automata - pt.5 【Kamyli Sumire】",
@@ -4132,7 +4141,6 @@
       "id": "PLdOBad4CWei0",
       "title": "Monster Hunter Wilds",
       "videoIds": [
-        "KeI6SNz7Jy4",
         "vp7zzzb3S3I",
         "nfLQHRjCpn0",
         "xH0o5D4UEFk",
@@ -4306,6 +4314,7 @@
       "id": "PLLeYPlexqUq4",
       "title": "Red Dead Redemption 2",
       "videoIds": [
+        "pi9lkz5KaGo",
         "lOa2ATB80b0",
         "qaakaeLRJ_g"
       ]
@@ -4354,9 +4363,7 @@
         "s8baLnJtnFA",
         "lTzh5Da-iYU",
         "d7HYOGgI_F8",
-        "y7aIfZdWJrA",
         "eUgCBEECqqc",
-        "Vq1L4675XsM",
         "ktydhO1pLPI",
         "9DRmQBlp4qI",
         "nOequnjHuEg",
@@ -4762,7 +4769,8 @@
         "bw86R8vyxwI",
         "lOa2ATB80b0",
         "BXIFf3FVyWU",
-        "QaWqFoO-yEk"
+        "QaWqFoO-yEk",
+        "pi9lkz5KaGo"
       ]
     },
     {
