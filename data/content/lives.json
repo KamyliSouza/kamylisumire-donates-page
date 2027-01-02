@@ -8,6 +8,11 @@
   "maxItems": 10,
   "videos": [
     {
+      "videoId": "bd8XbnzLPvE",
+      "title": "Primeira Live do ANO! 🔥- Phantom Blade Zero - pt.12 【Kamyli Sumire】",
+      "date": "2027-01-01"
+    },
+    {
       "videoId": "pi9lkz5KaGo",
       "title": "Aquele Que a Epic Nunca Vai Dar de Graça 🐎 - Red Dead Redemption 2 - pt.3 【Kamyli Sumire】",
       "date": "2026-12-30"
@@ -76,11 +81,6 @@
       "videoId": "s8VqJR1a7u4",
       "title": "Inspirado Nos Clássicos da FromSoftware - Queen's Domain - pt.1【Kamyli Sumire】",
       "date": "2026-12-17"
-    },
-    {
-      "videoId": "G6OfP6zN9ts",
-      "title": "NOVE Vezes Melhor que DARK SOULS II 🔥- Phantom Blade Zero - pt.9 【Kamyli Sumire】",
-      "date": "2026-12-16"
     }
   ]
 }
