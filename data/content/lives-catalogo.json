@@ -1,8 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T07:19:25.527Z",
+  "updatedAt": "2027-01-02T07:05:57.150Z",
   "channelId": "UCkhjq3nJqlv5GrBgNRwIBFw",
   "lives": [
+    {
+      "videoId": "bd8XbnzLPvE",
+      "title": "Primeira Live do ANO! 🔥- Phantom Blade Zero - pt.12 【Kamyli Sumire】",
+      "date": "2027-01-01",
+      "seconds": 12851,
+      "games": [
+        "6af443d3cb30e05d851e3c45"
+      ]
+    },
     {
       "videoId": "pi9lkz5KaGo",
       "title": "Aquele Que a Epic Nunca Vai Dar de Graça 🐎 - Red Dead Redemption 2 - pt.3 【Kamyli Sumire】",
@@ -4271,6 +4280,7 @@
       "id": "PLCfZq4nj7AOI",
       "title": "Phantom Blade Zero",
       "videoIds": [
+        "bd8XbnzLPvE",
         "BXIFf3FVyWU",
         "jOpfuNW78ug",
         "G6OfP6zN9ts",
@@ -4770,7 +4780,8 @@
         "lOa2ATB80b0",
         "BXIFf3FVyWU",
         "QaWqFoO-yEk",
-        "pi9lkz5KaGo"
+        "pi9lkz5KaGo",
+        "bd8XbnzLPvE"
       ]
     },
     {
